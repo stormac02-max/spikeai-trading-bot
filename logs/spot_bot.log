@@ -209,3 +209,9 @@
 2026-11-28 12:54:14,174 INFO [Breakout 20/10, spot] 0 signal(s) | equity 10,026.90 (+0.3%) | cash 9,500.00 | holding: VVV | on Alpaca: 0
 2026-11-28 12:54:16,409 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,624.13 (-3.8%) | cash 7,450.14 | holding: VVV, XRP, LINK, XPL | on Alpaca: 2
 2026-11-28 12:54:16,410 INFO Spot scoreboard: MA crossover 20/50 10,000 | Breakout 20/10 10,027 | Momentum 14d, 5 long/5 short 9,624
+2026-11-29 12:32:26,218 INFO ---- Spot run started ----
+2026-11-29 12:32:26,336 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, PEPE, AAVE, UNI, DOGE, LINK, ADA
+2026-11-29 12:32:36,150 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 10,000.00 (+0.0%) | cash 10,000.00 | holding: none | on Alpaca: 0
+2026-11-29 12:32:36,857 INFO [Breakout 20/10, spot] 0 signal(s) | equity 10,010.39 (+0.1%) | cash 9,500.00 | holding: VVV | on Alpaca: 0
+2026-11-29 12:32:38,648 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,603.21 (-4.0%) | cash 7,450.14 | holding: VVV, XRP, LINK, XPL | on Alpaca: 2
+2026-11-29 12:32:38,649 INFO Spot scoreboard: MA crossover 20/50 10,000 | Breakout 20/10 10,010 | Momentum 14d, 5 long/5 short 9,603
