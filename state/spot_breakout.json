@@ -2,7 +2,7 @@
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
   "balance": 9500,
-  "last_sync": 1795935600000,
+  "last_sync": 1796025600000,
   "positions": {
     "VVV": {
       "qty": 20.012204234472797,
@@ -145,7 +145,11 @@
     {
       "date": "2026-11-28",
       "equity": 10010.39
+    },
+    {
+      "date": "2026-11-29",
+      "equity": 10000.47
     }
   ],
-  "last_rebalance": "2026-11-22"
+  "last_rebalance": "2026-11-29"
 }

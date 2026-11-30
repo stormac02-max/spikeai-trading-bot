@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 1804.3343634947887,
-  "last_sync": 1795935600000,
+  "balance": 2288.3928818535587,
+  "last_sync": 1796025600000,
   "positions": {
     "SOL": {
       "side": "short",
       "size": 10.959624742448819,
       "entry": 91.244,
       "leverage": 2,
-      "margin": 500.83759481392,
+      "margin": 500.9673348731404,
       "mm_rate": 0.025,
       "stop": 98.54352,
       "opened": 1793688734937,
-      "funding": 0.8375948139198204,
+      "funding": 0.9673348731401524,
       "signal_id": "breakout-SOL-short-2026-11-02"
     },
     "NEAR": {
@@ -21,11 +21,11 @@
       "size": 271.57677475422304,
       "entry": 3.6822,
       "leverage": 2,
-      "margin": 503.4198005497069,
+      "margin": 503.61527215563,
       "mm_rate": 0.05,
       "stop": 3.976776,
       "opened": 1793947989982,
-      "funding": 3.419800549706694,
+      "funding": 3.615272155629783,
       "signal_id": "breakout-NEAR-short-2026-11-05"
     },
     "ENA": {
@@ -33,35 +33,23 @@
       "size": 6075.371103955283,
       "entry": 0.16459899862725497,
       "leverage": 2,
-      "margin": 503.05253524008947,
+      "margin": 503.2216402137201,
       "mm_rate": 0.05,
       "stop": 0.17776691851743537,
       "opened": 1793947990128,
-      "funding": 3.0525352400892625,
+      "funding": 3.2216402137199527,
       "signal_id": "breakout-ENA-short-2026-11-05"
-    },
-    "WLD": {
-      "side": "short",
-      "size": 2903.48243663076,
-      "entry": 0.3444140000241963,
-      "leverage": 2,
-      "margin": 490.14170055348376,
-      "mm_rate": 0.05,
-      "stop": 0.371967120026132,
-      "opened": 1793947990273,
-      "funding": -9.858299446516307,
-      "signal_id": "breakout-WLD-short-2026-11-05"
     },
     "XRP": {
       "side": "short",
       "size": 860.6592649969878,
       "entry": 1.1619,
       "leverage": 2,
-      "margin": 500.26402755494655,
+      "margin": 500.40869115870174,
       "mm_rate": 0.025,
       "stop": 1.254852,
       "opened": 1794031365757,
-      "funding": 0.2640275549462085,
+      "funding": 0.4086911587012649,
       "signal_id": "breakout-XRP-short-2026-11-06"
     },
     "PUMP": {
@@ -69,35 +57,23 @@
       "size": 272182.9069134458,
       "entry": 0.003674,
       "leverage": 2,
-      "margin": 502.6596033538927,
+      "margin": 502.856853015896,
       "mm_rate": 0.05,
       "stop": 0.003967920000000001,
       "opened": 1794118019360,
-      "funding": 2.6596033538922184,
+      "funding": 2.8568530158954855,
       "signal_id": "breakout-PUMP-short-2026-11-07"
-    },
-    "SUI": {
-      "side": "short",
-      "size": 1219.6856585270655,
-      "entry": 0.8198833797944584,
-      "leverage": 2,
-      "margin": 498.24565005142784,
-      "mm_rate": 0.05,
-      "stop": 0.8854740501780151,
-      "opened": 1794206361814,
-      "funding": -1.7543499485714562,
-      "signal_id": "breakout-SUI-short-2026-11-08"
     },
     "HYPE": {
       "side": "short",
       "size": 13.914999025937883,
       "entry": 71.86489902988686,
       "leverage": 2,
-      "margin": 503.7831874242463,
+      "margin": 504.06494041177325,
       "mm_rate": 0.05,
       "stop": 77.6140909522778,
       "opened": 1794378584860,
-      "funding": 3.7831874242463264,
+      "funding": 4.06494041177337,
       "signal_id": "breakout-HYPE-short-2026-11-10"
     },
     "ZEC": {
@@ -105,11 +81,11 @@
       "size": 0.9963136395337252,
       "entry": 1003.7,
       "leverage": 2,
-      "margin": 503.9608795114731,
+      "margin": 504.19172986516446,
       "mm_rate": 0.05,
       "stop": 1083.996,
       "opened": 1794378585029,
-      "funding": 3.9608795114725504,
+      "funding": 4.191729865163891,
       "signal_id": "breakout-ZEC-short-2026-11-10"
     },
     "UNI": {
@@ -117,11 +93,11 @@
       "size": 163.06297492091446,
       "entry": 6.1326,
       "leverage": 2,
-      "margin": 499.96947005421873,
+      "margin": 499.87814667118056,
       "mm_rate": 0.05,
       "stop": 6.623208000000001,
       "opened": 1794467802301,
-      "funding": -0.03052994578156035,
+      "funding": -0.12185332881974976,
       "signal_id": "breakout-UNI-short-2026-11-11"
     },
     "BNB": {
@@ -129,11 +105,11 @@
       "size": 1.5821432956253463,
       "entry": 632.0540009018256,
       "leverage": 2,
-      "margin": 501.09916592227785,
+      "margin": 501.2183025366835,
       "mm_rate": 0.05,
       "stop": 682.6183209739717,
       "opened": 1794552591542,
-      "funding": 1.099165922278388,
+      "funding": 1.2183025366840552,
       "signal_id": "breakout-BNB-short-2026-11-12"
     },
     "AAVE": {
@@ -141,11 +117,11 @@
       "size": 9.00874144144144,
       "entry": 111.00329679791491,
       "leverage": 2,
-      "margin": 500.13335787443265,
+      "margin": 500.3058807454107,
       "mm_rate": 0.05,
       "stop": 119.88356054174811,
       "opened": 1794552591713,
-      "funding": 0.1333578744327709,
+      "funding": 0.30588074541077714,
       "signal_id": "breakout-AAVE-short-2026-11-12"
     },
     "XMR": {
@@ -153,11 +129,11 @@
       "size": 2.037357056989751,
       "entry": 490.831980859323,
       "leverage": 2,
-      "margin": 499.4304942970359,
+      "margin": 498.4443110692773,
       "mm_rate": 0.1,
       "stop": 530.0985393280689,
       "opened": 1794724706298,
-      "funding": -0.5695057029650188,
+      "funding": -1.555688930723629,
       "signal_id": "breakout-XMR-short-2026-11-14"
     },
     "kPEPE": {
@@ -165,11 +141,11 @@
       "size": 254841.997961264,
       "entry": 0.003924,
       "leverage": 2,
-      "margin": 497.9151219563199,
+      "margin": 497.9174030074159,
       "mm_rate": 0.05,
       "stop": 0.004237920000000001,
       "opened": 1794724706506,
-      "funding": -2.084878043679919,
+      "funding": -2.082596992584098,
       "signal_id": "breakout-kPEPE-short-2026-11-14"
     },
     "ZRO": {
@@ -177,11 +153,11 @@
       "size": 686.722396978022,
       "entry": 1.4561924940857933,
       "leverage": 2,
-      "margin": 502.7650782984484,
+      "margin": 503.00215289634815,
       "mm_rate": 0.1,
       "stop": 1.572687893612657,
       "opened": 1794724706795,
-      "funding": 2.765078298448348,
+      "funding": 3.0021528963480817,
       "signal_id": "breakout-ZRO-short-2026-11-14"
     },
     "VVV": {
@@ -189,12 +165,36 @@
       "size": 40.01120313687833,
       "entry": 24.993,
       "leverage": 2,
-      "margin": 498.45556380738634,
+      "margin": 498.137818838795,
       "mm_rate": 0.16666666666666666,
       "stop": 22.99356,
       "opened": 1795330457766,
-      "funding": -1.5444361926139314,
+      "funding": -1.8621811612051367,
       "signal_id": "breakout-VVV-long-2026-11-21"
+    },
+    "WLFI": {
+      "side": "short",
+      "size": 72321.2786576987,
+      "entry": 0.013827189155947653,
+      "leverage": 2,
+      "margin": 500,
+      "mm_rate": 0.1,
+      "stop": 0.014933364288423465,
+      "opened": 1796027419791,
+      "funding": 0.0,
+      "signal_id": "breakout-WLFI-short-2026-11-29"
+    },
+    "TRUMP": {
+      "side": "short",
+      "size": 1415.7161484879373,
+      "entry": 0.7063562855223874,
+      "leverage": 2,
+      "margin": 500,
+      "mm_rate": 0.05,
+      "stop": 0.7628647883641784,
+      "opened": 1796027419960,
+      "funding": 0.0,
+      "signal_id": "breakout-TRUMP-short-2026-11-29"
     }
   },
   "history": [
@@ -701,6 +701,62 @@
       "funding": -1.582909,
       "balance": 1804.334363,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-11-30 08:30 UTC",
+      "coin": "WLD",
+      "action": "close",
+      "side": "short",
+      "size": 2903.48243663076,
+      "price": 0.24230722637356708,
+      "leverage": 2,
+      "fee": 0.316591,
+      "pnl": 296.465224,
+      "funding": -10.320694,
+      "balance": 2590.162303,
+      "reason": "left universe"
+    },
+    {
+      "time": "2026-11-30 08:30 UTC",
+      "coin": "SUI",
+      "action": "close",
+      "side": "short",
+      "size": 1219.6856585270655,
+      "price": 0.6549371856899071,
+      "leverage": 2,
+      "fee": 0.359468,
+      "pnl": 201.182507,
+      "funding": -1.69246,
+      "balance": 3289.292882,
+      "reason": "left universe"
+    },
+    {
+      "time": "2026-11-30 08:30 UTC",
+      "coin": "WLFI",
+      "action": "open",
+      "side": "short",
+      "size": 72321.2786576987,
+      "price": 0.013827189155947653,
+      "leverage": 2,
+      "fee": 0.45,
+      "pnl": 0.0,
+      "funding": 0.0,
+      "balance": 2788.842882,
+      "signal_id": "breakout-WLFI-short-2026-11-29"
+    },
+    {
+      "time": "2026-11-30 08:30 UTC",
+      "coin": "TRUMP",
+      "action": "open",
+      "side": "short",
+      "size": 1415.7161484879373,
+      "price": 0.7063562855223874,
+      "leverage": 2,
+      "fee": 0.45,
+      "pnl": 0.0,
+      "funding": 0.0,
+      "balance": 2288.392882,
+      "signal_id": "breakout-TRUMP-short-2026-11-29"
     }
   ],
   "equity_history": [
@@ -819,6 +875,10 @@
     {
       "date": "2026-11-28",
       "equity": 13181.32
+    },
+    {
+      "date": "2026-11-29",
+      "equity": 12949.46
     }
   ]
 }

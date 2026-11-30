@@ -328,3 +328,27 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-11-29 12:32:25,490 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,868.94 (+8.7%, 1.2% below peak) | cash 7,208.98 | open: WLD short, ENA short, VVV long, PUMP short, UNI short
 2026-11-29 12:32:25,491 INFO Scoreboard: MA crossover 20/50 11,084 | Breakout 20/10 13,181 | Momentum 14d, 5 long/5 short 10,869
 2026-11-29 12:32:25,491 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-11-30 13:29:16,858 INFO ---- Futures run started ----
+2026-11-30 13:29:59,628 INFO Universe refreshed (weekly, 20 coins): HYPE, ZEC, SOL, XMR, NEAR, XRP, VVV, PUMP, WLFI, LIT, TRUMP, ENA, UNI, kPEPE, AAVE, ZRO, MON, BNB, ADA, DOGE
+2026-11-30 13:30:11,126 INFO Signals use the day ending 2026-11-30 00:00 UTC; 20 coins in the universe
+2026-11-30 13:30:12,697 INFO WLD: closed short @ 0.242306 (left universe), profit 371.22 after 0.28 fee, funding -10.41
+2026-11-30 13:30:12,698 INFO [MA crossover 20/50] 0 signal(s) | equity 11,023.64 (+10.2%, 3.7% below peak) | cash 9,454.32 | open: NEAR short, ZRO short
+2026-11-30 13:30:19,453 INFO WLD: closed short @ 0.242307 (left universe), profit 296.15 after 0.32 fee, funding -10.32
+2026-11-30 13:30:19,619 INFO SUI: closed short @ 0.654937 (left universe), profit 200.82 after 0.36 fee, funding -1.69
+2026-11-30 13:30:19,791 INFO WLFI: opened short 72321.3 @ 0.0138272, 2x, margin 500.00, fee 0.45, stop 0.0149334, liquidation 0.0188553
+2026-11-30 13:30:19,960 INFO TRUMP: opened short 1415.72 @ 0.706356, 2x, margin 500.00, fee 0.45, stop 0.762865, liquidation 1.00908
+2026-11-30 13:30:19,961 INFO [Breakout 20/10] 2 signal(s) | equity 12,949.46 (+29.5%, 5.7% below peak) | cash 2,288.39 | open: SOL short, NEAR short, ENA short, XRP short, PUMP short, HYPE short, ZEC short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, ZRO short, VVV long, WLFI short, TRUMP short
+2026-11-30 13:30:22,047 INFO WLD: closed short @ 0.242306 (left universe), profit 371.22 after 0.28 fee, funding -10.41
+2026-11-30 13:30:22,223 INFO PUMP: closed short @ 0.002655 (signal), profit 74.50 after 0.42 fee, funding 2.24
+2026-11-30 13:30:22,401 INFO UNI: closed short @ 4.64743 (signal), profit 98.95 after 0.41 fee, funding 0.56
+2026-11-30 13:30:22,569 INFO XRP: opened long 1061.99 @ 0.94163, 2x, margin 500.00, fee 0.45, stop 0.8663, liquidation 0.482887
+2026-11-30 13:30:22,741 INFO HYPE: opened long 15.0548 @ 66.4242, 2x, margin 500.00, fee 0.45, stop 61.1103, liquidation 34.9601
+2026-11-30 13:30:22,905 INFO SOL: opened long 13.9884 @ 71.488, 2x, margin 500.00, fee 0.45, stop 65.769, liquidation 36.6605
+2026-11-30 13:30:23,072 INFO LIT: opened long 354.694 @ 2.81933, 2x, margin 500.00, fee 0.45, stop 2.59378, liquidation 1.56629
+2026-11-30 13:30:23,242 INFO WLFI: opened short 72328.9 @ 0.0138257, 2x, margin 500.00, fee 0.45, stop 0.0149318, liquidation 0.0188533
+2026-11-30 13:30:23,408 INFO MON: opened short 109788 @ 0.00910843, 2x, margin 500.00, fee 0.45, stop 0.00983711, liquidation 0.0124206
+2026-11-30 13:30:23,641 INFO TRUMP: opened short 1415.97 @ 0.706228, 2x, margin 500.00, fee 0.45, stop 0.762726, liquidation 1.0089
+2026-11-30 13:30:23,816 INFO ZRO: opened short 887.854 @ 1.12631, 2x, margin 500.00, fee 0.45, stop 1.21642, liquidation 1.53588
+2026-11-30 13:30:23,816 INFO [Momentum 14d, 5 long/5 short] 10 signal(s) | equity 10,816.02 (+8.2%, 1.7% below peak) | cash 5,242.42 | open: ENA short, VVV long, XRP long, HYPE long, SOL long, LIT long, WLFI short, MON short, TRUMP short, ZRO short
+2026-11-30 13:30:23,818 INFO Scoreboard: MA crossover 20/50 11,024 | Breakout 20/10 12,949 | Momentum 14d, 5 long/5 short 10,816
+2026-11-30 13:30:23,818 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.

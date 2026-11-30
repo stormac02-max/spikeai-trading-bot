@@ -1,31 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 8593.519663228453,
-  "last_sync": 1795935600000,
+  "balance": 9454.323506052038,
+  "last_sync": 1796025600000,
   "positions": {
-    "WLD": {
-      "side": "short",
-      "size": 2593.831867818328,
-      "entry": 0.38553,
-      "leverage": 2,
-      "margin": 489.9999993831427,
-      "mm_rate": 0.05,
-      "stop": 0.41637240000000003,
-      "opened": 1793599953323,
-      "funding": -10.000000616857307,
-      "signal_id": "ma_crossover-WLD-short-2026-11-01"
-    },
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 503.3222479291627,
+      "margin": 503.5001479136729,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 3.322247929162855,
+      "funding": 3.5001479136731004,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     },
     "ZRO": {
@@ -33,11 +21,11 @@
       "size": 623.1213600099726,
       "entry": 1.604823817922075,
       "leverage": 2,
-      "margin": 504.09726557936074,
+      "margin": 504.31238342977184,
       "mm_rate": 0.1,
       "stop": 1.7332097233558412,
       "opened": 1794118015927,
-      "funding": 4.097265579360485,
+      "funding": 4.312383429771628,
       "signal_id": "ma_crossover-ZRO-short-2026-11-07"
     }
   },
@@ -167,6 +155,20 @@
       "funding": -0.103426,
       "balance": 8593.519663,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-11-30 08:30 UTC",
+      "coin": "WLD",
+      "action": "close",
+      "side": "short",
+      "size": 2593.831867818328,
+      "price": 0.24230570146336,
+      "leverage": 2,
+      "fee": 0.282825,
+      "pnl": 371.49975,
+      "funding": -10.413082,
+      "balance": 9454.323506,
+      "reason": "left universe"
     }
   ],
   "equity_history": [
@@ -289,6 +291,10 @@
     {
       "date": "2026-11-28",
       "equity": 11083.74
+    },
+    {
+      "date": "2026-11-29",
+      "equity": 11023.64
     }
   ]
 }
