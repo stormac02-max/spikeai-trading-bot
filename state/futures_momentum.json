@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 5242.423076968049,
-  "last_sync": 1796025600000,
+  "balance": 6072.283866754822,
+  "last_sync": 1796140800000,
   "positions": {
     "ENA": {
       "side": "short",
       "size": 6688.433616480503,
       "entry": 0.14951183750048289,
       "leverage": 2,
-      "margin": 502.7822240494116,
+      "margin": 503.0321070178413,
       "mm_rate": 0.05,
       "stop": 0.16147278450052152,
       "opened": 1794206366825,
-      "funding": 2.782224049411848,
+      "funding": 3.0321070178415512,
       "signal_id": "momentum-ENA-short-2026-11-08"
     },
     "VVV": {
@@ -21,11 +21,11 @@
       "size": 49.86436976465895,
       "entry": 20.05439965890722,
       "leverage": 2,
-      "margin": 493.6588364467187,
+      "margin": 493.16169927634354,
       "mm_rate": 0.16666666666666666,
       "stop": 18.45004768619464,
       "opened": 1794810971550,
-      "funding": -6.3411635532813335,
+      "funding": -6.838300723656407,
       "signal_id": "momentum-VVV-long-2026-11-15"
     },
     "XRP": {
@@ -33,11 +33,11 @@
       "size": 1061.9882544099062,
       "entry": 0.94163,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.8017961026476,
       "mm_rate": 0.025,
       "stop": 0.8662996000000001,
       "opened": 1796027422569,
-      "funding": 0.0,
+      "funding": -0.19820389735246327,
       "signal_id": "momentum-XRP-long-2026-11-29"
     },
     "HYPE": {
@@ -45,11 +45,11 @@
       "size": 15.054756205873941,
       "entry": 66.42419088857966,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.7198682628169,
       "mm_rate": 0.05,
       "stop": 61.11025561749329,
       "opened": 1796027422741,
-      "funding": 0.0,
+      "funding": -0.28013173718310513,
       "signal_id": "momentum-HYPE-long-2026-11-29"
     },
     "SOL": {
@@ -57,11 +57,11 @@
       "size": 13.988361683079678,
       "entry": 71.488,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.6802338960021,
       "mm_rate": 0.025,
       "stop": 65.76896,
       "opened": 1796027422905,
-      "funding": 0.0,
+      "funding": -0.31976610399787375,
       "signal_id": "momentum-SOL-long-2026-11-29"
     },
     "LIT": {
@@ -69,59 +69,35 @@
       "size": 354.6944680851064,
       "entry": 2.819327872235259,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.813267822904,
       "mm_rate": 0.1,
       "stop": 2.5937816424564386,
       "opened": 1796027423072,
-      "funding": 0.0,
+      "funding": -0.18673217709602719,
       "signal_id": "momentum-LIT-long-2026-11-29"
-    },
-    "WLFI": {
-      "side": "short",
-      "size": 72328.85128390597,
-      "entry": 0.01382574148834176,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.1,
-      "stop": 0.014931800807409102,
-      "opened": 1796027423242,
-      "funding": 0.0,
-      "signal_id": "momentum-WLFI-short-2026-11-29"
     },
     "MON": {
       "side": "short",
       "size": 109788.34584980238,
       "entry": 0.00910843489133232,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.3858072261508,
       "mm_rate": 0.1,
       "stop": 0.009837109682638907,
       "opened": 1796027423408,
-      "funding": 0.0,
+      "funding": 0.38580722615079055,
       "signal_id": "momentum-MON-short-2026-11-29"
-    },
-    "TRUMP": {
-      "side": "short",
-      "size": 1415.9736235414068,
-      "entry": 0.7062278444841084,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.05,
-      "stop": 0.762726072042837,
-      "opened": 1796027423641,
-      "funding": 0.0,
-      "signal_id": "momentum-TRUMP-short-2026-11-29"
     },
     "ZRO": {
       "side": "short",
       "size": 887.8536446772617,
       "entry": 1.1263117586947609,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.38640167488296,
       "mm_rate": 0.1,
       "stop": 1.2164166993903418,
       "opened": 1796027423816,
-      "funding": 0.0,
+      "funding": 0.38640167488293525,
       "signal_id": "momentum-ZRO-short-2026-11-29"
     }
   },
@@ -916,6 +892,34 @@
       "funding": 0.0,
       "balance": 5242.423077,
       "signal_id": "momentum-ZRO-short-2026-11-29"
+    },
+    {
+      "time": "2026-12-01 02:00 UTC",
+      "coin": "WLFI",
+      "action": "close",
+      "side": "short",
+      "size": 72328.85128390597,
+      "price": 0.014931800807409102,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": -8.576085,
+      "balance": 5653.360992,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-11-30 17:00 UTC",
+      "coin": "TRUMP",
+      "action": "close",
+      "side": "short",
+      "size": 1415.9736235414068,
+      "price": 0.762726072042837,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": -0.591125,
+      "balance": 6072.283867,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1038,6 +1042,10 @@
     {
       "date": "2026-11-29",
       "equity": 10816.02
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 10685.5
     }
   ]
 }
