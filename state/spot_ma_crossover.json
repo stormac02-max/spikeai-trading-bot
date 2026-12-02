@@ -1,10 +1,34 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 10000,
-  "last_sync": 1796140800000,
-  "positions": {},
-  "history": [],
+  "balance": 9500,
+  "last_sync": 1796245200000,
+  "positions": {
+    "VVV": {
+      "qty": 21.31913925705128,
+      "gross": 21.37257068376068,
+      "entry": 23.39447169918171,
+      "cost": 500,
+      "stop": 21.522913963247174,
+      "opened": 1796247484072,
+      "alpaca": null,
+      "signal_id": "ma_crossover-VVV-long-2026-12-01"
+    }
+  },
+  "history": [
+    {
+      "time": "2026-12-02 21:38 UTC",
+      "coin": "VVV",
+      "action": "buy",
+      "side": "long",
+      "qty": 21.31913925705128,
+      "price": 23.39447169918171,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 9500,
+      "signal_id": "ma_crossover-VVV-long-2026-12-01"
+    }
+  ],
   "equity_history": [
     {
       "date": "2026-10-31",
@@ -129,6 +153,10 @@
     {
       "date": "2026-11-30",
       "equity": 10000
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 9998.51
     }
   ],
   "last_rebalance": "2026-11-29"
