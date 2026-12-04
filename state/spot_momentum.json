@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 6952.077690318498,
-  "last_sync": 1796245200000,
+  "balance": 8782.8891903185,
+  "last_sync": 1796346000000,
   "positions": {
     "VVV": {
       "qty": 24.8749145855775,
@@ -13,66 +13,6 @@
       "opened": 1794810984282,
       "alpaca": null,
       "signal_id": "momentum-VVV-long-2026-11-15"
-    },
-    "XRP": {
-      "qty": 532.5112107623319,
-      "gross": 533.8458253256459,
-      "entry": 0.9366,
-      "cost": 500,
-      "stop": 0.861672,
-      "opened": 1795419911813,
-      "alpaca": {
-        "symbol": "XRP/USD",
-        "qty": 532.511210761,
-        "entry": 0.93752,
-        "buy_order": "13c04510-b228-44ba-b617-b2857d7b84fc",
-        "stop_order": "dc66abe3-47e9-4f97-911d-cb136501d21d",
-        "stop": 0.8625184,
-        "status": "open"
-      },
-      "signal_id": "momentum-XRP-long-2026-11-22"
-    },
-    "HYPE": {
-      "qty": 7.5033849857078385,
-      "gross": 7.522190461862494,
-      "entry": 66.47,
-      "cost": 500,
-      "stop": 61.1524,
-      "opened": 1796027438563,
-      "alpaca": {
-        "symbol": "HYPE/USD",
-        "status": "error",
-        "error": "Alpaca buy afdcbe25-a32e-4f4d-b0fb-4bd5609222bc ended as new"
-      },
-      "signal_id": "momentum-HYPE-long-2026-11-29"
-    },
-    "SOL": {
-      "qty": 6.977476217123671,
-      "gross": 6.9949636261891435,
-      "entry": 71.48,
-      "cost": 500,
-      "stop": 65.7616,
-      "opened": 1796027468957,
-      "alpaca": {
-        "symbol": "SOL/USD",
-        "qty": 6.977476216,
-        "entry": 71.5,
-        "buy_order": "285b71fc-bb08-4947-81fb-c7efd8fb782a",
-        "stop_order": "16f59cdf-dd93-4693-8a96-d3705075c2f7",
-        "stop": 65.78,
-        "status": "open"
-      },
-      "signal_id": "momentum-SOL-long-2026-11-29"
-    },
-    "LIT": {
-      "qty": 5981.385001464072,
-      "gross": 5996.375941317365,
-      "entry": 0.08338369790239557,
-      "cost": 500,
-      "stop": 0.07671300207020393,
-      "opened": 1796027470178,
-      "alpaca": null,
-      "signal_id": "momentum-LIT-long-2026-11-29"
     }
   },
   "history": [
@@ -536,6 +476,74 @@
       "pnl": 0.0,
       "balance": 6952.07769,
       "signal_id": "momentum-LIT-long-2026-11-29"
+    },
+    {
+      "time": "2026-12-03 12:00 UTC",
+      "coin": "XRP",
+      "action": "sell",
+      "side": "long",
+      "qty": 532.5112107623319,
+      "price": 0.861672,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7409.780565,
+      "reason": "stop-loss",
+      "alpaca": {
+        "symbol": "XRP/USD",
+        "qty": 532.511210761,
+        "entry": 0.93752,
+        "buy_order": "13c04510-b228-44ba-b617-b2857d7b84fc",
+        "stop_order": "dc66abe3-47e9-4f97-911d-cb136501d21d",
+        "stop": 0.8625184,
+        "status": "stopped on Alpaca",
+        "exit": 0.86157
+      }
+    },
+    {
+      "time": "2026-12-03 05:00 UTC",
+      "coin": "HYPE",
+      "action": "sell",
+      "side": "long",
+      "qty": 7.5033849857078385,
+      "price": 61.1524,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7867.48344,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-03 09:00 UTC",
+      "coin": "SOL",
+      "action": "sell",
+      "side": "long",
+      "qty": 6.977476217123671,
+      "price": 65.7616,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 8325.186315,
+      "reason": "stop-loss",
+      "alpaca": {
+        "symbol": "SOL/USD",
+        "qty": 6.977476216,
+        "entry": 71.5,
+        "buy_order": "285b71fc-bb08-4947-81fb-c7efd8fb782a",
+        "stop_order": "16f59cdf-dd93-4693-8a96-d3705075c2f7",
+        "stop": 65.78,
+        "status": "stopped on Alpaca",
+        "exit": 65.726136964
+      }
+    },
+    {
+      "time": "2026-12-03 05:00 UTC",
+      "coin": "LIT",
+      "action": "sell",
+      "side": "long",
+      "qty": 5981.385001464072,
+      "price": 0.07671300207020393,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 8782.88919,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -666,6 +674,10 @@
     {
       "date": "2026-12-01",
       "equity": 9493.96
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 9344.84
     }
   ],
   "last_rebalance": "2026-11-29"

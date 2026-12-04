@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 6492.353070536848,
-  "last_sync": 1796245200000,
+  "balance": 8169.141395808541,
+  "last_sync": 1796346000000,
   "positions": {
     "ENA": {
       "side": "short",
       "size": 6688.433616480503,
       "entry": 0.14951183750048289,
       "leverage": 2,
-      "margin": 503.2658444192889,
+      "margin": 503.3833446846222,
       "mm_rate": 0.05,
       "stop": 0.16147278450052152,
       "opened": 1794206366825,
-      "funding": 3.265844419289025,
+      "funding": 3.383344684622486,
       "signal_id": "momentum-ENA-short-2026-11-08"
     },
     "VVV": {
@@ -21,71 +21,23 @@
       "size": 49.86436976465895,
       "entry": 20.05439965890722,
       "leverage": 2,
-      "margin": 492.7137277512517,
+      "margin": 492.3431855429489,
       "mm_rate": 0.16666666666666666,
       "stop": 18.45004768619464,
       "opened": 1794810971550,
-      "funding": -7.2862722487481495,
+      "funding": -7.656814457051027,
       "signal_id": "momentum-VVV-long-2026-11-15"
-    },
-    "XRP": {
-      "side": "long",
-      "size": 1061.9882544099062,
-      "entry": 0.94163,
-      "leverage": 2,
-      "margin": 499.608369751583,
-      "mm_rate": 0.025,
-      "stop": 0.8662996000000001,
-      "opened": 1796027422569,
-      "funding": -0.3916302484171065,
-      "signal_id": "momentum-XRP-long-2026-11-29"
-    },
-    "HYPE": {
-      "side": "long",
-      "size": 15.054756205873941,
-      "entry": 66.42419088857966,
-      "leverage": 2,
-      "margin": 499.3828950752436,
-      "mm_rate": 0.05,
-      "stop": 61.11025561749329,
-      "opened": 1796027422741,
-      "funding": -0.6171049247563746,
-      "signal_id": "momentum-HYPE-long-2026-11-29"
-    },
-    "SOL": {
-      "side": "long",
-      "size": 13.988361683079678,
-      "entry": 71.488,
-      "leverage": 2,
-      "margin": 499.5177815793028,
-      "mm_rate": 0.025,
-      "stop": 65.76896,
-      "opened": 1796027422905,
-      "funding": -0.4822184206971799,
-      "signal_id": "momentum-SOL-long-2026-11-29"
-    },
-    "LIT": {
-      "side": "long",
-      "size": 354.6944680851064,
-      "entry": 2.819327872235259,
-      "leverage": 2,
-      "margin": 499.735105867528,
-      "mm_rate": 0.1,
-      "stop": 2.5937816424564386,
-      "opened": 1796027423072,
-      "funding": -0.26489413247203947,
-      "signal_id": "momentum-LIT-long-2026-11-29"
     },
     "ZRO": {
       "side": "short",
       "size": 887.8536446772617,
       "entry": 1.1263117586947609,
       "leverage": 2,
-      "margin": 500.6024892223681,
+      "margin": 500.7563474041576,
       "mm_rate": 0.1,
       "stop": 1.2164166993903418,
       "opened": 1796027423816,
-      "funding": 0.6024892223680525,
+      "funding": 0.7563474041576324,
       "signal_id": "momentum-ZRO-short-2026-11-29"
     }
   },
@@ -922,6 +874,62 @@
       "funding": 0.555204,
       "balance": 6492.353071,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-03 12:00 UTC",
+      "coin": "XRP",
+      "action": "close",
+      "side": "long",
+      "size": 1061.9882544099062,
+      "price": 0.8662996000000001,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.279727,
+      "balance": 6911.659343,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-03 05:00 UTC",
+      "coin": "HYPE",
+      "action": "close",
+      "side": "long",
+      "size": 15.054756205873941,
+      "price": 61.11025561749329,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.6747,
+      "balance": 7330.570643,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-03 09:00 UTC",
+      "coin": "SOL",
+      "action": "close",
+      "side": "long",
+      "size": 13.988361683079678,
+      "price": 65.76896,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.303482,
+      "balance": 7749.853161,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-03 05:00 UTC",
+      "coin": "LIT",
+      "action": "close",
+      "side": "long",
+      "size": 354.6944680851064,
+      "price": 2.5937816424564386,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.297765,
+      "balance": 8169.141396,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1052,6 +1060,10 @@
     {
       "date": "2026-12-01",
       "equity": 10480.78
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 10296.63
     }
   ]
 }

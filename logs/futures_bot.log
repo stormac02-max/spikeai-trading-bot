@@ -375,3 +375,17 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-03 02:37:52,836 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,480.78 (+4.8%, 4.8% below peak) | cash 6,492.35 | open: ENA short, VVV long, XRP long, HYPE long, SOL long, LIT long, ZRO short
 2026-12-03 02:37:52,838 INFO Scoreboard: MA crossover 20/50 10,994 | Breakout 20/10 12,722 | Momentum 14d, 5 long/5 short 10,481
 2026-12-03 02:37:52,839 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-04 06:08:16,291 INFO ---- Futures run started ----
+2026-12-04 06:08:26,919 INFO Signals use the day ending 2026-12-04 00:00 UTC; 20 coins in the universe
+2026-12-04 06:08:28,035 INFO VVV: closed long @ 21.542 (stop-loss), profit -80.41 after 0.41 fee, funding -0.11
+2026-12-04 06:08:28,037 INFO [MA crossover 20/50] 0 signal(s) | equity 10,949.35 (+9.5%, 4.4% below peak) | cash 9,373.35 | open: NEAR short, ZRO short
+2026-12-04 06:08:33,315 INFO ZEC: closed short @ 958.8 (signal), profit 44.30 after 0.43 fee, funding 5.04
+2026-12-04 06:08:33,492 INFO NEAR: closed short @ 3.51278 (signal), profit 45.58 after 0.43 fee, funding 4.40
+2026-12-04 06:08:33,492 INFO [Breakout 20/10] 2 signal(s) | equity 12,982.72 (+29.8%, 5.5% below peak) | cash 4,855.10 | open: SOL short, ENA short, XRP short, HYPE short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, ZRO short, WLFI short
+2026-12-04 06:08:34,621 INFO XRP: closed long @ 0.8663 (stop-loss), profit -80.41 after 0.41 fee, funding -0.28
+2026-12-04 06:08:35,019 INFO HYPE: closed long @ 61.1103 (stop-loss), profit -80.41 after 0.41 fee, funding -0.67
+2026-12-04 06:08:35,416 INFO SOL: closed long @ 65.769 (stop-loss), profit -80.41 after 0.41 fee, funding -0.30
+2026-12-04 06:08:35,907 INFO LIT: closed long @ 2.59378 (stop-loss), profit -80.41 after 0.41 fee, funding -0.30
+2026-12-04 06:08:36,302 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,296.63 (+3.0%, 6.4% below peak) | cash 8,169.14 | open: ENA short, VVV long, ZRO short
+2026-12-04 06:08:36,304 INFO Scoreboard: MA crossover 20/50 10,949 | Breakout 20/10 12,983 | Momentum 14d, 5 long/5 short 10,297
+2026-12-04 06:08:36,304 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.

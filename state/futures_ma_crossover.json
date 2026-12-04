@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 8953.873506052038,
-  "last_sync": 1796245200000,
+  "balance": 9373.349407420446,
+  "last_sync": 1796346000000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 503.98363296406706,
+      "margin": 504.21301367825674,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 3.9836329640673247,
+      "funding": 4.213013678256999,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     },
     "ZRO": {
@@ -21,24 +21,12 @@
       "size": 623.1213600099726,
       "entry": 1.604823817922075,
       "leverage": 2,
-      "margin": 504.7439771897254,
+      "margin": 504.85195931049515,
       "mm_rate": 0.1,
       "stop": 1.7332097233558412,
       "opened": 1794118015927,
-      "funding": 4.743977189725181,
+      "funding": 4.851959310494911,
       "signal_id": "ma_crossover-ZRO-short-2026-11-07"
-    },
-    "VVV": {
-      "side": "long",
-      "size": 42.707201486163314,
-      "entry": 23.415254692443135,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.16666666666666666,
-      "stop": 21.542034317047683,
-      "opened": 1796247463335,
-      "funding": 0.0,
-      "signal_id": "ma_crossover-VVV-long-2026-12-01"
     }
   },
   "history": [
@@ -195,6 +183,20 @@
       "funding": 0.0,
       "balance": 8953.873506,
       "signal_id": "ma_crossover-VVV-long-2026-12-01"
+    },
+    {
+      "time": "2026-12-03 07:00 UTC",
+      "coin": "VVV",
+      "action": "close",
+      "side": "long",
+      "size": 42.707201486163314,
+      "price": 21.542034317047683,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.110099,
+      "balance": 9373.349407,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -329,6 +331,10 @@
     {
       "date": "2026-12-01",
       "equity": 10993.88
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 10949.35
     }
   ]
 }
