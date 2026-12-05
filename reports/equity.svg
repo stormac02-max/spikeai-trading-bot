@@ -2,240 +2,245 @@
 <style>text{font:11px system-ui,-apple-system,'Segoe UI',sans-serif;fill:#898781}.bg{fill:#fcfcfb}.grid{stroke:#e1e0d9}.base{stroke:#c3c2b7}.lbl{fill:#52514e;font-size:12px}.ma_crossover{stroke:#2a78d6;fill:#2a78d6}.breakout{stroke:#eb6834;fill:#eb6834}.momentum{stroke:#1baf7a;fill:#1baf7a}@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.grid{stroke:#2c2c2a}.base{stroke:#383835}.lbl{fill:#c3c2b7}.ma_crossover{stroke:#3987e5;fill:#3987e5}.breakout{stroke:#d95926;fill:#d95926}.momentum{stroke:#199e70;fill:#199e70}}</style>
 <rect class="bg" width="720" height="260" rx="10"/>
 <line class="grid" x1="64" x2="610" y1="230.0" y2="230.0"/>
-<text x="56" y="234.0" text-anchor="end">$8,686</text>
+<text x="56" y="234.0" text-anchor="end">$8,577</text>
 <line class="grid" x1="64" x2="610" y1="176.5" y2="176.5"/>
-<text x="56" y="180.5" text-anchor="end">$10,114</text>
+<text x="56" y="180.5" text-anchor="end">$10,241</text>
 <line class="grid" x1="64" x2="610" y1="123.0" y2="123.0"/>
-<text x="56" y="127.0" text-anchor="end">$11,541</text>
+<text x="56" y="127.0" text-anchor="end">$11,905</text>
 <line class="grid" x1="64" x2="610" y1="69.5" y2="69.5"/>
-<text x="56" y="73.5" text-anchor="end">$12,969</text>
+<text x="56" y="73.5" text-anchor="end">$13,570</text>
 <line class="grid" x1="64" x2="610" y1="16.0" y2="16.0"/>
-<text x="56" y="20.0" text-anchor="end">$14,396</text>
-<line class="base" x1="64" x2="610" y1="180.8" y2="180.8" stroke-dasharray="4 4"/>
-<text x="68" y="175.8">start</text>
+<text x="56" y="20.0" text-anchor="end">$15,234</text>
+<line class="base" x1="64" x2="610" y1="184.2" y2="184.2" stroke-dasharray="4 4"/>
+<text x="68" y="179.2">start</text>
 <text x="64.0" y="250" text-anchor="middle">2026-10-30</text>
-<text x="144.3" y="250" text-anchor="middle">2026-11-04</text>
-<text x="224.6" y="250" text-anchor="middle">2026-11-09</text>
-<text x="304.9" y="250" text-anchor="middle">2026-11-14</text>
-<text x="385.2" y="250" text-anchor="middle">2026-11-19</text>
-<text x="465.5" y="250" text-anchor="middle">2026-11-24</text>
-<text x="545.8" y="250" text-anchor="middle">2026-11-29</text>
+<text x="157.6" y="250" text-anchor="middle">2026-11-05</text>
+<text x="251.2" y="250" text-anchor="middle">2026-11-11</text>
+<text x="344.8" y="250" text-anchor="middle">2026-11-17</text>
+<text x="438.4" y="250" text-anchor="middle">2026-11-23</text>
+<text x="532.0" y="250" text-anchor="middle">2026-11-29</text>
 <text x="610.0" y="250" text-anchor="middle">now</text>
-<path class="ma_crossover" d="M64.0,180.8L80.1,181.2L96.1,180.7L112.2,177.1L128.2,180.7L144.3,181.3L160.4,171.8L176.4,172.5L192.5,170.4L208.5,164.2L224.6,165.9L240.6,165.1L256.7,163.3L272.8,161.9L288.8,159.4L304.9,149.2L320.9,147.8L337.0,152.5L353.1,149.9L369.1,151.9L385.2,141.6L401.2,126.4L417.3,133.7L433.4,140.2L449.4,140.0L465.5,137.2L481.5,141.6L497.6,144.5L513.6,142.0L529.7,140.1L545.8,142.4L561.8,145.4L577.9,143.5L593.9,145.2L610.0,145.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle class="ma_crossover" cx="64.0" cy="180.8" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="80.1" cy="181.2" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="96.1" cy="180.7" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="112.2" cy="177.1" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="128.2" cy="180.7" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="144.3" cy="181.3" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="160.4" cy="171.8" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="176.4" cy="172.5" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="192.5" cy="170.4" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="208.5" cy="164.2" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="224.6" cy="165.9" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="240.6" cy="165.1" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="256.7" cy="163.3" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="272.8" cy="161.9" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="288.8" cy="159.4" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="304.9" cy="149.2" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="320.9" cy="147.8" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="337.0" cy="152.5" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="353.1" cy="149.9" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="369.1" cy="151.9" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="385.2" cy="141.6" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="401.2" cy="126.4" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="417.3" cy="133.7" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="433.4" cy="140.2" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="449.4" cy="140.0" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="465.5" cy="137.2" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="481.5" cy="141.6" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="497.6" cy="144.5" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="513.6" cy="142.0" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="529.7" cy="140.1" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="545.8" cy="142.4" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="561.8" cy="145.4" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="577.9" cy="143.5" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="593.9" cy="145.2" r="4" stroke="none"/>
-<circle class="ma_crossover" cx="610.0" cy="145.3" r="4" stroke="none"/>
-<path class="breakout" d="M64.0,180.8L80.1,180.8L96.1,181.2L112.2,182.0L128.2,185.2L144.3,188.5L160.4,180.9L176.4,181.9L192.5,176.7L208.5,164.3L224.6,168.3L240.6,163.0L256.7,158.6L272.8,148.4L288.8,137.9L304.9,104.6L320.9,103.3L337.0,118.6L353.1,113.7L369.1,113.4L385.2,84.4L401.2,40.7L417.3,57.9L449.4,70.6L465.5,60.2L481.5,75.4L497.6,82.1L513.6,68.6L529.7,61.5L545.8,70.2L561.8,98.5L577.9,78.8L593.9,69.0L610.0,69.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle class="breakout" cx="64.0" cy="180.8" r="4" stroke="none"/>
-<circle class="breakout" cx="80.1" cy="180.8" r="4" stroke="none"/>
-<circle class="breakout" cx="96.1" cy="181.2" r="4" stroke="none"/>
-<circle class="breakout" cx="112.2" cy="182.0" r="4" stroke="none"/>
-<circle class="breakout" cx="128.2" cy="185.2" r="4" stroke="none"/>
-<circle class="breakout" cx="144.3" cy="188.5" r="4" stroke="none"/>
-<circle class="breakout" cx="160.4" cy="180.9" r="4" stroke="none"/>
-<circle class="breakout" cx="176.4" cy="181.9" r="4" stroke="none"/>
-<circle class="breakout" cx="192.5" cy="176.7" r="4" stroke="none"/>
-<circle class="breakout" cx="208.5" cy="164.3" r="4" stroke="none"/>
-<circle class="breakout" cx="224.6" cy="168.3" r="4" stroke="none"/>
-<circle class="breakout" cx="240.6" cy="163.0" r="4" stroke="none"/>
-<circle class="breakout" cx="256.7" cy="158.6" r="4" stroke="none"/>
-<circle class="breakout" cx="272.8" cy="148.4" r="4" stroke="none"/>
-<circle class="breakout" cx="288.8" cy="137.9" r="4" stroke="none"/>
-<circle class="breakout" cx="304.9" cy="104.6" r="4" stroke="none"/>
-<circle class="breakout" cx="320.9" cy="103.3" r="4" stroke="none"/>
-<circle class="breakout" cx="337.0" cy="118.6" r="4" stroke="none"/>
-<circle class="breakout" cx="353.1" cy="113.7" r="4" stroke="none"/>
-<circle class="breakout" cx="369.1" cy="113.4" r="4" stroke="none"/>
-<circle class="breakout" cx="385.2" cy="84.4" r="4" stroke="none"/>
-<circle class="breakout" cx="401.2" cy="40.7" r="4" stroke="none"/>
-<circle class="breakout" cx="417.3" cy="57.9" r="4" stroke="none"/>
-<circle class="breakout" cx="449.4" cy="70.6" r="4" stroke="none"/>
-<circle class="breakout" cx="465.5" cy="60.2" r="4" stroke="none"/>
-<circle class="breakout" cx="481.5" cy="75.4" r="4" stroke="none"/>
-<circle class="breakout" cx="497.6" cy="82.1" r="4" stroke="none"/>
-<circle class="breakout" cx="513.6" cy="68.6" r="4" stroke="none"/>
-<circle class="breakout" cx="529.7" cy="61.5" r="4" stroke="none"/>
-<circle class="breakout" cx="545.8" cy="70.2" r="4" stroke="none"/>
-<circle class="breakout" cx="561.8" cy="98.5" r="4" stroke="none"/>
-<circle class="breakout" cx="577.9" cy="78.8" r="4" stroke="none"/>
-<circle class="breakout" cx="593.9" cy="69.0" r="4" stroke="none"/>
-<circle class="breakout" cx="610.0" cy="69.3" r="4" stroke="none"/>
-<path class="momentum" d="M64.0,180.8L80.1,180.8L96.1,181.0L112.2,179.8L128.2,181.9L144.3,183.7L160.4,173.5L176.4,174.0L192.5,173.7L208.5,169.7L224.6,171.8L240.6,177.0L256.7,180.6L272.8,175.4L288.8,173.1L304.9,157.2L320.9,157.0L337.0,158.8L353.1,156.2L369.1,154.1L385.2,153.8L401.2,146.3L417.3,143.1L449.4,146.9L465.5,144.0L481.5,147.2L497.6,150.6L513.6,147.4L529.7,148.2L545.8,150.2L561.8,155.1L577.9,162.7L593.9,169.6L610.0,169.7" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle class="momentum" cx="64.0" cy="180.8" r="4" stroke="none"/>
-<circle class="momentum" cx="80.1" cy="180.8" r="4" stroke="none"/>
-<circle class="momentum" cx="96.1" cy="181.0" r="4" stroke="none"/>
-<circle class="momentum" cx="112.2" cy="179.8" r="4" stroke="none"/>
-<circle class="momentum" cx="128.2" cy="181.9" r="4" stroke="none"/>
-<circle class="momentum" cx="144.3" cy="183.7" r="4" stroke="none"/>
-<circle class="momentum" cx="160.4" cy="173.5" r="4" stroke="none"/>
-<circle class="momentum" cx="176.4" cy="174.0" r="4" stroke="none"/>
-<circle class="momentum" cx="192.5" cy="173.7" r="4" stroke="none"/>
-<circle class="momentum" cx="208.5" cy="169.7" r="4" stroke="none"/>
-<circle class="momentum" cx="224.6" cy="171.8" r="4" stroke="none"/>
-<circle class="momentum" cx="240.6" cy="177.0" r="4" stroke="none"/>
-<circle class="momentum" cx="256.7" cy="180.6" r="4" stroke="none"/>
-<circle class="momentum" cx="272.8" cy="175.4" r="4" stroke="none"/>
-<circle class="momentum" cx="288.8" cy="173.1" r="4" stroke="none"/>
-<circle class="momentum" cx="304.9" cy="157.2" r="4" stroke="none"/>
-<circle class="momentum" cx="320.9" cy="157.0" r="4" stroke="none"/>
-<circle class="momentum" cx="337.0" cy="158.8" r="4" stroke="none"/>
-<circle class="momentum" cx="353.1" cy="156.2" r="4" stroke="none"/>
-<circle class="momentum" cx="369.1" cy="154.1" r="4" stroke="none"/>
-<circle class="momentum" cx="385.2" cy="153.8" r="4" stroke="none"/>
-<circle class="momentum" cx="401.2" cy="146.3" r="4" stroke="none"/>
-<circle class="momentum" cx="417.3" cy="143.1" r="4" stroke="none"/>
-<circle class="momentum" cx="449.4" cy="146.9" r="4" stroke="none"/>
-<circle class="momentum" cx="465.5" cy="144.0" r="4" stroke="none"/>
-<circle class="momentum" cx="481.5" cy="147.2" r="4" stroke="none"/>
-<circle class="momentum" cx="497.6" cy="150.6" r="4" stroke="none"/>
-<circle class="momentum" cx="513.6" cy="147.4" r="4" stroke="none"/>
-<circle class="momentum" cx="529.7" cy="148.2" r="4" stroke="none"/>
-<circle class="momentum" cx="545.8" cy="150.2" r="4" stroke="none"/>
-<circle class="momentum" cx="561.8" cy="155.1" r="4" stroke="none"/>
-<circle class="momentum" cx="577.9" cy="162.7" r="4" stroke="none"/>
-<circle class="momentum" cx="593.9" cy="169.6" r="4" stroke="none"/>
-<circle class="momentum" cx="610.0" cy="169.7" r="4" stroke="none"/>
-<path class="ma_crossover" d="M80.1,180.8L96.1,180.8L112.2,180.8L128.2,180.8L144.3,180.8L160.4,180.8L176.4,180.8L192.5,180.8L208.5,180.8L224.6,180.8L240.6,180.8L256.7,180.8L272.8,180.8L288.8,180.8L304.9,180.8L320.9,180.8L337.0,180.8L353.1,180.8L369.1,180.8L385.2,180.8L401.2,180.8L417.3,180.8L433.4,180.8L449.4,180.8L465.5,180.8L481.5,180.8L497.6,180.8L513.6,180.8L529.7,180.8L545.8,180.8L561.8,180.8L577.9,180.8L593.9,182.3L610.0,182.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
-<circle class="ma_crossover" cx="80.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="96.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="112.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="128.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="144.3" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="160.4" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="176.4" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="192.5" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="208.5" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="224.6" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="240.6" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="256.7" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="272.8" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="288.8" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="304.9" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="320.9" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="337.0" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="353.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="369.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="385.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="401.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="417.3" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="433.4" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="449.4" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="465.5" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="481.5" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="497.6" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="513.6" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="529.7" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="545.8" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="561.8" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="577.9" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="593.9" cy="182.3" r="3" style="fill:none" stroke-width="2"/>
-<circle class="ma_crossover" cx="610.0" cy="182.3" r="3" style="fill:none" stroke-width="2"/>
-<path class="breakout" d="M80.1,180.8L96.1,180.8L112.2,180.8L128.2,180.8L144.3,180.8L160.4,180.8L176.4,180.8L192.5,180.8L208.5,180.8L224.6,180.8L240.6,180.8L256.7,180.8L272.8,180.8L288.8,180.8L304.9,180.8L320.9,180.8L337.0,180.8L353.1,180.8L369.1,180.8L385.2,180.8L401.2,180.8L417.3,180.8L433.4,180.0L449.4,180.6L465.5,180.9L481.5,179.2L497.6,179.4L513.6,179.7L529.7,180.4L545.8,180.7L561.8,180.6L577.9,182.0L593.9,182.3L610.0,182.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
-<circle class="breakout" cx="80.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="96.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="112.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="128.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="144.3" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="160.4" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="176.4" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="192.5" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="208.5" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="224.6" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="240.6" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="256.7" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="272.8" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="288.8" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="304.9" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="320.9" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="337.0" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="353.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="369.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="385.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="401.2" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="417.3" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="433.4" cy="180.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="449.4" cy="180.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="465.5" cy="180.9" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="481.5" cy="179.2" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="497.6" cy="179.4" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="513.6" cy="179.7" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="529.7" cy="180.4" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="545.8" cy="180.7" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="561.8" cy="180.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="577.9" cy="182.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="593.9" cy="182.3" r="3" style="fill:none" stroke-width="2"/>
-<circle class="breakout" cx="610.0" cy="182.3" r="3" style="fill:none" stroke-width="2"/>
-<path class="momentum" d="M80.1,180.8L96.1,181.0L112.2,186.2L128.2,185.7L144.3,185.9L160.4,186.9L176.4,186.8L192.5,186.9L208.5,186.6L224.6,186.9L240.6,190.0L256.7,194.3L272.8,194.1L288.8,195.0L304.9,195.0L320.9,195.2L337.0,192.8L353.1,187.5L369.1,185.5L385.2,189.8L401.2,194.0L417.3,195.3L433.4,194.4L449.4,195.2L465.5,197.6L481.5,193.6L497.6,191.6L513.6,194.8L529.7,195.6L545.8,197.0L561.8,194.1L577.9,199.7L593.9,205.3L610.0,205.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
-<circle class="momentum" cx="80.1" cy="180.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="96.1" cy="181.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="112.2" cy="186.2" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="128.2" cy="185.7" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="144.3" cy="185.9" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="160.4" cy="186.9" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="176.4" cy="186.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="192.5" cy="186.9" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="208.5" cy="186.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="224.6" cy="186.9" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="240.6" cy="190.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="256.7" cy="194.3" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="272.8" cy="194.1" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="288.8" cy="195.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="304.9" cy="195.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="320.9" cy="195.2" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="337.0" cy="192.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="353.1" cy="187.5" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="369.1" cy="185.5" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="385.2" cy="189.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="401.2" cy="194.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="417.3" cy="195.3" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="433.4" cy="194.4" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="449.4" cy="195.2" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="465.5" cy="197.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="481.5" cy="193.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="497.6" cy="191.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="513.6" cy="194.8" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="529.7" cy="195.6" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="545.8" cy="197.0" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="561.8" cy="194.1" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="577.9" cy="199.7" r="3" style="fill:none" stroke-width="2"/>
-<circle class="momentum" cx="593.9" cy="205.3" r="3" style="fill:none" stroke-width="2"/>
+<path class="ma_crossover" d="M64.0,184.3L79.6,184.6L95.2,184.2L110.8,181.1L126.4,184.2L142.0,184.7L157.6,176.6L173.2,177.2L188.8,175.3L204.4,170.0L220.0,171.5L235.6,170.9L251.2,169.3L266.8,168.1L282.4,165.9L298.0,157.2L313.6,156.0L329.2,160.0L344.8,157.8L360.4,159.5L376.0,150.6L391.6,137.7L407.2,143.9L422.8,149.4L438.4,149.3L454.0,146.9L469.6,150.7L485.2,153.2L500.8,151.0L516.4,149.4L532.0,151.3L547.6,153.9L563.2,152.3L578.8,153.7L594.4,144.8L610.0,144.7" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="ma_crossover" cx="64.0" cy="184.3" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="79.6" cy="184.6" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="95.2" cy="184.2" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="110.8" cy="181.1" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="126.4" cy="184.2" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="142.0" cy="184.7" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="157.6" cy="176.6" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="173.2" cy="177.2" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="188.8" cy="175.3" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="204.4" cy="170.0" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="220.0" cy="171.5" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="235.6" cy="170.9" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="251.2" cy="169.3" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="266.8" cy="168.1" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="282.4" cy="165.9" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="298.0" cy="157.2" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="313.6" cy="156.0" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="329.2" cy="160.0" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="344.8" cy="157.8" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="360.4" cy="159.5" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="376.0" cy="150.6" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="391.6" cy="137.7" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="407.2" cy="143.9" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="422.8" cy="149.4" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="438.4" cy="149.3" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="454.0" cy="146.9" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="469.6" cy="150.7" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="485.2" cy="153.2" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="500.8" cy="151.0" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="516.4" cy="149.4" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="532.0" cy="151.3" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="547.6" cy="153.9" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="563.2" cy="152.3" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="578.8" cy="153.7" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="594.4" cy="144.8" r="4" stroke="none"/>
+<circle class="ma_crossover" cx="610.0" cy="144.7" r="4" stroke="none"/>
+<path class="breakout" d="M64.0,184.2L79.6,184.3L95.2,184.6L110.8,185.3L126.4,188.0L142.0,190.9L157.6,184.4L173.2,185.2L188.8,180.8L204.4,170.1L220.0,173.6L235.6,169.0L251.2,165.2L266.8,156.5L282.4,147.5L298.0,118.9L313.6,117.8L329.2,130.9L344.8,126.7L360.4,126.5L376.0,101.6L391.6,64.1L407.2,78.9L438.4,89.7L454.0,80.9L469.6,93.8L485.2,99.6L500.8,88.1L516.4,82.0L532.0,89.4L547.6,113.7L563.2,96.8L578.8,88.4L594.4,41.0L610.0,40.7" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="breakout" cx="64.0" cy="184.2" r="4" stroke="none"/>
+<circle class="breakout" cx="79.6" cy="184.3" r="4" stroke="none"/>
+<circle class="breakout" cx="95.2" cy="184.6" r="4" stroke="none"/>
+<circle class="breakout" cx="110.8" cy="185.3" r="4" stroke="none"/>
+<circle class="breakout" cx="126.4" cy="188.0" r="4" stroke="none"/>
+<circle class="breakout" cx="142.0" cy="190.9" r="4" stroke="none"/>
+<circle class="breakout" cx="157.6" cy="184.4" r="4" stroke="none"/>
+<circle class="breakout" cx="173.2" cy="185.2" r="4" stroke="none"/>
+<circle class="breakout" cx="188.8" cy="180.8" r="4" stroke="none"/>
+<circle class="breakout" cx="204.4" cy="170.1" r="4" stroke="none"/>
+<circle class="breakout" cx="220.0" cy="173.6" r="4" stroke="none"/>
+<circle class="breakout" cx="235.6" cy="169.0" r="4" stroke="none"/>
+<circle class="breakout" cx="251.2" cy="165.2" r="4" stroke="none"/>
+<circle class="breakout" cx="266.8" cy="156.5" r="4" stroke="none"/>
+<circle class="breakout" cx="282.4" cy="147.5" r="4" stroke="none"/>
+<circle class="breakout" cx="298.0" cy="118.9" r="4" stroke="none"/>
+<circle class="breakout" cx="313.6" cy="117.8" r="4" stroke="none"/>
+<circle class="breakout" cx="329.2" cy="130.9" r="4" stroke="none"/>
+<circle class="breakout" cx="344.8" cy="126.7" r="4" stroke="none"/>
+<circle class="breakout" cx="360.4" cy="126.5" r="4" stroke="none"/>
+<circle class="breakout" cx="376.0" cy="101.6" r="4" stroke="none"/>
+<circle class="breakout" cx="391.6" cy="64.1" r="4" stroke="none"/>
+<circle class="breakout" cx="407.2" cy="78.9" r="4" stroke="none"/>
+<circle class="breakout" cx="438.4" cy="89.7" r="4" stroke="none"/>
+<circle class="breakout" cx="454.0" cy="80.9" r="4" stroke="none"/>
+<circle class="breakout" cx="469.6" cy="93.8" r="4" stroke="none"/>
+<circle class="breakout" cx="485.2" cy="99.6" r="4" stroke="none"/>
+<circle class="breakout" cx="500.8" cy="88.1" r="4" stroke="none"/>
+<circle class="breakout" cx="516.4" cy="82.0" r="4" stroke="none"/>
+<circle class="breakout" cx="532.0" cy="89.4" r="4" stroke="none"/>
+<circle class="breakout" cx="547.6" cy="113.7" r="4" stroke="none"/>
+<circle class="breakout" cx="563.2" cy="96.8" r="4" stroke="none"/>
+<circle class="breakout" cx="578.8" cy="88.4" r="4" stroke="none"/>
+<circle class="breakout" cx="594.4" cy="41.0" r="4" stroke="none"/>
+<circle class="breakout" cx="610.0" cy="40.7" r="4" stroke="none"/>
+<path class="momentum" d="M64.0,184.2L79.6,184.2L95.2,184.4L110.8,183.4L126.4,185.2L142.0,186.8L157.6,178.0L173.2,178.5L188.8,178.2L204.4,174.8L220.0,176.6L235.6,181.0L251.2,184.1L266.8,179.7L282.4,177.7L298.0,164.0L313.6,163.9L329.2,165.4L344.8,163.2L360.4,161.4L376.0,161.1L391.6,154.7L407.2,152.0L438.4,155.2L454.0,152.7L469.6,155.5L485.2,158.3L500.8,155.6L516.4,156.3L532.0,158.0L547.6,162.2L563.2,168.8L578.8,174.7L594.4,165.9L610.0,165.9" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="momentum" cx="64.0" cy="184.2" r="4" stroke="none"/>
+<circle class="momentum" cx="79.6" cy="184.2" r="4" stroke="none"/>
+<circle class="momentum" cx="95.2" cy="184.4" r="4" stroke="none"/>
+<circle class="momentum" cx="110.8" cy="183.4" r="4" stroke="none"/>
+<circle class="momentum" cx="126.4" cy="185.2" r="4" stroke="none"/>
+<circle class="momentum" cx="142.0" cy="186.8" r="4" stroke="none"/>
+<circle class="momentum" cx="157.6" cy="178.0" r="4" stroke="none"/>
+<circle class="momentum" cx="173.2" cy="178.5" r="4" stroke="none"/>
+<circle class="momentum" cx="188.8" cy="178.2" r="4" stroke="none"/>
+<circle class="momentum" cx="204.4" cy="174.8" r="4" stroke="none"/>
+<circle class="momentum" cx="220.0" cy="176.6" r="4" stroke="none"/>
+<circle class="momentum" cx="235.6" cy="181.0" r="4" stroke="none"/>
+<circle class="momentum" cx="251.2" cy="184.1" r="4" stroke="none"/>
+<circle class="momentum" cx="266.8" cy="179.7" r="4" stroke="none"/>
+<circle class="momentum" cx="282.4" cy="177.7" r="4" stroke="none"/>
+<circle class="momentum" cx="298.0" cy="164.0" r="4" stroke="none"/>
+<circle class="momentum" cx="313.6" cy="163.9" r="4" stroke="none"/>
+<circle class="momentum" cx="329.2" cy="165.4" r="4" stroke="none"/>
+<circle class="momentum" cx="344.8" cy="163.2" r="4" stroke="none"/>
+<circle class="momentum" cx="360.4" cy="161.4" r="4" stroke="none"/>
+<circle class="momentum" cx="376.0" cy="161.1" r="4" stroke="none"/>
+<circle class="momentum" cx="391.6" cy="154.7" r="4" stroke="none"/>
+<circle class="momentum" cx="407.2" cy="152.0" r="4" stroke="none"/>
+<circle class="momentum" cx="438.4" cy="155.2" r="4" stroke="none"/>
+<circle class="momentum" cx="454.0" cy="152.7" r="4" stroke="none"/>
+<circle class="momentum" cx="469.6" cy="155.5" r="4" stroke="none"/>
+<circle class="momentum" cx="485.2" cy="158.3" r="4" stroke="none"/>
+<circle class="momentum" cx="500.8" cy="155.6" r="4" stroke="none"/>
+<circle class="momentum" cx="516.4" cy="156.3" r="4" stroke="none"/>
+<circle class="momentum" cx="532.0" cy="158.0" r="4" stroke="none"/>
+<circle class="momentum" cx="547.6" cy="162.2" r="4" stroke="none"/>
+<circle class="momentum" cx="563.2" cy="168.8" r="4" stroke="none"/>
+<circle class="momentum" cx="578.8" cy="174.7" r="4" stroke="none"/>
+<circle class="momentum" cx="594.4" cy="165.9" r="4" stroke="none"/>
+<circle class="momentum" cx="610.0" cy="165.9" r="4" stroke="none"/>
+<path class="ma_crossover" d="M79.6,184.2L95.2,184.2L110.8,184.2L126.4,184.2L142.0,184.2L157.6,184.2L173.2,184.2L188.8,184.2L204.4,184.2L220.0,184.2L235.6,184.2L251.2,184.2L266.8,184.2L282.4,184.2L298.0,184.2L313.6,184.2L329.2,184.2L344.8,184.2L360.4,184.2L376.0,184.2L391.6,184.2L407.2,184.2L422.8,184.2L438.4,184.2L454.0,184.2L469.6,184.2L485.2,184.2L500.8,184.2L516.4,184.2L532.0,184.2L547.6,184.2L563.2,184.3L578.8,185.6L594.4,185.6L610.0,185.6" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle class="ma_crossover" cx="79.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="95.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="110.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="126.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="142.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="157.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="173.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="188.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="204.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="220.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="235.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="251.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="266.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="282.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="298.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="313.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="329.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="344.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="360.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="376.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="391.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="407.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="422.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="438.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="454.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="469.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="485.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="500.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="516.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="532.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="547.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="563.2" cy="184.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="578.8" cy="185.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="594.4" cy="185.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="ma_crossover" cx="610.0" cy="185.6" r="3" style="fill:none" stroke-width="2"/>
+<path class="breakout" d="M79.6,184.2L95.2,184.2L110.8,184.2L126.4,184.2L142.0,184.2L157.6,184.2L173.2,184.2L188.8,184.2L204.4,184.2L220.0,184.2L235.6,184.2L251.2,184.2L266.8,184.2L282.4,184.2L298.0,184.2L313.6,184.2L329.2,184.2L344.8,184.2L360.4,184.2L376.0,184.2L391.6,184.2L407.2,184.3L422.8,183.6L438.4,184.1L454.0,184.4L469.6,182.9L485.2,183.1L500.8,183.4L516.4,183.9L532.0,184.2L547.6,184.1L563.2,185.3L578.8,185.6L594.4,185.6L610.0,185.6" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle class="breakout" cx="79.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="95.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="110.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="126.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="142.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="157.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="173.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="188.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="204.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="220.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="235.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="251.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="266.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="282.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="298.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="313.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="329.2" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="344.8" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="360.4" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="376.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="391.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="407.2" cy="184.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="422.8" cy="183.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="438.4" cy="184.1" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="454.0" cy="184.4" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="469.6" cy="182.9" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="485.2" cy="183.1" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="500.8" cy="183.4" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="516.4" cy="183.9" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="532.0" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="547.6" cy="184.1" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="563.2" cy="185.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="578.8" cy="185.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="594.4" cy="185.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="breakout" cx="610.0" cy="185.6" r="3" style="fill:none" stroke-width="2"/>
+<path class="momentum" d="M79.6,184.2L95.2,184.5L110.8,188.9L126.4,188.5L142.0,188.7L157.6,189.5L173.2,189.5L188.8,189.6L204.4,189.3L220.0,189.5L235.6,192.2L251.2,195.8L266.8,195.7L282.4,196.5L298.0,196.5L313.6,196.6L329.2,194.6L344.8,190.0L360.4,188.3L376.0,192.0L391.6,195.6L407.2,196.7L422.8,196.0L438.4,196.7L454.0,198.7L469.6,195.2L485.2,193.6L500.8,196.3L516.4,197.0L532.0,198.2L547.6,195.7L563.2,200.5L578.8,205.3L594.4,205.3L610.0,205.3" style="fill:none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle class="momentum" cx="79.6" cy="184.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="95.2" cy="184.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="110.8" cy="188.9" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="126.4" cy="188.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="142.0" cy="188.7" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="157.6" cy="189.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="173.2" cy="189.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="188.8" cy="189.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="204.4" cy="189.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="220.0" cy="189.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="235.6" cy="192.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="251.2" cy="195.8" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="266.8" cy="195.7" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="282.4" cy="196.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="298.0" cy="196.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="313.6" cy="196.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="329.2" cy="194.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="344.8" cy="190.0" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="360.4" cy="188.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="376.0" cy="192.0" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="391.6" cy="195.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="407.2" cy="196.7" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="422.8" cy="196.0" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="438.4" cy="196.7" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="454.0" cy="198.7" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="469.6" cy="195.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="485.2" cy="193.6" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="500.8" cy="196.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="516.4" cy="197.0" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="532.0" cy="198.2" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="547.6" cy="195.7" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="563.2" cy="200.5" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="578.8" cy="205.3" r="3" style="fill:none" stroke-width="2"/>
+<circle class="momentum" cx="594.4" cy="205.3" r="3" style="fill:none" stroke-width="2"/>
 <circle class="momentum" cx="610.0" cy="205.3" r="3" style="fill:none" stroke-width="2"/>
-<text class="lbl" x="620" y="73.3">Breakout</text>
-<text class="lbl" x="620" y="149.3">MA</text>
-<text class="lbl" x="620" y="173.7">Momentum</text>
-<text class="lbl" x="620" y="187.7">Breakout (spot)</text>
-<text class="lbl" x="620" y="201.7">MA (spot)</text>
-<text class="lbl" x="620" y="215.7">Momentum (spot)</text>
+<text class="lbl" x="620" y="44.7">Breakout</text>
+<text class="lbl" x="620" y="148.7">MA</text>
+<text class="lbl" x="620" y="169.9">Momentum</text>
+<text class="lbl" x="620" y="189.6">Breakout (spot)</text>
+<text class="lbl" x="620" y="203.6">MA (spot)</text>
+<text class="lbl" x="620" y="217.6">Momentum (spot)</text>
 </svg>

@@ -2,18 +2,18 @@
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
   "balance": 9373.349407420446,
-  "last_sync": 1796346000000,
+  "last_sync": 1796454000000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 504.21301367825674,
+      "margin": 504.32083236391134,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 4.213013678256999,
+      "funding": 4.32083236391161,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     },
     "ZRO": {
@@ -21,11 +21,11 @@
       "size": 623.1213600099726,
       "entry": 1.604823817922075,
       "leverage": 2,
-      "margin": 504.85195931049515,
+      "margin": 504.9466511771268,
       "mm_rate": 0.1,
       "stop": 1.7332097233558412,
       "opened": 1794118015927,
-      "funding": 4.851959310494911,
+      "funding": 4.946651177126577,
       "signal_id": "ma_crossover-ZRO-short-2026-11-07"
     }
   },
@@ -335,6 +335,10 @@
     {
       "date": "2026-12-03",
       "equity": 10949.35
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 11227.42
     }
   ]
 }

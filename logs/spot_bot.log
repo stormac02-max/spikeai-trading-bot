@@ -256,3 +256,9 @@
 2026-12-04 06:08:51,005 INFO Alpaca: SOL/USD lot was already closed by its stop @ 65.7261
 2026-12-04 06:08:51,165 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,344.84 (-6.6%) | cash 8,782.89 | holding: VVV | on Alpaca: 0
 2026-12-04 06:08:51,166 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,345
+2026-12-05 12:52:45,185 INFO ---- Spot run started ----
+2026-12-05 12:52:45,309 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, TRUMP, UNI, PEPE, AAVE, ADA, DOGE
+2026-12-05 12:52:55,371 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
+2026-12-05 12:52:55,402 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
+2026-12-05 12:52:56,061 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,346.26 (-6.5%) | cash 8,782.89 | holding: VVV | on Alpaca: 0
+2026-12-05 12:52:56,062 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,346
