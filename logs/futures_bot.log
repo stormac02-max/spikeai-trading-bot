@@ -400,3 +400,10 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-05 12:52:44,596 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,570.61 (+5.7%, 3.9% below peak) | cash 8,169.14 | open: ENA short, VVV long, ZRO short
 2026-12-05 12:52:44,597 INFO Scoreboard: MA crossover 20/50 11,227 | Breakout 20/10 14,456 | Momentum 14d, 5 long/5 short 10,571
 2026-12-05 12:52:44,597 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-06 12:39:17,871 INFO ---- Futures run started ----
+2026-12-06 12:39:28,376 INFO Signals use the day ending 2026-12-06 00:00 UTC; 20 coins in the universe
+2026-12-06 12:39:29,200 INFO [MA crossover 20/50] 0 signal(s) | equity 11,236.62 (+12.4%, 1.9% below peak) | cash 9,373.35 | open: NEAR short, ZRO short
+2026-12-06 12:39:34,970 INFO [Breakout 20/10] 0 signal(s) | equity 14,442.83 (+44.4%, 0.1% below peak) | cash 2,853.30 | open: SOL short, ENA short, XRP short, HYPE short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, ZRO short, WLFI short, LIT short, MON short, ADA short, DOGE short
+2026-12-06 12:39:36,324 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,612.82 (+6.1%, 3.6% below peak) | cash 8,169.14 | open: ENA short, VVV long, ZRO short
+2026-12-06 12:39:36,325 INFO Scoreboard: MA crossover 20/50 11,237 | Breakout 20/10 14,443 | Momentum 14d, 5 long/5 short 10,613
+2026-12-06 12:39:36,325 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
