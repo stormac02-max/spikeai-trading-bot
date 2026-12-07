@@ -407,3 +407,29 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-06 12:39:36,324 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,612.82 (+6.1%, 3.6% below peak) | cash 8,169.14 | open: ENA short, VVV long, ZRO short
 2026-12-06 12:39:36,325 INFO Scoreboard: MA crossover 20/50 11,237 | Breakout 20/10 14,443 | Momentum 14d, 5 long/5 short 10,613
 2026-12-06 12:39:36,325 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-07 13:19:53,463 INFO ---- Futures run started ----
+2026-12-07 13:20:36,635 INFO Universe refreshed (weekly, 20 coins): HYPE, ZEC, SOL, NEAR, XRP, XMR, STRK, TRUMP, LIT, PUMP, DOGE, kPEPE, BNB, ENA, VVV, WLFI, AAVE, SUI, XPL, UNI
+2026-12-07 13:20:48,145 INFO Signals use the day ending 2026-12-07 00:00 UTC; 20 coins in the universe
+2026-12-07 13:20:49,183 INFO ZRO: closed short @ 0.70928 (left universe), profit 557.83 after 0.20 fee, funding 5.02
+2026-12-07 13:20:49,184 INFO [MA crossover 20/50] 0 signal(s) | equity 11,227.51 (+12.3%, 1.9% below peak) | cash 10,436.20 | open: NEAR short
+2026-12-07 13:20:55,618 INFO DOGE: closed short @ 0.049897 (stop-loss), profit -80.49 after 0.49 fee, funding -0.65
+2026-12-07 13:20:55,790 INFO ZRO: closed short @ 0.709301 (left universe), profit 512.69 after 0.22 fee, funding 3.78
+2026-12-07 13:20:55,974 INFO MON: closed short @ 0.00731761 (left universe), profit 79.42 after 0.41 fee, funding 0.55
+2026-12-07 13:20:56,147 INFO ADA: closed short @ 0.1305 (left universe), profit -69.80 after 0.48 fee, funding -1.19
+2026-12-07 13:20:56,149 INFO [Breakout 20/10] 0 signal(s) | equity 13,831.58 (+38.3%, 4.3% below peak) | cash 5,297.63 | open: SOL short, ENA short, XRP short, HYPE short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, WLFI short, LIT short
+2026-12-07 13:20:57,670 INFO ZRO: closed short @ 0.709146 (left universe), profit 370.10 after 0.28 fee, funding 1.00
+2026-12-07 13:20:57,858 INFO ENA: closed short @ 0.0924794 (signal), profit 381.18 after 0.28 fee, funding 3.47
+2026-12-07 13:20:58,034 INFO VVV: closed long @ 24.7436 (signal), profit 233.27 after 0.56 fee, funding -10.33
+2026-12-07 13:20:58,224 INFO NEAR: opened long 346.788 @ 2.88361, 2x, margin 500.00, fee 0.45, stop 2.65292, liquidation 1.51769
+2026-12-07 13:20:58,417 INFO HYPE: opened long 15.986 @ 62.5549, 2x, margin 500.00, fee 0.45, stop 57.5505, liquidation 32.9236
+2026-12-07 13:20:58,621 INFO ZEC: opened long 1.23157 @ 811.97, 2x, margin 500.00, fee 0.45, stop 747.012, liquidation 427.353
+2026-12-07 13:20:58,794 INFO kPEPE: opened long 269760 @ 0.003707, 2x, margin 500.00, fee 0.45, stop 0.00341044, liquidation 0.00195105
+2026-12-07 13:20:58,969 INFO STRK: opened long 16276 @ 0.06144, 2x, margin 500.00, fee 0.45, stop 0.0565248, liquidation 0.0341333
+2026-12-07 13:20:59,158 INFO WLFI: opened short 140111 @ 0.00713718, 2x, margin 500.00, fee 0.45, stop 0.00770815, liquidation 0.00973252
+2026-12-07 13:20:59,340 INFO XPL: opened short 42226.2 @ 0.023682, 2x, margin 500.00, fee 0.45, stop 0.0255765, liquidation 0.0338314
+2026-12-07 13:20:59,532 INFO XMR: opened short 3.21636 @ 310.91, 2x, margin 500.00, fee 0.45, stop 335.783, liquidation 423.968
+2026-12-07 13:20:59,714 INFO BNB: opened short 2.15822 @ 463.345, 2x, margin 500.00, fee 0.45, stop 500.413, liquidation 661.922
+2026-12-07 13:21:00,031 INFO TRUMP: opened short 1343.58 @ 0.74428, 2x, margin 500.00, fee 0.45, stop 0.803822, liquidation 1.06326
+2026-12-07 13:21:00,031 INFO [Momentum 14d, 5 long/5 short] 12 signal(s) | equity 10,657.06 (+6.6%, 3.2% below peak) | cash 5,643.33 | open: NEAR long, HYPE long, ZEC long, kPEPE long, STRK long, WLFI short, XPL short, XMR short, BNB short, TRUMP short
+2026-12-07 13:21:00,032 INFO Scoreboard: MA crossover 20/50 11,228 | Breakout 20/10 13,832 | Momentum 14d, 5 long/5 short 10,657
+2026-12-07 13:21:00,032 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.

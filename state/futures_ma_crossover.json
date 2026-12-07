@@ -1,32 +1,20 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 9373.349407420446,
-  "last_sync": 1796540400000,
+  "balance": 10436.204658959074,
+  "last_sync": 1796630400000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 504.39078817907233,
+      "margin": 504.59076125627894,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 4.390788179072638,
+      "funding": 4.590761256279193,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
-    },
-    "ZRO": {
-      "side": "short",
-      "size": 623.1213600099726,
-      "entry": 1.604823817922075,
-      "leverage": 2,
-      "margin": 505.0229723612282,
-      "mm_rate": 0.1,
-      "stop": 1.7332097233558412,
-      "opened": 1794118015927,
-      "funding": 5.022972361228012,
-      "signal_id": "ma_crossover-ZRO-short-2026-11-07"
     }
   },
   "history": [
@@ -197,6 +185,20 @@
       "funding": -0.110099,
       "balance": 9373.349407,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-07 08:20 UTC",
+      "coin": "ZRO",
+      "action": "close",
+      "side": "short",
+      "size": 623.1213600099726,
+      "price": 0.70928,
+      "leverage": 2,
+      "fee": 0.198885,
+      "pnl": 558.032482,
+      "funding": 5.021655,
+      "balance": 10436.204659,
+      "reason": "left universe"
     }
   ],
   "equity_history": [
@@ -343,6 +345,10 @@
     {
       "date": "2026-12-05",
       "equity": 11236.62
+    },
+    {
+      "date": "2026-12-06",
+      "equity": 11227.51
     }
   ]
 }

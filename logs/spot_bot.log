@@ -268,3 +268,17 @@
 2026-12-06 12:39:46,889 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
 2026-12-06 12:39:47,677 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,366.83 (-6.3%) | cash 8,782.89 | holding: VVV | on Alpaca: 0
 2026-12-06 12:39:47,678 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,367
+2026-12-07 13:21:00,512 INFO ---- Spot run started ----
+2026-12-07 13:21:00,700 INFO Alpaca lists 8 of this week's coins: HYPE, SOL, XRP, TRUMP, DOGE, PEPE, AAVE, UNI
+2026-12-07 13:21:11,072 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
+2026-12-07 13:21:11,074 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
+2026-12-07 13:21:11,897 INFO VVV: sold 24.874915 @ 24.7156 (signal), profit $113.26 after fees
+2026-12-07 13:21:12,068 INFO NEAR: bought 172.70558 @ 2.88786 for $500.00 (fee $1.25), stop 2.65683
+2026-12-07 13:21:12,220 INFO HYPE: bought 7.9726921 @ 62.5573 for $500.00 (fee $1.25), stop 57.5527
+2026-12-07 13:21:43,295 WARNING [Momentum 14d, 5 long/5 short, spot] HYPE: Alpaca copy failed: Alpaca buy 2a2ac66d-4849-4ab8-ac41-ad6167c75666 ended as new
+2026-12-07 13:21:43,475 INFO ZEC: bought 0.61265995 @ 814.073 for $500.00 (fee $1.25), stop 748.947
+2026-12-07 13:21:43,641 INFO PEPE: bought 1.3378487e+08 @ 3.728e-06 for $500.00 (fee $1.25), stop 3.42976e-06
+2026-12-07 13:21:43,798 WARNING [Momentum 14d, 5 long/5 short, spot] PEPE: Alpaca copy failed: {"available":"133784871.244635197","balance":"133784871.244635197","code":40310000,"message":"insufficient balance for PEPE (requested: 133784871.2446352, available: 133784871.244635197)","symbol":"USD"}
+2026-12-07 13:21:43,970 INFO STRK: bought 8134.8883 @ 0.06131 for $500.00 (fee $1.25), stop 0.0564052
+2026-12-07 13:21:44,131 INFO [Momentum 14d, 5 long/5 short, spot] 6 signal(s) | equity 9,390.18 (-6.1%) | cash 6,896.15 | holding: NEAR, HYPE, ZEC, PEPE, STRK | on Alpaca: 0
+2026-12-07 13:21:44,133 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,390

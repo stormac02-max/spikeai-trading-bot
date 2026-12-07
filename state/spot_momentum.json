@@ -1,18 +1,66 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 8782.8891903185,
-  "last_sync": 1796540400000,
+  "balance": 6896.151336696694,
+  "last_sync": 1796630400000,
   "positions": {
-    "VVV": {
-      "qty": 24.8749145855775,
-      "gross": 24.937257729902253,
-      "entry": 20.050320103980408,
+    "NEAR": {
+      "qty": 172.70558355095045,
+      "gross": 173.13842962501298,
+      "entry": 2.8878626257781765,
       "cost": 500,
-      "stop": 18.446294495661977,
-      "opened": 1794810984282,
+      "stop": 2.6568336157159225,
+      "opened": 1796631672068,
       "alpaca": null,
-      "signal_id": "momentum-VVV-long-2026-11-15"
+      "signal_id": "momentum-NEAR-long-2026-12-06"
+    },
+    "HYPE": {
+      "qty": 7.97269206881394,
+      "gross": 7.992673753196931,
+      "entry": 62.55728876710483,
+      "cost": 500,
+      "stop": 57.55270566573645,
+      "opened": 1796631672220,
+      "alpaca": {
+        "symbol": "HYPE/USD",
+        "status": "error",
+        "error": "Alpaca buy 2a2ac66d-4849-4ab8-ac41-ad6167c75666 ended as new"
+      },
+      "signal_id": "momentum-HYPE-long-2026-12-06"
+    },
+    "ZEC": {
+      "qty": 0.6126599470293442,
+      "gross": 0.6141954356183902,
+      "entry": 814.0731288512185,
+      "cost": 500,
+      "stop": 748.947278543121,
+      "opened": 1796631703475,
+      "alpaca": null,
+      "signal_id": "momentum-ZEC-long-2026-12-06"
+    },
+    "PEPE": {
+      "qty": 133784871.2446352,
+      "gross": 134120171.67381974,
+      "entry": 3.728e-06,
+      "cost": 500,
+      "stop": 3.4297600000000003e-06,
+      "opened": 1796631703641,
+      "alpaca": {
+        "symbol": "PEPE/USD",
+        "status": "error",
+        "error": "{\"available\":\"133784871.244635197\",\"balance\":\"133784871.244635197\",\"code\":40310000,\"message\":\"insufficient balance for PEPE (requested: 133784871.2446352, available: 133784871.244635197)\",\"symbol\":\"USD\"}"
+      },
+      "signal_id": "momentum-PEPE-long-2026-12-06"
+    },
+    "STRK": {
+      "qty": 8134.888272712445,
+      "gross": 8155.276463872125,
+      "entry": 0.06131,
+      "cost": 500,
+      "stop": 0.0564052,
+      "opened": 1796631703970,
+      "alpaca": null,
+      "signal_id": "momentum-STRK-long-2026-12-06"
     }
   },
   "history": [
@@ -544,6 +592,79 @@
       "pnl": -42.297125,
       "balance": 8782.88919,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-07 08:21 UTC",
+      "coin": "VVV",
+      "action": "sell",
+      "side": "long",
+      "qty": 24.8749145855775,
+      "price": 24.715628354167386,
+      "fee": 1.536998,
+      "pnl": 113.262146,
+      "balance": 9396.151337,
+      "signal_id": "momentum-VVV-long-2026-12-06",
+      "reason": "signal"
+    },
+    {
+      "time": "2026-12-07 08:21 UTC",
+      "coin": "NEAR",
+      "action": "buy",
+      "side": "long",
+      "qty": 172.70558355095045,
+      "price": 2.8878626257781765,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8896.151337,
+      "signal_id": "momentum-NEAR-long-2026-12-06"
+    },
+    {
+      "time": "2026-12-07 08:21 UTC",
+      "coin": "HYPE",
+      "action": "buy",
+      "side": "long",
+      "qty": 7.97269206881394,
+      "price": 62.55728876710483,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8396.151337,
+      "signal_id": "momentum-HYPE-long-2026-12-06"
+    },
+    {
+      "time": "2026-12-07 08:21 UTC",
+      "coin": "ZEC",
+      "action": "buy",
+      "side": "long",
+      "qty": 0.6126599470293442,
+      "price": 814.0731288512185,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7896.151337,
+      "signal_id": "momentum-ZEC-long-2026-12-06"
+    },
+    {
+      "time": "2026-12-07 08:21 UTC",
+      "coin": "PEPE",
+      "action": "buy",
+      "side": "long",
+      "qty": 133784871.2446352,
+      "price": 3.728e-06,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7396.151337,
+      "signal_id": "momentum-PEPE-long-2026-12-06"
+    },
+    {
+      "time": "2026-12-07 08:21 UTC",
+      "coin": "STRK",
+      "action": "buy",
+      "side": "long",
+      "qty": 8134.888272712445,
+      "price": 0.06131,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6896.151337,
+      "signal_id": "momentum-STRK-long-2026-12-06"
     }
   ],
   "equity_history": [
@@ -686,7 +807,11 @@
     {
       "date": "2026-12-05",
       "equity": 9366.83
+    },
+    {
+      "date": "2026-12-06",
+      "equity": 9390.18
     }
   ],
-  "last_rebalance": "2026-11-29"
+  "last_rebalance": "2026-12-06"
 }
