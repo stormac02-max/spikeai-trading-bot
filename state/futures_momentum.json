@@ -1,115 +1,55 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 5643.328724886198,
-  "last_sync": 1796630400000,
+  "balance": 7740.957307705137,
+  "last_sync": 1796724000000,
   "positions": {
     "NEAR": {
       "side": "long",
       "size": 346.7876386962552,
       "entry": 2.8836091267828645,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.6891347923426,
       "mm_rate": 0.05,
       "stop": 2.6529203966402353,
       "opened": 1796631658224,
-      "funding": 0.0,
+      "funding": -0.31086520765735526,
       "signal_id": "momentum-NEAR-long-2026-12-06"
-    },
-    "HYPE": {
-      "side": "long",
-      "size": 15.985965470386061,
-      "entry": 62.55487051141804,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.05,
-      "stop": 57.5504808705046,
-      "opened": 1796631658417,
-      "funding": 0.0,
-      "signal_id": "momentum-HYPE-long-2026-12-06"
-    },
-    "ZEC": {
-      "side": "long",
-      "size": 1.231572595046615,
-      "entry": 811.97,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.05,
-      "stop": 747.0124000000001,
-      "opened": 1796631658621,
-      "funding": 0.0,
-      "signal_id": "momentum-ZEC-long-2026-12-06"
     },
     "kPEPE": {
       "side": "long",
       "size": 269759.9136768276,
       "entry": 0.003707,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.7885959356893,
       "mm_rate": 0.05,
       "stop": 0.00341044,
       "opened": 1796631658794,
-      "funding": 0.0,
+      "funding": 0.7885959356892366,
       "signal_id": "momentum-kPEPE-long-2026-12-06"
-    },
-    "STRK": {
-      "side": "long",
-      "size": 16276.041666666666,
-      "entry": 0.06144,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.1,
-      "stop": 0.05652480000000001,
-      "opened": 1796631658969,
-      "funding": 0.0,
-      "signal_id": "momentum-STRK-long-2026-12-06"
     },
     "WLFI": {
       "side": "short",
       "size": 140111.38542396636,
       "entry": 0.007137178730865277,
       "leverage": 2,
-      "margin": 500,
+      "margin": 496.60057574432375,
       "mm_rate": 0.1,
       "stop": 0.0077081530293345,
       "opened": 1796631659158,
-      "funding": 0.0,
+      "funding": -3.3994242556762426,
       "signal_id": "momentum-WLFI-short-2026-12-06"
-    },
-    "XPL": {
-      "side": "short",
-      "size": 42226.19008404071,
-      "entry": 0.023681984995798797,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.05,
-      "stop": 0.025576543795462703,
-      "opened": 1796631659340,
-      "funding": 0.0,
-      "signal_id": "momentum-XPL-short-2026-12-06"
-    },
-    "XMR": {
-      "side": "short",
-      "size": 3.2163648644302207,
-      "entry": 310.91,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.1,
-      "stop": 335.78280000000007,
-      "opened": 1796631659532,
-      "funding": 0.0,
-      "signal_id": "momentum-XMR-short-2026-12-06"
     },
     "BNB": {
       "side": "short",
       "size": 2.15821849773365,
       "entry": 463.3451159139365,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.97171081187685,
       "mm_rate": 0.05,
       "stop": 500.4127251870515,
       "opened": 1796631659714,
-      "funding": 0.0,
+      "funding": -0.02828918812308073,
       "signal_id": "momentum-BNB-short-2026-12-06"
     },
     "TRUMP": {
@@ -117,11 +57,11 @@
       "size": 1343.5803729779113,
       "entry": 0.74428,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.59985983922456,
       "mm_rate": 0.05,
       "stop": 0.8038224000000002,
       "opened": 1796631660031,
-      "funding": 0.0,
+      "funding": -0.4001401607755145,
       "signal_id": "momentum-TRUMP-short-2026-12-06"
     }
   },
@@ -1198,6 +1138,76 @@
       "funding": 0.0,
       "balance": 5643.328725,
       "signal_id": "momentum-TRUMP-short-2026-12-06"
+    },
+    {
+      "time": "2026-12-07 20:00 UTC",
+      "coin": "HYPE",
+      "action": "close",
+      "side": "long",
+      "size": 15.985965470386061,
+      "price": 57.5504808705046,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.042463,
+      "balance": 6062.872261,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-07 16:00 UTC",
+      "coin": "ZEC",
+      "action": "close",
+      "side": "long",
+      "size": 1.231572595046615,
+      "price": 747.0124000000001,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.074791,
+      "balance": 6482.383471,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-07 09:00 UTC",
+      "coin": "STRK",
+      "action": "close",
+      "side": "long",
+      "size": 16276.041666666666,
+      "price": 0.05652480000000001,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": 0.0,
+      "balance": 6901.969471,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-07 15:00 UTC",
+      "coin": "XPL",
+      "action": "close",
+      "side": "short",
+      "size": 42226.19008404071,
+      "price": 0.025576543795462703,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": -0.205607,
+      "balance": 7321.277863,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-08 07:00 UTC",
+      "coin": "XMR",
+      "action": "close",
+      "side": "short",
+      "size": 3.2163648644302207,
+      "price": 335.78280000000007,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": 0.165444,
+      "balance": 7740.957308,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1344,6 +1354,10 @@
     {
       "date": "2026-12-06",
       "equity": 10657.06
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 10254.73
     }
   ]
 }
