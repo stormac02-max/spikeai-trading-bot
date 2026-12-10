@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 7740.957307705137,
-  "last_sync": 1796814000000,
+  "balance": 8154.676229010298,
+  "last_sync": 1796911200000,
   "positions": {
     "NEAR": {
       "side": "long",
       "size": 346.7876386962552,
       "entry": 2.8836091267828645,
       "leverage": 2,
-      "margin": 499.5244865470412,
+      "margin": 499.4213160834001,
       "mm_rate": 0.05,
       "stop": 2.6529203966402353,
       "opened": 1796631658224,
-      "funding": -0.4755134529587896,
+      "funding": -0.5786839165999255,
       "signal_id": "momentum-NEAR-long-2026-12-06"
     },
     "kPEPE": {
@@ -21,35 +21,23 @@
       "size": 269759.9136768276,
       "entry": 0.003707,
       "leverage": 2,
-      "margin": 500.98156798235755,
+      "margin": 502.30492841480964,
       "mm_rate": 0.05,
       "stop": 0.00341044,
       "opened": 1796631658794,
-      "funding": 0.9815679823577018,
+      "funding": 2.3049284148098197,
       "signal_id": "momentum-kPEPE-long-2026-12-06"
-    },
-    "WLFI": {
-      "side": "short",
-      "size": 140111.38542396636,
-      "entry": 0.007137178730865277,
-      "leverage": 2,
-      "margin": 494.51249621555263,
-      "mm_rate": 0.1,
-      "stop": 0.0077081530293345,
-      "opened": 1796631659158,
-      "funding": -5.487503784447301,
-      "signal_id": "momentum-WLFI-short-2026-12-06"
     },
     "BNB": {
       "side": "short",
       "size": 2.15821849773365,
       "entry": 463.3451159139365,
       "leverage": 2,
-      "margin": 500.0684651570318,
+      "margin": 500.22441499607663,
       "mm_rate": 0.05,
       "stop": 500.4127251870515,
       "opened": 1796631659714,
-      "funding": 0.06846515703187502,
+      "funding": 0.22441499607673415,
       "signal_id": "momentum-BNB-short-2026-12-06"
     },
     "TRUMP": {
@@ -57,11 +45,11 @@
       "size": 1343.5803729779113,
       "entry": 0.74428,
       "leverage": 2,
-      "margin": 498.90653150752,
+      "margin": 497.9317137292982,
       "mm_rate": 0.05,
       "stop": 0.8038224000000002,
       "opened": 1796631660031,
-      "funding": -1.0934684924799805,
+      "funding": -2.0682862707018863,
       "signal_id": "momentum-TRUMP-short-2026-12-06"
     }
   },
@@ -1208,6 +1196,20 @@
       "funding": 0.165444,
       "balance": 7740.957308,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-09 16:00 UTC",
+      "coin": "WLFI",
+      "action": "close",
+      "side": "short",
+      "size": 140111.38542396636,
+      "price": 0.0077081530293345,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": -5.795079,
+      "balance": 8154.676229,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1362,6 +1364,10 @@
     {
       "date": "2026-12-08",
       "equity": 10210.47
+    },
+    {
+      "date": "2026-12-09",
+      "equity": 10112.17
     }
   ]
 }
