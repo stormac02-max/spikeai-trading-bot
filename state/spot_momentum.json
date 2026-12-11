@@ -1,19 +1,9 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 8269.259961696695,
-  "last_sync": 1796911200000,
+  "balance": 8726.962836696695,
+  "last_sync": 1797001200000,
   "positions": {
-    "NEAR": {
-      "qty": 172.70558355095045,
-      "gross": 173.13842962501298,
-      "entry": 2.8878626257781765,
-      "cost": 500,
-      "stop": 2.6568336157159225,
-      "opened": 1796631672068,
-      "alpaca": null,
-      "signal_id": "momentum-NEAR-long-2026-12-06"
-    },
     "PEPE": {
       "qty": 133784871.2446352,
       "gross": 134120171.67381974,
@@ -667,6 +657,18 @@
       "pnl": -42.297125,
       "balance": 8269.259962,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-10 20:00 UTC",
+      "coin": "NEAR",
+      "action": "sell",
+      "side": "long",
+      "qty": 172.70558355095045,
+      "price": 2.6568336157159225,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 8726.962837,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -825,6 +827,10 @@
     {
       "date": "2026-12-09",
       "equity": 9236.79
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 9189.32
     }
   ],
   "last_rebalance": "2026-12-06"

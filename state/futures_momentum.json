@@ -1,31 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 8154.676229010298,
-  "last_sync": 1796911200000,
+  "balance": 8573.834972256709,
+  "last_sync": 1797001200000,
   "positions": {
-    "NEAR": {
-      "side": "long",
-      "size": 346.7876386962552,
-      "entry": 2.8836091267828645,
-      "leverage": 2,
-      "margin": 499.4213160834001,
-      "mm_rate": 0.05,
-      "stop": 2.6529203966402353,
-      "opened": 1796631658224,
-      "funding": -0.5786839165999255,
-      "signal_id": "momentum-NEAR-long-2026-12-06"
-    },
     "kPEPE": {
       "side": "long",
       "size": 269759.9136768276,
       "entry": 0.003707,
       "leverage": 2,
-      "margin": 502.30492841480964,
+      "margin": 502.64231738260037,
       "mm_rate": 0.05,
       "stop": 0.00341044,
       "opened": 1796631658794,
-      "funding": 2.3049284148098197,
+      "funding": 2.6423173826004867,
       "signal_id": "momentum-kPEPE-long-2026-12-06"
     },
     "BNB": {
@@ -33,11 +21,11 @@
       "size": 2.15821849773365,
       "entry": 463.3451159139365,
       "leverage": 2,
-      "margin": 500.22441499607663,
+      "margin": 499.9353845829085,
       "mm_rate": 0.05,
       "stop": 500.4127251870515,
       "opened": 1796631659714,
-      "funding": 0.22441499607673415,
+      "funding": -0.06461541709130919,
       "signal_id": "momentum-BNB-short-2026-12-06"
     },
     "TRUMP": {
@@ -45,11 +33,11 @@
       "size": 1343.5803729779113,
       "entry": 0.74428,
       "leverage": 2,
-      "margin": 497.9317137292982,
+      "margin": 497.42762090582187,
       "mm_rate": 0.05,
       "stop": 0.8038224000000002,
       "opened": 1796631660031,
-      "funding": -2.0682862707018863,
+      "funding": -2.5723790941782663,
       "signal_id": "momentum-TRUMP-short-2026-12-06"
     }
   },
@@ -1210,6 +1198,20 @@
       "funding": -5.795079,
       "balance": 8154.676229,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-10 20:00 UTC",
+      "coin": "NEAR",
+      "action": "close",
+      "side": "long",
+      "size": 346.7876386962552,
+      "price": 2.6529203966402353,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.427257,
+      "balance": 8573.834972,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1368,6 +1370,10 @@
     {
       "date": "2026-12-09",
       "equity": 10112.17
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 10060.0
     }
   ]
 }
