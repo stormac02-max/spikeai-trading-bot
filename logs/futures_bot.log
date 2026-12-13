@@ -475,3 +475,11 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-12 19:51:52,828 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,078.54 (+0.8%, 8.4% below peak) | cash 8,573.83 | open: kPEPE long, BNB short, TRUMP short
 2026-12-12 19:51:52,830 INFO Scoreboard: MA crossover 20/50 11,317 | Breakout 20/10 13,961 | Momentum 14d, 5 long/5 short 10,079
 2026-12-12 19:51:52,830 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-13 18:31:45,782 INFO ---- Futures run started ----
+2026-12-13 18:31:54,828 INFO Signals use the day ending 2026-12-13 00:00 UTC; 20 coins in the universe
+2026-12-13 18:31:55,092 INFO [MA crossover 20/50] 0 signal(s) | equity 11,320.14 (+13.2%, 1.1% below peak) | cash 10,436.20 | open: NEAR short
+2026-12-13 18:31:58,602 INFO NEAR: opened short 398.046 @ 2.51227, 2x, margin 500.00, fee 0.45, stop 2.71326, liquidation 3.58896
+2026-12-13 18:31:58,603 INFO [Breakout 20/10] 1 signal(s) | equity 13,843.16 (+38.4%, 4.2% below peak) | cash 4,797.18 | open: SOL short, ENA short, XRP short, HYPE short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, WLFI short, LIT short, NEAR short
+2026-12-13 18:31:59,411 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,075.05 (+0.8%, 8.4% below peak) | cash 8,573.83 | open: kPEPE long, BNB short, TRUMP short
+2026-12-13 18:31:59,412 INFO Scoreboard: MA crossover 20/50 11,320 | Breakout 20/10 13,843 | Momentum 14d, 5 long/5 short 10,075
+2026-12-13 18:31:59,412 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
