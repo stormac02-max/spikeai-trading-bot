@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 8726.962836696695,
-  "last_sync": 1797166800000,
+  "balance": 6726.962836696695,
+  "last_sync": 1797256800000,
   "positions": {
     "PEPE": {
       "qty": 133784871.2446352,
@@ -17,6 +17,54 @@
         "error": "{\"available\":\"133784871.244635197\",\"balance\":\"133784871.244635197\",\"code\":40310000,\"message\":\"insufficient balance for PEPE (requested: 133784871.2446352, available: 133784871.244635197)\",\"symbol\":\"USD\"}"
       },
       "signal_id": "momentum-PEPE-long-2026-12-06"
+    },
+    "ENA": {
+      "qty": 4870.60546875,
+      "gross": 4882.8125,
+      "entry": 0.1024,
+      "cost": 500,
+      "stop": 0.09420800000000001,
+      "opened": 1797257688080,
+      "alpaca": null,
+      "signal_id": "momentum-ENA-long-2026-12-13"
+    },
+    "TRUMP": {
+      "qty": 620.4901716844987,
+      "gross": 622.0452848967406,
+      "entry": 0.8038,
+      "cost": 500,
+      "stop": 0.739496,
+      "opened": 1797257688247,
+      "alpaca": {
+        "symbol": "TRUMP/USD",
+        "qty": 620.490171683,
+        "entry": 0.803796894,
+        "buy_order": "a5393e49-5c7d-4bd1-8231-9be34369a214",
+        "stop_order": "8866de53-f078-46bb-95a1-b0397645ccc7",
+        "stop": 0.739493142,
+        "status": "open"
+      },
+      "signal_id": "momentum-TRUMP-long-2026-12-13"
+    },
+    "PONS": {
+      "qty": 3565.618732029244,
+      "gross": 3574.555119828816,
+      "entry": 0.1398775465026106,
+      "cost": 500,
+      "stop": 0.12868734278240176,
+      "opened": 1797257688547,
+      "alpaca": null,
+      "signal_id": "momentum-PONS-long-2026-12-13"
+    },
+    "STRK": {
+      "qty": 12982.746647039954,
+      "gross": 13015.284859187923,
+      "entry": 0.03841637009174128,
+      "cost": 500,
+      "stop": 0.03534306048440198,
+      "opened": 1797257688753,
+      "alpaca": null,
+      "signal_id": "momentum-STRK-long-2026-12-13"
     }
   },
   "history": [
@@ -669,6 +717,54 @@
       "pnl": -42.297125,
       "balance": 8726.962837,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-14 14:14 UTC",
+      "coin": "ENA",
+      "action": "buy",
+      "side": "long",
+      "qty": 4870.60546875,
+      "price": 0.1024,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8226.962837,
+      "signal_id": "momentum-ENA-long-2026-12-13"
+    },
+    {
+      "time": "2026-12-14 14:14 UTC",
+      "coin": "TRUMP",
+      "action": "buy",
+      "side": "long",
+      "qty": 620.4901716844987,
+      "price": 0.8038,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7726.962837,
+      "signal_id": "momentum-TRUMP-long-2026-12-13"
+    },
+    {
+      "time": "2026-12-14 14:14 UTC",
+      "coin": "PONS",
+      "action": "buy",
+      "side": "long",
+      "qty": 3565.618732029244,
+      "price": 0.1398775465026106,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7226.962837,
+      "signal_id": "momentum-PONS-long-2026-12-13"
+    },
+    {
+      "time": "2026-12-14 14:14 UTC",
+      "coin": "STRK",
+      "action": "buy",
+      "side": "long",
+      "qty": 12982.746647039954,
+      "price": 0.03841637009174128,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6726.962837,
+      "signal_id": "momentum-STRK-long-2026-12-13"
     }
   ],
   "equity_history": [
@@ -839,7 +935,11 @@
     {
       "date": "2026-12-12",
       "equity": 9211.4
+    },
+    {
+      "date": "2026-12-13",
+      "equity": 9200.19
     }
   ],
-  "last_rebalance": "2026-12-06"
+  "last_rebalance": "2026-12-13"
 }

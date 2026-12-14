@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-07",
+  "refreshed": "2026-12-14",
   "kind": "weekly",
   "coins": [
     "HYPE",
@@ -7,20 +7,20 @@
     "SOL",
     "NEAR",
     "XRP",
+    "ENA",
     "XMR",
     "STRK",
-    "TRUMP",
     "LIT",
-    "PUMP",
-    "DOGE",
-    "kPEPE",
-    "BNB",
-    "ENA",
-    "VVV",
-    "WLFI",
     "AAVE",
-    "SUI",
+    "PUMP",
+    "VVV",
+    "kPEPE",
+    "DOGE",
     "XPL",
-    "UNI"
+    "PONS",
+    "BNB",
+    "ADA",
+    "UNI",
+    "TRUMP"
   ]
 }
