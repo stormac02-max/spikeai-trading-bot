@@ -1,29 +1,29 @@
 # SpikeAI paper trading
 
-_Updated **Mon 14 Dec 2026, 19:14 PKT** (Mon 09:14 ET). Refreshed after every daily run. Paper trading only: no real money._
+_Updated **Wed 16 Dec 2026, 00:35 PKT** (Tue 14:35 ET). Refreshed after every daily run. Paper trading only: no real money._
 
 ## Strategy test: MA crossover vs breakout vs momentum
 
-**13 days left** in the evaluation (until 2026-12-27), then the best strategy is kept.  
+**12 days left** in the evaluation (until 2026-12-27), then the best strategy is kept.  
 Each simulated account started with $10,000. Futures: 2x, long and short, $500 margin per trade. Spot: 1x, buy-only, $500 per buy, copied to Alpaca for coins it lists. Both use an 8% stop.
 
 ### Futures
 
 | Strategy | Value | Return | Below peak | Open | Closed (won) | Fees | Funding |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| 🔵 MA crossover 20/50 | **$11,326.70** | +13.27% | −1.07% | 1 | 6 (3) | $5.35 | +$1.30 |
-| 🟠 Breakout 20/10 | **$13,788.39** | +37.88% | −4.62% | 11 | 23 (10) | $24.94 | −$37.61 |
-| 🟢 Momentum 14d, 5 long/5 short | **$9,987.10** | −0.13% | −9.24% | 10 | 41 (12) | $40.11 | −$32.87 |
+| 🔵 MA crossover 20/50 | **$11,351.51** | +13.52% | −0.86% | 2 | 6 (3) | $5.80 | +$1.48 |
+| 🟠 Breakout 20/10 | **$13,800.45** | +38.00% | −4.54% | 12 | 23 (10) | $25.39 | −$40.02 |
+| 🟢 Momentum 14d, 5 long/5 short | **$10,039.03** | +0.39% | −8.77% | 7 | 44 (12) | $41.36 | −$31.02 |
 
-**Futures leader:** 🟠 Breakout 20/10, $2,461.69 ahead of MA crossover 20/50.
+**Futures leader:** 🟠 Breakout 20/10, $2,448.94 ahead of MA crossover 20/50.
 
 ### Spot
 
 | Strategy | Value | Return | Below peak | Held | Closed (won) | Fees | On Alpaca |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| 🔵 MA crossover 20/50 | **$9,957.70** | −0.42% | −0.42% | 0 | 1 (0) | $2.40 | 0 |
+| 🔵 MA crossover 20/50 | **$9,957.57** | −0.42% | −0.42% | 1 | 1 (0) | $3.65 | 0 |
 | 🟠 Breakout 20/10 | **$9,957.70** | −0.42% | −0.83% | 0 | 1 (0) | $2.40 | 0 |
-| 🟢 Momentum 14d, 5 long/5 short | **$9,200.19** | −8.00% | −8.00% | 5 | 24 (2) | $64.39 | 1 |
+| 🟢 Momentum 14d, 5 long/5 short | **$9,177.30** | −8.23% | −8.23% | 2 | 27 (2) | $67.83 | 0 |
 
 _Spot: no clear leader yet._
 
@@ -79,7 +79,8 @@ _Solid lines = futures, dashed = spot._
 | 2026-12-11 | $11,316.89 | $13,960.83 | $10,078.54 | $9,957.70 | $9,957.70 | $9,211.67 |
 | 2026-12-12 | $11,320.14 | $13,843.16 | $10,075.05 | $9,957.70 | $9,957.70 | $9,211.40 |
 | 2026-12-13 | $11,326.33 | $13,784.22 | $9,991.16 | $9,957.70 | $9,957.70 | $9,200.19 |
-| now | $11,326.70 | $13,788.39 | $9,987.10 | $9,957.70 | $9,957.70 | $9,200.19 |
+| 2026-12-14 | $11,356.19 | $13,807.36 | $10,042.29 | $9,957.57 | $9,957.70 | $9,177.30 |
+| now | $11,351.51 | $13,800.45 | $10,039.03 | $9,957.57 | $9,957.70 | $9,177.30 |
 
 </details>
 
@@ -87,33 +88,30 @@ _Solid lines = futures, dashed = spot._
 
 | Strategy | Coin | Side | Entry → now | Profit | To stop | To liquidation / Alpaca |
 |---|---|---|---|--:|--:|--:|
-| 🔵 MA | **NEAR** | ▼ Short | 4.0459 → 2.4868 | +$385.35 (+76.3%) | ✅ 75.7% | ✅ 133.2% |
-| 🟠 Breakout | **SOL** | ▼ Short | 91.244 → 57.669 | +$367.97 (+73.3%) | ✅ 70.9% | ✅ 131.9% |
-| 🟠 Breakout | **ENA** | ▼ Short | 0.1646 → 0.10239 | +$377.94 (+74.9%) | ✅ 73.6% | ✅ 130.4% |
-| 🟠 Breakout | **XRP** | ▼ Short | 1.1619 → 0.77643 | +$331.76 (+66.4%) | ✅ 61.6% | ✅ 118.9% |
-| 🟠 Breakout | **HYPE** | ▼ Short | 71.8649 → 62.248 | +$133.82 (+26.4%) | ✅ 24.7% | ✅ 65.7% |
-| 🟠 Breakout | **UNI** | ▼ Short | 6.1326 → 4.0173 | +$344.93 (+68.9%) | ✅ 64.9% | ✅ 118.2% |
-| 🟠 Breakout | **BNB** | ▼ Short | 632.05 → 447.44 | +$292.09 (+58.2%) | ✅ 52.6% | ✅ 102.1% |
-| 🟠 Breakout | **AAVE** | ▼ Short | 111.00 → 90.095 | +$188.36 (+37.8%) | ✅ 33.1% | ✅ 75.8% |
-| 🟠 Breakout | **XMR** | ▼ Short | 490.83 → 340.21 | +$306.87 (+61.3%) | ✅ 55.8% | ✅ 96.8% |
-| 🟠 Breakout | **kPEPE** | ▼ Short | 0.003924 → 0.003585 | +$86.39 (+17.7%) | ✅ 18.2% | ✅ 55.2% |
-| 🟠 Breakout | **LIT** | ▼ Short | 2.1231 → 2.121 | +$0.99 (+0.2%) | ✅ 8.1% | ✅ 36.6% |
-| 🟠 Breakout | **NEAR** | ▼ Short | 2.5123 → 2.4868 | +$10.14 (+2.0%) | ✅ 9.1% | ✅ 44.3% |
-| 🟢 Momentum | **kPEPE** | ▲ Long | 0.003707 → 0.003585 | −$32.91 (−6.5%) | ⚠️ 4.9% | ✅ 45.9% |
-| 🟢 Momentum | **BNB** | ▼ Short | 463.35 → 447.44 | +$34.33 (+6.9%) | ✅ 11.8% | ✅ 48.0% |
-| 🟢 Momentum | **ENA** | ▲ Long | 0.10246 → 0.10239 | −$0.68 (−0.1%) | ✅ 7.9% | ✅ 47.3% |
-| 🟢 Momentum | **TRUMP** | ▲ Long | 0.80202 → 0.80199 | −$0.04 (−0.0%) | ✅ 8.0% | ✅ 47.4% |
-| 🟢 Momentum | **PONS** | ▲ Long | 0.13984 → 0.13977 | −$0.47 (−0.1%) | ✅ 8.0% | ✅ 40.0% |
-| 🟢 Momentum | **STRK** | ▲ Long | 0.03833 → 0.03831 | −$0.52 (−0.1%) | ✅ 8.0% | ✅ 44.4% |
-| 🟢 Momentum | **XPL** | ▼ Short | 0.025829 → 0.02582 | +$0.34 (+0.1%) | ✅ 8.0% | ✅ 36.4% |
-| 🟢 Momentum | **LIT** | ▼ Short | 2.1207 → 2.121 | −$0.15 (−0.0%) | ✅ 8.0% | ✅ 36.3% |
-| 🟢 Momentum | **SOL** | ▼ Short | 57.673 → 57.669 | +$0.07 (+0.0%) | ✅ 8.0% | ✅ 46.4% |
-| 🟢 Momentum | **DOGE** | ▼ Short | 0.047647 → 0.047649 | −$0.05 (−0.0%) | ✅ 8.0% | ✅ 42.8% |
-| 🟢 Momentum (spot) | **PEPE** | ▲ Long | 0.000003728 → 0.000003579 | −$22.38 (−4.5%) | ⚠️ 4.2% | 🔴 copy failed |
-| 🟢 Momentum (spot) | **ENA** | ▲ Long | 0.1024 → 0.1025 | −$2.01 (−0.4%) | ✅ 8.1% | not on Alpaca |
-| 🟢 Momentum (spot) | **TRUMP** | ▲ Long | 0.8038 → 0.8038 | −$2.50 (−0.5%) | ✅ 8.0% | ✅ copied |
-| 🟢 Momentum (spot) | **PONS** | ▲ Long | 0.13988 → 0.1396 | −$3.48 (−0.7%) | ✅ 7.8% | not on Alpaca |
-| 🟢 Momentum (spot) | **STRK** | ▲ Long | 0.038416 → 0.03841 | −$2.58 (−0.5%) | ✅ 8.0% | not on Alpaca |
+| 🔵 MA | **NEAR** | ▼ Short | 4.0459 → 2.3745 | +$413.11 (+81.8%) | ✅ 84.0% | ✅ 144.3% |
+| 🔵 MA | **STRK** | ▲ Long | 0.04481 → 0.04469 | −$2.68 (−0.5%) | ✅ 7.8% | ✅ 44.3% |
+| 🟠 Breakout | **SOL** | ▼ Short | 91.244 → 56.327 | +$382.68 (+76.2%) | ✅ 74.9% | ✅ 137.4% |
+| 🟠 Breakout | **ENA** | ▼ Short | 0.1646 → 0.10178 | +$381.65 (+75.6%) | ✅ 74.7% | ✅ 131.8% |
+| 🟠 Breakout | **XRP** | ▼ Short | 1.1619 → 0.75525 | +$349.99 (+70.1%) | ✅ 66.2% | ✅ 125.1% |
+| 🟠 Breakout | **HYPE** | ▼ Short | 71.8649 → 65.2163 | +$92.52 (+18.2%) | ✅ 19.0% | ✅ 58.2% |
+| 🟠 Breakout | **UNI** | ▼ Short | 6.1326 → 3.9514 | +$355.67 (+71.0%) | ✅ 67.6% | ✅ 121.8% |
+| 🟠 Breakout | **BNB** | ▼ Short | 632.05 → 438.76 | +$305.82 (+60.9%) | ✅ 55.6% | ✅ 106.1% |
+| 🟠 Breakout | **AAVE** | ▼ Short | 111.00 → 87.299 | +$213.55 (+42.9%) | ✅ 37.3% | ✅ 81.4% |
+| 🟠 Breakout | **XMR** | ▼ Short | 490.83 → 356.74 | +$273.19 (+54.6%) | ✅ 48.6% | ✅ 87.6% |
+| 🟠 Breakout | **kPEPE** | ▼ Short | 0.003924 → 0.003492 | +$110.09 (+22.6%) | ✅ 21.4% | ✅ 59.2% |
+| 🟠 Breakout | **LIT** | ▼ Short | 2.1231 → 2.257 | −$63.07 (−12.6%) | 🔴 1.6% | ✅ 28.2% |
+| 🟠 Breakout | **NEAR** | ▼ Short | 2.5123 → 2.3745 | +$54.84 (+11.0%) | ✅ 14.3% | ✅ 51.2% |
+| 🟠 Breakout | **ZEC** | ▼ Short | 636.17 → 636.65 | −$0.75 (−0.2%) | ✅ 7.9% | ✅ 42.7% |
+| 🟢 Momentum | **BNB** | ▼ Short | 463.35 → 438.76 | +$53.06 (+10.6%) | ✅ 14.1% | ✅ 50.9% |
+| 🟢 Momentum | **ENA** | ▲ Long | 0.10246 → 0.10178 | −$6.64 (−1.3%) | ✅ 7.4% | ✅ 47.0% |
+| 🟢 Momentum | **STRK** | ▲ Long | 0.03833 → 0.04469 | +$165.93 (+33.0%) | ✅ 21.1% | ✅ 52.6% |
+| 🟢 Momentum | **XPL** | ▼ Short | 0.025829 → 0.023992 | +$71.11 (+14.2%) | ✅ 16.3% | ✅ 46.8% |
+| 🟢 Momentum | **LIT** | ▼ Short | 2.1207 → 2.257 | −$64.28 (−12.9%) | 🔴 1.5% | ✅ 28.0% |
+| 🟢 Momentum | **SOL** | ▼ Short | 57.673 → 56.327 | +$23.34 (+4.7%) | ✅ 10.6% | ✅ 49.8% |
+| 🟢 Momentum | **DOGE** | ▼ Short | 0.047647 → 0.045326 | +$48.70 (+9.7%) | ✅ 13.5% | ✅ 50.2% |
+| 🔵 MA (spot) | **STRK** | ▲ Long | 0.04472 → 0.04482 | −$1.38 (−0.3%) | ✅ 8.2% | not on Alpaca |
+| 🟢 Momentum (spot) | **ENA** | ▲ Long | 0.1024 → 0.1017 | −$5.90 (−1.2%) | ✅ 7.4% | not on Alpaca |
+| 🟢 Momentum (spot) | **STRK** | ▲ Long | 0.038416 → 0.04482 | +$80.43 (+16.1%) | ✅ 21.1% | not on Alpaca |
 
 _Distance = how far the price can still move against the position. ✅ over 5% · ⚠️ 2–5% · 🔴 under 2%. Spot can't be liquidated; its last column shows whether the trade is copied to Alpaca._
 
@@ -121,48 +119,48 @@ _Distance = how far the price can still move against the position. ✅ over 5% �
 
 | Time (PKT) | Strategy | Coin | What | Price | Result |
 |---|---|---|---|--:|--:|
+| Wed 16 Dec, 00:35 | 🔵 MA | **STRK** | Opened long | 0.04481 | fee $0.45 |
+| Wed 16 Dec, 00:35 | 🟠 Breakout | **ZEC** | Opened short | 636.17 | fee $0.45 |
+| Wed 16 Dec, 00:35 | 🔵 MA (spot) | **STRK** | Bought | 0.04472 | fee $1.25 |
+| Tue 15 Dec, 11:00 | 🟢 Momentum | **PONS** | Stopped out | 0.12865 | −$80.60 |
+| Tue 15 Dec, 11:00 | 🟢 Momentum (spot) | **PONS** | Stopped out | 0.12869 | −$42.30 |
+| Tue 15 Dec, 10:00 | 🟢 Momentum | **kPEPE** | Stopped out | 0.0034104 | −$76.95 |
+| Tue 15 Dec, 09:00 | 🟢 Momentum (spot) | **PEPE** | Stopped out | 0.0000034298 | −$42.30 |
+| Tue 15 Dec, 02:00 | 🟢 Momentum | **TRUMP** | Stopped out | 0.73786 | −$80.12 |
+| Tue 15 Dec, 02:00 | 🟢 Momentum (spot) | **TRUMP** | Stopped out (Alpaca: stopped on Alpaca) | 0.7395 | −$42.30 |
 | Mon 14 Dec, 19:14 | 🟠 Breakout | **WLFI** | Closed | 0.006821 | +$545.54 |
 | Mon 14 Dec, 19:14 | 🟢 Momentum | **ENA** | Opened long | 0.10246 | fee $0.45 |
 | Mon 14 Dec, 19:14 | 🟢 Momentum | **TRUMP** | Opened long | 0.80202 | fee $0.45 |
 | Mon 14 Dec, 19:14 | 🟢 Momentum | **PONS** | Opened long | 0.13984 | fee $0.45 |
 | Mon 14 Dec, 19:14 | 🟢 Momentum | **STRK** | Opened long | 0.03833 | fee $0.45 |
 | Mon 14 Dec, 19:14 | 🟢 Momentum | **XPL** | Opened short | 0.025829 | fee $0.45 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum | **LIT** | Opened short | 2.1207 | fee $0.45 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum | **SOL** | Opened short | 57.673 | fee $0.45 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum | **DOGE** | Opened short | 0.047647 | fee $0.45 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum (spot) | **ENA** | Bought | 0.1024 | fee $1.25 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum (spot) | **TRUMP** | Bought | 0.8038 | fee $1.25 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum (spot) | **PONS** | Bought | 0.13988 | fee $1.25 |
-| Mon 14 Dec, 19:14 | 🟢 Momentum (spot) | **STRK** | Bought | 0.038416 | fee $1.25 |
-| Mon 14 Dec, 14:00 | 🟢 Momentum | **TRUMP** | Stopped out | 0.80382 | −$86.33 |
-| Sun 13 Dec, 18:31 | 🟠 Breakout | **NEAR** | Opened short | 2.5123 | fee $0.45 |
 
-### Signal board (daily candle of 2026-12-13)
+### Signal board (daily candle of 2026-12-14)
 
 What each strategy sees per coin. 🔔 = the condition for a trade is met.
 
 | Coin | MA: 20d vs 50d | Breakout: vs 20-day range | Momentum: 14d return |
 |---|---|---|---|
-| **HYPE** | below (−10.9%) | +17.4% to high / −11.2% to low | −6.8% (#8) |
-| **ZEC** | below (−18.9%) | +36.3% to high / −8.0% to low | −4.0% (#7) |
-| **SOL** | below (−15.9%) | +36.6% to high / −9.5% to low | −19.5% (#18) 🔔 bottom 5: short |
-| **NEAR** | below (−13.7%) | +42.2% to high / −1.7% to low | −15.4% (#14) |
-| **XRP** | below (−15.6%) | +30.6% to high / −17.6% to low | −16.4% (#15) |
-| **ENA** | below (−24.3%) | +14.5% to high / −23.1% to low | +1.4% (#5) 🔔 top 5: long |
-| **XMR** | below (−23.0%) | +47.9% to high / −33.7% to low | −12.5% (#11) |
-| **STRK** | below (−1.0%) | +112.7% to high / −36.3% to low | +31.8% (#1) 🔔 top 5: long |
-| **LIT** | below (−15.2%) | +48.6% to high / −19.4% to low | −27.1% (#19) 🔔 bottom 5: short |
-| **AAVE** | below (−16.4%) | +18.1% to high / −21.4% to low | −1.7% (#6) |
-| **PUMP** | below (−19.7%) | +24.2% to high / −18.5% to low | −9.3% (#10) |
-| **VVV** | above (+5.9%) | +30.7% to high / −13.4% to low | −8.6% (#9) |
-| **kPEPE** | below (−14.2%) | +6.5% to high / −30.7% to low | +4.3% (#3) 🔔 top 5: long |
-| **DOGE** | below (−15.1%) | +27.0% to high / −13.1% to low | −16.7% (#16) 🔔 bottom 5: short |
-| **XPL** | below (−26.8%) | +88.8% to high / −16.9% to low | −43.0% (#20) 🔔 bottom 5: short |
-| **PONS** | below (−25.2%) | +9.6% to high / −52.7% to low | +21.6% (#2) 🔔 top 5: long |
-| **BNB** | below (−16.2%) | +30.7% to high / −11.1% to low | −19.1% (#17) 🔔 bottom 5: short |
-| **ADA** | below (−14.9%) | +26.5% to high / −10.8% to low | −14.3% (#12) |
-| **UNI** | below (−21.5%) | +34.0% to high / −14.8% to low | −14.9% (#13) |
-| **TRUMP** | below (−26.5%) | +51.5% to high / −13.5% to low | +3.2% (#4) 🔔 top 5: long |
+| **HYPE** | below (−10.4%) | +18.5% to high / −10.3% to low | −10.5% (#8) |
+| **ZEC** | below (−18.5%) | 🔔 below 20d low | −25.1% (#17) 🔔 bottom 5: short |
+| **SOL** | below (−15.8%) | +32.9% to high / −7.0% to low | −23.0% (#16) 🔔 bottom 5: short |
+| **NEAR** | below (−13.4%) | 🔔 below 20d low | −27.0% (#18) 🔔 bottom 5: short |
+| **XRP** | below (−15.6%) | +32.4% to high / −13.2% to low | −20.9% (#12) |
+| **ENA** | below (−23.0%) | +14.4% to high / −21.7% to low | −4.6% (#5) 🔔 top 5: long |
+| **XMR** | below (−23.9%) | +50.2% to high / −32.7% to low | −10.4% (#7) |
+| **STRK** | above (+0.8%) 🔔 crossed up | +93.4% to high / −42.1% to low | +42.5% (#1) 🔔 top 5: long |
+| **LIT** | below (−15.2%) | +55.7% to high / −15.6% to low | −30.9% (#19) 🔔 bottom 5: short |
+| **AAVE** | below (−16.0%) | +14.6% to high / −18.3% to low | −9.5% (#6) |
+| **PUMP** | below (−18.9%) | +29.9% to high / −14.8% to low | −17.5% (#10) |
+| **VVV** | above (+5.6%) | +42.3% to high / −5.7% to low | −11.8% (#9) |
+| **kPEPE** | below (−13.8%) | +10.3% to high / −28.2% to low | −2.8% (#4) 🔔 top 5: long |
+| **DOGE** | below (−15.0%) | +32.8% to high / −9.2% to low | −22.8% (#15) |
+| **XPL** | below (−27.4%) | +101.1% to high / −11.5% to low | −46.4% (#20) 🔔 bottom 5: short |
+| **PONS** | below (−22.4%) | +18.6% to high / −48.8% to low | +10.9% (#2) 🔔 top 5: long |
+| **BNB** | below (−16.3%) | +32.1% to high / −8.2% to low | −21.6% (#14) |
+| **ADA** | below (−14.8%) | +30.7% to high / −6.3% to low | −20.1% (#11) |
+| **UNI** | below (−21.5%) | +32.3% to high / −11.1% to low | −21.4% (#13) |
+| **TRUMP** | below (−25.7%) | +52.0% to high / −13.2% to low | −2.3% (#3) 🔔 top 5: long |
 
 _Momentum trades its top/bottom 5 at the Monday rebalance; MA and breakout act at each daily run. Spot uses the same signals but only buys: a short signal just sells what it holds._
 
@@ -174,10 +172,10 @@ _The 20 most-traded Hyperliquid futures over the past week, excluding BTC and ET
 
 ## Alpaca paper account
 
-Value **$49,417.77** · cash $44,347.41 · account ending YUU8  
-Holding: 2 MU (−$346.03), 1.33785e+08 PEPEUSD (−$12.04), 620.49 TRUMPUSD (−$3.43)
+Value **$49,344.09** · cash $44,804.66 · account ending YUU8  
+Holding: 2 MU (−$353.54), 1.33785e+08 PEPEUSD (−$40.14)
 
-**1** simulated spot trade(s) copied and open · 🔴 1 copy error(s): see the spot log. Copies use the same number of coins as the simulation, with a real stop order on Alpaca.
+**0** simulated spot trade(s) copied and open. Copies use the same number of coins as the simulation, with a real stop order on Alpaca.
 
 Crypto spot bot: no coins on its watchlist yet (daily 00:15 UTC). Stock bot: stopped.
 

@@ -333,3 +333,14 @@
 2026-12-14 19:14:48,753 INFO STRK: bought 12982.747 @ 0.0384164 for $500.00 (fee $1.25), stop 0.0353431
 2026-12-14 19:14:48,931 INFO [Momentum 14d, 5 long/5 short, spot] 4 signal(s) | equity 9,200.19 (-8.0%) | cash 6,726.96 | holding: PEPE, ENA, TRUMP, PONS, STRK | on Alpaca: 1
 2026-12-14 19:14:48,932 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,200
+2026-12-16 00:35:11,100 INFO ---- Spot run started ----
+2026-12-16 00:35:12,439 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, AAVE, PEPE, DOGE, ADA, UNI, TRUMP
+2026-12-16 00:35:22,169 INFO STRK: bought 11152.728 @ 0.04472 for $500.00 (fee $1.25), stop 0.0411424
+2026-12-16 00:35:22,390 INFO [MA crossover 20/50, spot] 1 signal(s) | equity 9,957.57 (-0.4%) | cash 9,457.70 | holding: STRK | on Alpaca: 0
+2026-12-16 00:35:22,392 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
+2026-12-16 00:35:22,603 INFO PEPE: sold 1.3378487e+08 @ 3.42976e-06 (stop-loss), profit $-42.30 after fees
+2026-12-16 00:35:23,647 INFO TRUMP: sold 620.49017 @ 0.739496 (stop-loss), profit $-42.30 after fees
+2026-12-16 00:35:24,130 INFO PONS: sold 3565.6187 @ 0.128687 (stop-loss), profit $-42.30 after fees
+2026-12-16 00:35:25,049 INFO Alpaca: TRUMP/USD lot was already closed by its stop @ 0.738759
+2026-12-16 00:35:25,270 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,177.30 (-8.2%) | cash 8,100.07 | holding: ENA, STRK | on Alpaca: 0
+2026-12-16 00:35:25,272 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,177

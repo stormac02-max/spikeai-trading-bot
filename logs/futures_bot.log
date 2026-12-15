@@ -501,3 +501,15 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-14 19:14:36,912 INFO [Momentum 14d, 5 long/5 short] 8 signal(s) | equity 9,991.16 (-0.1%, 9.2% below peak) | cash 4,983.90 | open: kPEPE long, BNB short, ENA long, TRUMP long, PONS long, STRK long, XPL short, LIT short, SOL short, DOGE short
 2026-12-14 19:14:36,914 INFO Scoreboard: MA crossover 20/50 11,326 | Breakout 20/10 13,784 | Momentum 14d, 5 long/5 short 9,991
 2026-12-14 19:14:36,914 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-16 00:34:53,213 INFO ---- Futures run started ----
+2026-12-16 00:35:02,958 INFO Signals use the day ending 2026-12-15 00:00 UTC; 20 coins in the universe
+2026-12-16 00:35:03,494 INFO STRK: opened long 22316.4 @ 0.04481, 2x, margin 500.00, fee 0.45, stop 0.0412252, liquidation 0.0248944
+2026-12-16 00:35:03,494 INFO [MA crossover 20/50] 1 signal(s) | equity 11,356.19 (+13.6%, 0.8% below peak) | cash 9,935.75 | open: NEAR short, STRK long
+2026-12-16 00:35:07,369 INFO ZEC: opened short 1.57191 @ 636.17, 2x, margin 500.00, fee 0.45, stop 687.064, liquidation 908.814
+2026-12-16 00:35:07,369 INFO [Breakout 20/10] 1 signal(s) | equity 13,807.36 (+38.1%, 4.5% below peak) | cash 5,342.27 | open: SOL short, ENA short, XRP short, HYPE short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, LIT short, NEAR short, ZEC short
+2026-12-16 00:35:07,664 INFO kPEPE: closed long @ 0.00341044 (stop-loss), profit -80.41 after 0.41 fee, funding 3.47
+2026-12-16 00:35:08,582 INFO TRUMP: closed long @ 0.737858 (stop-loss), profit -80.41 after 0.41 fee, funding 0.29
+2026-12-16 00:35:08,875 INFO PONS: closed long @ 0.128649 (stop-loss), profit -80.41 after 0.41 fee, funding -0.18
+2026-12-16 00:35:10,432 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,042.29 (+0.4%, 8.7% below peak) | cash 6,246.24 | open: BNB short, ENA long, STRK long, XPL short, LIT short, SOL short, DOGE short
+2026-12-16 00:35:10,433 INFO Scoreboard: MA crossover 20/50 11,356 | Breakout 20/10 13,807 | Momentum 14d, 5 long/5 short 10,042
+2026-12-16 00:35:10,434 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
