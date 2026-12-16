@@ -344,3 +344,10 @@
 2026-12-16 00:35:25,049 INFO Alpaca: TRUMP/USD lot was already closed by its stop @ 0.738759
 2026-12-16 00:35:25,270 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,177.30 (-8.2%) | cash 8,100.07 | holding: ENA, STRK | on Alpaca: 0
 2026-12-16 00:35:25,272 INFO Spot scoreboard: MA crossover 20/50 9,958 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,177
+2026-12-16 16:46:35,460 INFO ---- Spot run started ----
+2026-12-16 16:46:35,613 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, AAVE, PEPE, DOGE, ADA, UNI, TRUMP
+2026-12-16 16:46:45,638 INFO STRK: sold 11152.728 @ 0.0411424 (stop-loss), profit $-42.30 after fees
+2026-12-16 16:46:45,940 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,915.41 (-0.8%) | cash 9,915.41 | holding: none | on Alpaca: 0
+2026-12-16 16:46:45,943 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,957.70 (-0.4%) | cash 9,957.70 | holding: none | on Alpaca: 0
+2026-12-16 16:46:47,254 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,121.47 (-8.8%) | cash 8,100.07 | holding: ENA, STRK | on Alpaca: 0
+2026-12-16 16:46:47,256 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 9,958 | Momentum 14d, 5 long/5 short 9,121

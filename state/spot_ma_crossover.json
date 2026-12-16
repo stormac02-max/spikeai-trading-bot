@@ -1,20 +1,9 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 9457.702874999999,
-  "last_sync": 1797361200000,
-  "positions": {
-    "STRK": {
-      "qty": 11152.72808586762,
-      "gross": 11180.679785330947,
-      "entry": 0.04472,
-      "cost": 500,
-      "stop": 0.0411424,
-      "opened": 1797363322169,
-      "alpaca": null,
-      "signal_id": "ma_crossover-STRK-long-2026-12-14"
-    }
-  },
+  "balance": 9915.40575,
+  "last_sync": 1797418800000,
+  "positions": {},
   "history": [
     {
       "time": "2026-12-02 21:38 UTC",
@@ -51,6 +40,18 @@
       "pnl": 0.0,
       "balance": 9457.702875,
       "signal_id": "ma_crossover-STRK-long-2026-12-14"
+    },
+    {
+      "time": "2026-12-16 08:00 UTC",
+      "coin": "STRK",
+      "action": "sell",
+      "side": "long",
+      "qty": 11152.72808586762,
+      "price": 0.0411424,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 9915.40575,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -229,6 +230,10 @@
     {
       "date": "2026-12-14",
       "equity": 9957.57
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 9915.41
     }
   ],
   "last_rebalance": "2026-12-13"

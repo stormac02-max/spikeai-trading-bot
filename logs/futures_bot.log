@@ -513,3 +513,11 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-16 00:35:10,432 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,042.29 (+0.4%, 8.7% below peak) | cash 6,246.24 | open: BNB short, ENA long, STRK long, XPL short, LIT short, SOL short, DOGE short
 2026-12-16 00:35:10,433 INFO Scoreboard: MA crossover 20/50 11,356 | Breakout 20/10 13,807 | Momentum 14d, 5 long/5 short 10,042
 2026-12-16 00:35:10,434 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-16 16:46:16,306 INFO ---- Futures run started ----
+2026-12-16 16:46:26,646 INFO Signals use the day ending 2026-12-16 00:00 UTC; 20 coins in the universe
+2026-12-16 16:46:27,447 INFO STRK: closed long @ 0.0412252 (stop-loss), profit -80.41 after 0.41 fee, funding 0.59
+2026-12-16 16:46:27,449 INFO [MA crossover 20/50] 0 signal(s) | equity 11,312.68 (+13.1%, 1.2% below peak) | cash 10,355.93 | open: NEAR short
+2026-12-16 16:46:32,112 INFO [Breakout 20/10] 0 signal(s) | equity 14,035.34 (+40.4%, 2.9% below peak) | cash 5,342.27 | open: SOL short, ENA short, XRP short, HYPE short, UNI short, BNB short, AAVE short, XMR short, kPEPE short, LIT short, NEAR short, ZEC short
+2026-12-16 16:46:34,718 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,074.64 (+0.7%, 8.4% below peak) | cash 6,246.24 | open: BNB short, ENA long, STRK long, XPL short, LIT short, SOL short, DOGE short
+2026-12-16 16:46:34,720 INFO Scoreboard: MA crossover 20/50 11,313 | Breakout 20/10 14,035 | Momentum 14d, 5 long/5 short 10,075
+2026-12-16 16:46:34,720 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
