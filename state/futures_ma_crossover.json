@@ -2,18 +2,18 @@
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
   "balance": 10355.928179490875,
-  "last_sync": 1797483600000,
+  "last_sync": 1797570000000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 505.55336175007005,
+      "margin": 505.67276956778204,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 5.553361750070434,
+      "funding": 5.672769567782192,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     }
   },
@@ -417,6 +417,10 @@
     {
       "date": "2026-12-16",
       "equity": 11291.81
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 11308.6
     }
   ]
 }

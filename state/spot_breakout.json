@@ -1,9 +1,20 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 9957.702875,
-  "last_sync": 1797483600000,
-  "positions": {},
+  "balance": 9457.702875,
+  "last_sync": 1797570000000,
+  "positions": {
+    "ENA": {
+      "qty": 4281.115879828326,
+      "gross": 4291.845493562231,
+      "entry": 0.1165,
+      "cost": 500,
+      "stop": 0.10718000000000001,
+      "opened": 1797571706180,
+      "alpaca": null,
+      "signal_id": "breakout-ENA-long-2026-12-17"
+    }
+  },
   "history": [
     {
       "time": "2026-11-22 06:54 UTC",
@@ -28,6 +39,18 @@
       "pnl": -42.297125,
       "balance": 9957.702875,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-18 05:28 UTC",
+      "coin": "ENA",
+      "action": "buy",
+      "side": "long",
+      "qty": 4281.115879828326,
+      "price": 0.1165,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 9457.702875,
+      "signal_id": "breakout-ENA-long-2026-12-17"
     }
   ],
   "equity_history": [
@@ -214,6 +237,10 @@
     {
       "date": "2026-12-16",
       "equity": 9957.7
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 9956.88
     }
   ],
   "last_rebalance": "2026-12-13"
