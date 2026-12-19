@@ -2,7 +2,7 @@
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
   "balance": 9915.40575,
-  "last_sync": 1797570000000,
+  "last_sync": 1797656400000,
   "positions": {},
   "history": [
     {
@@ -241,6 +241,10 @@
     },
     {
       "date": "2026-12-17",
+      "equity": 9915.41
+    },
+    {
+      "date": "2026-12-18",
       "equity": 9915.41
     }
   ],

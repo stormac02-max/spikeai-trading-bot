@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 9457.702875,
-  "last_sync": 1797570000000,
+  "balance": 8457.702875,
+  "last_sync": 1797656400000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -13,6 +13,34 @@
       "opened": 1797571706180,
       "alpaca": null,
       "signal_id": "breakout-ENA-long-2026-12-17"
+    },
+    "VVV": {
+      "qty": 17.5628565391929,
+      "gross": 17.606873723501653,
+      "entry": 28.398,
+      "cost": 500,
+      "stop": 26.126160000000002,
+      "opened": 1797657488766,
+      "alpaca": null,
+      "signal_id": "breakout-VVV-long-2026-12-18"
+    },
+    "PEPE": {
+      "qty": 120909090.9090909,
+      "gross": 121212121.2121212,
+      "entry": 4.125e-06,
+      "cost": 500,
+      "stop": 3.7950000000000005e-06,
+      "opened": 1797657488950,
+      "alpaca": {
+        "symbol": "PEPE/USD",
+        "qty": 120909090.9090909,
+        "entry": 4.133e-06,
+        "buy_order": "52af7550-02bf-4088-a54a-c47f46889dae",
+        "stop_order": "424b3add-04a1-464e-81f8-65e7c52a2839",
+        "stop": 3.802e-06,
+        "status": "open"
+      },
+      "signal_id": "breakout-PEPE-long-2026-12-18"
     }
   },
   "history": [
@@ -51,6 +79,30 @@
       "pnl": 0.0,
       "balance": 9457.702875,
       "signal_id": "breakout-ENA-long-2026-12-17"
+    },
+    {
+      "time": "2026-12-19 05:18 UTC",
+      "coin": "VVV",
+      "action": "buy",
+      "side": "long",
+      "qty": 17.5628565391929,
+      "price": 28.398,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8957.702875,
+      "signal_id": "breakout-VVV-long-2026-12-18"
+    },
+    {
+      "time": "2026-12-19 05:18 UTC",
+      "coin": "PEPE",
+      "action": "buy",
+      "side": "long",
+      "qty": 120909090.9090909,
+      "price": 4.125e-06,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8457.702875,
+      "signal_id": "breakout-PEPE-long-2026-12-18"
     }
   ],
   "equity_history": [
@@ -241,6 +293,10 @@
     {
       "date": "2026-12-17",
       "equity": 9956.88
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 9974.93
     }
   ],
   "last_rebalance": "2026-12-13"

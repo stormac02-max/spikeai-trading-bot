@@ -540,3 +540,15 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-18 10:28:14,666 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,126.12 (+1.3%, 8.0% below peak) | cash 6,663.59 | open: BNB short, ENA long, STRK long, XPL short, SOL short, DOGE short
 2026-12-18 10:28:14,669 INFO Scoreboard: MA crossover 20/50 11,309 | Breakout 20/10 13,618 | Momentum 14d, 5 long/5 short 10,126
 2026-12-18 10:28:14,669 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-19 10:17:40,677 INFO ---- Futures run started ----
+2026-12-19 10:17:50,607 INFO Signals use the day ending 2026-12-19 00:00 UTC; 20 coins in the universe
+2026-12-19 10:17:51,006 INFO [MA crossover 20/50] 0 signal(s) | equity 11,258.49 (+12.6%, 1.7% below peak) | cash 10,355.93 | open: NEAR short
+2026-12-19 10:17:54,691 INFO AAVE: closed short @ 96.5931 (signal), profit 129.43 after 0.39 fee, funding -2.39
+2026-12-19 10:17:54,835 INFO VVV: opened long 35.163 @ 28.439, 2x, margin 500.00, fee 0.45, stop 26.1639, liquidation 17.0634
+2026-12-19 10:17:54,968 INFO kPEPE: closed short @ 0.004132 (signal), profit -53.48 after 0.47 fee, funding -11.97
+2026-12-19 10:17:55,100 INFO kPEPE: opened long 242014 @ 0.004132, 2x, margin 500.00, fee 0.45, stop 0.00380144, liquidation 0.00217474
+2026-12-19 10:17:55,234 INFO UNI: closed short @ 4.4354 (signal), profit 276.43 after 0.33 fee, funding 1.30
+2026-12-19 10:17:55,234 INFO [Breakout 20/10] 5 signal(s) | equity 13,182.70 (+31.8%, 8.8% below peak) | cash 7,314.80 | open: SOL short, XRP short, HYPE short, BNB short, XMR short, NEAR short, ENA long, VVV long, kPEPE long
+2026-12-19 10:17:57,245 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 9,998.40 (-0.0%, 9.1% below peak) | cash 6,663.59 | open: BNB short, ENA long, STRK long, XPL short, SOL short, DOGE short
+2026-12-19 10:17:57,247 INFO Scoreboard: MA crossover 20/50 11,258 | Breakout 20/10 13,183 | Momentum 14d, 5 long/5 short 9,998
+2026-12-19 10:17:57,247 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
