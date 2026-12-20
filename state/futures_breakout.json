@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 7314.8025925333895,
-  "last_sync": 1797656400000,
+  "balance": 8046.2608662037765,
+  "last_sync": 1797742800000,
   "positions": {
     "SOL": {
       "side": "short",
       "size": 10.959624742448819,
       "entry": 91.244,
       "leverage": 2,
-      "margin": 502.499765845588,
+      "margin": 502.6502544305689,
       "mm_rate": 0.025,
       "stop": 98.54352,
       "opened": 1793688734937,
-      "funding": 2.499765845587655,
+      "funding": 2.6502544305685842,
       "signal_id": "breakout-SOL-short-2026-11-02"
     },
     "XRP": {
@@ -21,11 +21,11 @@
       "size": 860.6592649969878,
       "entry": 1.1619,
       "leverage": 2,
-      "margin": 499.84244133889626,
+      "margin": 500.0194777413302,
       "mm_rate": 0.025,
       "stop": 1.254852,
       "opened": 1794031365757,
-      "funding": -0.15755866110422656,
+      "funding": 0.019477741329717864,
       "signal_id": "breakout-XRP-short-2026-11-06"
     },
     "HYPE": {
@@ -33,11 +33,11 @@
       "size": 13.914999025937883,
       "entry": 71.86489902988686,
       "leverage": 2,
-      "margin": 508.09444142587074,
+      "margin": 508.3117467103922,
       "mm_rate": 0.05,
       "stop": 77.6140909522778,
       "opened": 1794378584860,
-      "funding": 8.094441425871667,
+      "funding": 8.31174671039319,
       "signal_id": "breakout-HYPE-short-2026-11-10"
     },
     "BNB": {
@@ -45,35 +45,23 @@
       "size": 1.5821432956253463,
       "entry": 632.0540009018256,
       "leverage": 2,
-      "margin": 502.8370385680481,
+      "margin": 503.0523914094285,
       "mm_rate": 0.05,
       "stop": 682.6183209739717,
       "opened": 1794552591542,
-      "funding": 2.837038568048759,
+      "funding": 3.052391409429067,
       "signal_id": "breakout-BNB-short-2026-11-12"
-    },
-    "XMR": {
-      "side": "short",
-      "size": 2.037357056989751,
-      "entry": 490.831980859323,
-      "leverage": 2,
-      "margin": 499.1293113919258,
-      "mm_rate": 0.1,
-      "stop": 530.0985393280689,
-      "opened": 1794724706298,
-      "funding": -0.8706886080748008,
-      "signal_id": "breakout-XMR-short-2026-11-14"
     },
     "NEAR": {
       "side": "short",
       "size": 398.04559748427675,
       "entry": 2.512274991408493,
       "leverage": 2,
-      "margin": 501.40167353002073,
+      "margin": 501.68882561427375,
       "mm_rate": 0.05,
       "stop": 2.713256990721173,
       "opened": 1797168718602,
-      "funding": 1.4016735300205936,
+      "funding": 1.6888256142737383,
       "signal_id": "breakout-NEAR-short-2026-12-12"
     },
     "ENA": {
@@ -81,11 +69,11 @@
       "size": 8575.405076316241,
       "entry": 0.11661256711497209,
       "leverage": 2,
-      "margin": 499.71022527128923,
+      "margin": 499.3820745329364,
       "mm_rate": 0.05,
       "stop": 0.10728356174577433,
       "opened": 1797571691975,
-      "funding": -0.2897747287107057,
+      "funding": -0.6179254670635612,
       "signal_id": "breakout-ENA-long-2026-12-17"
     },
     "VVV": {
@@ -93,11 +81,11 @@
       "size": 35.16299602686263,
       "entry": 28.43898737286362,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.7109087467775,
       "mm_rate": 0.16666666666666666,
       "stop": 26.163868383034533,
       "opened": 1797657474835,
-      "funding": 0.0,
+      "funding": -0.2890912532225001,
       "signal_id": "breakout-VVV-long-2026-12-18"
     },
     "kPEPE": {
@@ -105,11 +93,11 @@
       "size": 242013.5527589545,
       "entry": 0.004132,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.90683599963705,
       "mm_rate": 0.05,
       "stop": 0.0038014400000000005,
       "opened": 1797657475100,
-      "funding": 0.0,
+      "funding": -0.09316400036302036,
       "signal_id": "breakout-kPEPE-long-2026-12-18"
     }
   },
@@ -1058,6 +1046,21 @@
       "balance": 7314.802593,
       "signal_id": "breakout-UNI-short-2026-12-18",
       "reason": "signal"
+    },
+    {
+      "time": "2026-12-20 05:07 UTC",
+      "coin": "XMR",
+      "action": "close",
+      "side": "short",
+      "size": 2.037357056989751,
+      "price": 376.78,
+      "leverage": 2,
+      "fee": 0.345436,
+      "pnl": 232.364608,
+      "funding": -0.560898,
+      "balance": 8046.260866,
+      "signal_id": "breakout-XMR-short-2026-12-19",
+      "reason": "signal"
     }
   ],
   "equity_history": [
@@ -1252,6 +1255,10 @@
     {
       "date": "2026-12-18",
       "equity": 13182.7
+    },
+    {
+      "date": "2026-12-19",
+      "equity": 13296.16
     }
   ]
 }
