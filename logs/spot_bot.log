@@ -379,3 +379,15 @@
 2026-12-20 10:07:46,558 INFO [Breakout 20/10, spot] 0 signal(s) | equity 10,021.19 (+0.2%) | cash 8,457.70 | holding: ENA, VVV, PEPE | on Alpaca: 1
 2026-12-20 10:07:47,592 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,329.35 (-6.7%) | cash 8,100.07 | holding: ENA, STRK | on Alpaca: 0
 2026-12-20 10:07:47,594 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 10,021 | Momentum 14d, 5 long/5 short 9,329
+2026-12-21 10:46:09,981 INFO ---- Spot run started ----
+2026-12-21 10:46:10,178 INFO Alpaca lists 7 of this week's coins: HYPE, SOL, XRP, DOGE, LTC, PEPE, AAVE
+2026-12-21 10:46:19,948 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,915.41 (-0.8%) | cash 9,915.41 | holding: none | on Alpaca: 0
+2026-12-21 10:46:21,569 INFO [Breakout 20/10, spot] 0 signal(s) | equity 10,022.66 (+0.2%) | cash 8,457.70 | holding: ENA, VVV, PEPE | on Alpaca: 1
+2026-12-21 10:46:22,466 INFO STRK: sold 12982.747 @ 0.0530126 (signal), profit $186.53 after fees
+2026-12-21 10:46:22,591 INFO LTC: bought 11.642157 @ 42.84 for $500.00 (fee $1.25), stop 39.4128
+2026-12-21 10:46:23,737 INFO Alpaca: bought 11.642157 LTC/USD @ 42.89 ($500.58), stop 39.4588
+2026-12-21 10:46:23,862 INFO XMR: bought 1.3398857 @ 372.233 for $500.00 (fee $1.25), stop 342.455
+2026-12-21 10:46:23,982 INFO VVV: bought 16.159603 @ 30.864 for $500.00 (fee $1.25), stop 28.3949
+2026-12-21 10:46:24,110 INFO INIT: bought 1592.6541 @ 0.313157 for $500.00 (fee $1.25), stop 0.288104
+2026-12-21 10:46:24,243 INFO [Momentum 14d, 5 long/5 short, spot] 5 signal(s) | equity 9,388.52 (-6.1%) | cash 6,786.60 | holding: ENA, LTC, XMR, VVV, INIT | on Alpaca: 1
+2026-12-21 10:46:24,245 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 10,023 | Momentum 14d, 5 long/5 short 9,389

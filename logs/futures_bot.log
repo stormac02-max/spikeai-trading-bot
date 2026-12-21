@@ -560,3 +560,21 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-20 10:07:34,692 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,113.35 (+1.1%, 8.1% below peak) | cash 6,663.59 | open: BNB short, ENA long, STRK long, XPL short, SOL short, DOGE short
 2026-12-20 10:07:34,694 INFO Scoreboard: MA crossover 20/50 11,275 | Breakout 20/10 13,296 | Momentum 14d, 5 long/5 short 10,113
 2026-12-20 10:07:34,694 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-21 10:45:09,288 INFO ---- Futures run started ----
+2026-12-21 10:45:51,286 INFO Universe refreshed (weekly, 20 coins): HYPE, SOL, ZEC, XRP, NEAR, ENA, XMR, DOGE, VVV, LIT, STRK, PUMP, WLD, INIT, TAO, LTC, kPEPE, BNB, AAVE, FARTCOIN
+2026-12-21 10:46:01,661 INFO Signals use the day ending 2026-12-21 00:00 UTC; 20 coins in the universe
+2026-12-21 10:46:02,148 INFO [MA crossover 20/50] 0 signal(s) | equity 11,290.94 (+12.9%, 1.4% below peak) | cash 10,355.93 | open: NEAR short
+2026-12-21 10:46:05,326 INFO [Breakout 20/10] 0 signal(s) | equity 13,333.90 (+33.3%, 7.8% below peak) | cash 8,046.26 | open: SOL short, XRP short, HYPE short, BNB short, NEAR short, ENA long, VVV long, kPEPE long
+2026-12-21 10:46:07,761 INFO XPL: closed short @ 0.0242557 (left universe), profit 60.48 after 0.42 fee, funding 1.46
+2026-12-21 10:46:07,937 INFO STRK: closed long @ 0.05324 (signal), profit 388.37 after 0.63 fee, funding 10.66
+2026-12-21 10:46:08,110 INFO DOGE: closed short @ 0.048187 (signal), profit -11.80 after 0.46 fee, funding 1.02
+2026-12-21 10:46:08,280 INFO LTC: opened long 23.3307 @ 42.8619, 2x, margin 500.00, fee 0.45, stop 39.4329, liquidation 22.5589
+2026-12-21 10:46:08,448 INFO XMR: opened long 2.68384 @ 372.6, 2x, margin 500.00, fee 0.45, stop 342.792, liquidation 207
+2026-12-21 10:46:08,618 INFO VVV: opened long 32.3632 @ 30.8993, 2x, margin 500.00, fee 0.45, stop 28.4274, liquidation 18.5396
+2026-12-21 10:46:08,789 INFO INIT: opened long 3181.73 @ 0.314294, 2x, margin 500.00, fee 0.45, stop 0.289151, liquidation 0.188577
+2026-12-21 10:46:08,961 INFO NEAR: opened short 432.607 @ 2.31157, 2x, margin 500.00, fee 0.45, stop 2.49649, liquidation 3.30224
+2026-12-21 10:46:09,150 INFO ZEC: opened short 1.52868 @ 654.157, 2x, margin 500.00, fee 0.45, stop 706.49, liquidation 934.51
+2026-12-21 10:46:09,322 INFO STRK: opened short 18788.3 @ 0.0532247, 2x, margin 500.00, fee 0.45, stop 0.0574826, liquidation 0.0725791
+2026-12-21 10:46:09,322 INFO [Momentum 14d, 5 long/5 short] 9 signal(s) | equity 10,357.55 (+3.6%, 5.9% below peak) | cash 5,110.62 | open: BNB short, ENA long, SOL short, LTC long, XMR long, VVV long, INIT long, NEAR short, ZEC short, STRK short
+2026-12-21 10:46:09,324 INFO Scoreboard: MA crossover 20/50 11,291 | Breakout 20/10 13,334 | Momentum 14d, 5 long/5 short 10,358
+2026-12-21 10:46:09,324 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
