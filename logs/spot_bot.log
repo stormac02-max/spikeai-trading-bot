@@ -391,3 +391,11 @@
 2026-12-21 10:46:24,110 INFO INIT: bought 1592.6541 @ 0.313157 for $500.00 (fee $1.25), stop 0.288104
 2026-12-21 10:46:24,243 INFO [Momentum 14d, 5 long/5 short, spot] 5 signal(s) | equity 9,388.52 (-6.1%) | cash 6,786.60 | holding: ENA, LTC, XMR, VVV, INIT | on Alpaca: 1
 2026-12-21 10:46:24,245 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 10,023 | Momentum 14d, 5 long/5 short 9,389
+2026-12-22 11:47:04,543 INFO ---- Spot run started ----
+2026-12-22 11:47:04,855 INFO Alpaca lists 7 of this week's coins: HYPE, SOL, XRP, DOGE, LTC, PEPE, AAVE
+2026-12-22 11:47:14,183 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,915.41 (-0.8%) | cash 9,915.41 | holding: none | on Alpaca: 0
+2026-12-22 11:47:16,276 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,946.10 (-0.5%) | cash 8,457.70 | holding: ENA, VVV, PEPE | on Alpaca: 1
+2026-12-22 11:47:18,183 INFO VVV: sold 16.159603 @ 28.3949 (stop-loss), profit $-42.30 after fees
+2026-12-22 11:47:18,693 INFO INIT: sold 1592.6541 @ 0.288104 (stop-loss), profit $-42.30 after fees
+2026-12-22 11:47:19,290 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,245.69 (-7.5%) | cash 7,702.01 | holding: ENA, LTC, XMR | on Alpaca: 1
+2026-12-22 11:47:19,292 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 9,946 | Momentum 14d, 5 long/5 short 9,246

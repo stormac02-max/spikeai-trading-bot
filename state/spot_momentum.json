@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 6786.599750618285,
-  "last_sync": 1797829200000,
+  "balance": 7702.005500618285,
+  "last_sync": 1797919200000,
   "positions": {
     "ENA": {
       "qty": 4870.60546875,
@@ -41,26 +41,6 @@
       "opened": 1797831983862,
       "alpaca": null,
       "signal_id": "momentum-XMR-long-2026-12-20"
-    },
-    "VVV": {
-      "qty": 16.1596034214619,
-      "gross": 16.200103680663556,
-      "entry": 30.864,
-      "cost": 500,
-      "stop": 28.39488,
-      "opened": 1797831983982,
-      "alpaca": null,
-      "signal_id": "momentum-VVV-long-2026-12-20"
-    },
-    "INIT": {
-      "qty": 1592.6541398436004,
-      "gross": 1596.6457542291732,
-      "entry": 0.31315650242115817,
-      "cost": 500,
-      "stop": 0.2881039822274655,
-      "opened": 1797831984110,
-      "alpaca": null,
-      "signal_id": "momentum-INIT-long-2026-12-20"
     }
   },
   "history": [
@@ -868,6 +848,30 @@
       "pnl": 0.0,
       "balance": 6786.599751,
       "signal_id": "momentum-INIT-long-2026-12-20"
+    },
+    {
+      "time": "2026-12-21 15:00 UTC",
+      "coin": "VVV",
+      "action": "sell",
+      "side": "long",
+      "qty": 16.1596034214619,
+      "price": 28.39488,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7244.302626,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-21 10:00 UTC",
+      "coin": "INIT",
+      "action": "sell",
+      "side": "long",
+      "qty": 1592.6541398436004,
+      "price": 0.2881039822274655,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7702.005501,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1070,6 +1074,10 @@
     {
       "date": "2026-12-20",
       "equity": 9388.52
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 9245.69
     }
   ],
   "last_rebalance": "2026-12-20"

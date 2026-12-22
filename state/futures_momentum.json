@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 5110.622453055975,
-  "last_sync": 1797829200000,
+  "balance": 5951.169927805669,
+  "last_sync": 1797919200000,
   "positions": {
     "BNB": {
       "side": "short",
       "size": 2.15821849773365,
       "entry": 463.3451159139365,
       "leverage": 2,
-      "margin": 501.8349876078631,
+      "margin": 501.9365138724127,
       "mm_rate": 0.05,
       "stop": 500.4127251870515,
       "opened": 1796631659714,
-      "funding": 1.8349876078631744,
+      "funding": 1.9365138724126807,
       "signal_id": "momentum-BNB-short-2026-12-06"
     },
     "ENA": {
@@ -21,11 +21,11 @@
       "size": 9759.906304899474,
       "entry": 0.10246,
       "leverage": 2,
-      "margin": 498.2191211291753,
+      "margin": 497.8478847930441,
       "mm_rate": 0.05,
       "stop": 0.0942632,
       "opened": 1797257675899,
-      "funding": -1.7808788708247127,
+      "funding": -2.152115206955886,
       "signal_id": "momentum-ENA-long-2026-12-13"
     },
     "SOL": {
@@ -33,11 +33,11 @@
       "size": 17.339136164236297,
       "entry": 57.673,
       "leverage": 2,
-      "margin": 501.1779259009777,
+      "margin": 501.40237107066014,
       "mm_rate": 0.025,
       "stop": 62.286840000000005,
       "opened": 1797257676766,
-      "funding": 1.1779259009779282,
+      "funding": 1.4023710706604486,
       "signal_id": "momentum-SOL-short-2026-12-13"
     },
     "LTC": {
@@ -45,11 +45,11 @@
       "size": 23.33074484463936,
       "entry": 42.8618977516171,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.0257925730379,
       "mm_rate": 0.05,
       "stop": 39.43294593148774,
       "opened": 1797831968280,
-      "funding": 0.0,
+      "funding": 0.02579257303786301,
       "signal_id": "momentum-LTC-long-2026-12-20"
     },
     "XMR": {
@@ -57,47 +57,23 @@
       "size": 2.6838432635534084,
       "entry": 372.6,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.70241009125067,
       "mm_rate": 0.1,
       "stop": 342.79200000000003,
       "opened": 1797831968448,
-      "funding": 0.0,
+      "funding": -0.297589908749329,
       "signal_id": "momentum-XMR-long-2026-12-20"
-    },
-    "VVV": {
-      "side": "long",
-      "size": 32.363198174875414,
-      "entry": 30.89929476674317,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.16666666666666666,
-      "stop": 28.42735118540372,
-      "opened": 1797831968618,
-      "funding": 0.0,
-      "signal_id": "momentum-VVV-long-2026-12-20"
-    },
-    "INIT": {
-      "side": "long",
-      "size": 3181.730181956992,
-      "entry": 0.31429440675730974,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.16666666666666666,
-      "stop": 0.289150854216725,
-      "opened": 1797831968789,
-      "funding": 0.0,
-      "signal_id": "momentum-INIT-long-2026-12-20"
     },
     "NEAR": {
       "side": "short",
       "size": 432.6070176956691,
       "entry": 2.3115667548035046,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.1720000669172,
       "mm_rate": 0.05,
       "stop": 2.496492095187785,
       "opened": 1797831968961,
-      "funding": 0.0,
+      "funding": 0.17200006691729625,
       "signal_id": "momentum-NEAR-short-2026-12-20"
     },
     "ZEC": {
@@ -105,11 +81,11 @@
       "size": 1.5286843996025377,
       "entry": 654.1572611455987,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.2727816792165,
       "mm_rate": 0.05,
       "stop": 706.4898420372466,
       "opened": 1797831969150,
-      "funding": 0.0,
+      "funding": 0.2727816792165567,
       "signal_id": "momentum-ZEC-short-2026-12-20"
     },
     "STRK": {
@@ -117,11 +93,11 @@
       "size": 18788.281304021046,
       "entry": 0.05322466615325699,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.7300003516484,
       "mm_rate": 0.1,
       "stop": 0.05748263944551755,
       "opened": 1797831969322,
-      "funding": 0.0,
+      "funding": -0.26999964835139906,
       "signal_id": "momentum-STRK-short-2026-12-20"
     }
   },
@@ -1620,6 +1596,34 @@
       "funding": 0.0,
       "balance": 5110.622453,
       "signal_id": "momentum-STRK-short-2026-12-20"
+    },
+    {
+      "time": "2026-12-21 15:00 UTC",
+      "coin": "VVV",
+      "action": "close",
+      "side": "long",
+      "size": 32.363198174875414,
+      "price": 28.42735118540372,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.109889,
+      "balance": 5530.098564,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-21 10:00 UTC",
+      "coin": "INIT",
+      "action": "close",
+      "side": "long",
+      "size": 3181.730181956992,
+      "price": 0.289150854216725,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": 1.485364,
+      "balance": 5951.169928,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1822,6 +1826,10 @@
     {
       "date": "2026-12-20",
       "equity": 10357.55
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 10397.64
     }
   ]
 }
