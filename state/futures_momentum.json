@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 5951.169927805669,
-  "last_sync": 1797919200000,
+  "balance": 7210.981440413141,
+  "last_sync": 1798005600000,
   "positions": {
     "BNB": {
       "side": "short",
       "size": 2.15821849773365,
       "entry": 463.3451159139365,
       "leverage": 2,
-      "margin": 501.9365138724127,
+      "margin": 502.12421824152096,
       "mm_rate": 0.05,
       "stop": 500.4127251870515,
       "opened": 1796631659714,
-      "funding": 1.9365138724126807,
+      "funding": 2.124218241520901,
       "signal_id": "momentum-BNB-short-2026-12-06"
     },
     "ENA": {
@@ -21,35 +21,23 @@
       "size": 9759.906304899474,
       "entry": 0.10246,
       "leverage": 2,
-      "margin": 497.8478847930441,
+      "margin": 497.51126447304597,
       "mm_rate": 0.05,
       "stop": 0.0942632,
       "opened": 1797257675899,
-      "funding": -2.152115206955886,
+      "funding": -2.488735526953934,
       "signal_id": "momentum-ENA-long-2026-12-13"
-    },
-    "SOL": {
-      "side": "short",
-      "size": 17.339136164236297,
-      "entry": 57.673,
-      "leverage": 2,
-      "margin": 501.40237107066014,
-      "mm_rate": 0.025,
-      "stop": 62.286840000000005,
-      "opened": 1797257676766,
-      "funding": 1.4023710706604486,
-      "signal_id": "momentum-SOL-short-2026-12-13"
     },
     "LTC": {
       "side": "long",
       "size": 23.33074484463936,
       "entry": 42.8618977516171,
       "leverage": 2,
-      "margin": 500.0257925730379,
+      "margin": 499.8551410441115,
       "mm_rate": 0.05,
       "stop": 39.43294593148774,
       "opened": 1797831968280,
-      "funding": 0.02579257303786301,
+      "funding": -0.14485895588852568,
       "signal_id": "momentum-LTC-long-2026-12-20"
     },
     "XMR": {
@@ -57,11 +45,11 @@
       "size": 2.6838432635534084,
       "entry": 372.6,
       "leverage": 2,
-      "margin": 499.70241009125067,
+      "margin": 499.2914645477698,
       "mm_rate": 0.1,
       "stop": 342.79200000000003,
       "opened": 1797831968448,
-      "funding": -0.297589908749329,
+      "funding": -0.7085354522302738,
       "signal_id": "momentum-XMR-long-2026-12-20"
     },
     "NEAR": {
@@ -69,36 +57,12 @@
       "size": 432.6070176956691,
       "entry": 2.3115667548035046,
       "leverage": 2,
-      "margin": 500.1720000669172,
+      "margin": 500.37925485681,
       "mm_rate": 0.05,
       "stop": 2.496492095187785,
       "opened": 1797831968961,
-      "funding": 0.17200006691729625,
+      "funding": 0.3792548568101042,
       "signal_id": "momentum-NEAR-short-2026-12-20"
-    },
-    "ZEC": {
-      "side": "short",
-      "size": 1.5286843996025377,
-      "entry": 654.1572611455987,
-      "leverage": 2,
-      "margin": 500.2727816792165,
-      "mm_rate": 0.05,
-      "stop": 706.4898420372466,
-      "opened": 1797831969150,
-      "funding": 0.2727816792165567,
-      "signal_id": "momentum-ZEC-short-2026-12-20"
-    },
-    "STRK": {
-      "side": "short",
-      "size": 18788.281304021046,
-      "entry": 0.05322466615325699,
-      "leverage": 2,
-      "margin": 499.7300003516484,
-      "mm_rate": 0.1,
-      "stop": 0.05748263944551755,
-      "opened": 1797831969322,
-      "funding": -0.26999964835139906,
-      "signal_id": "momentum-STRK-short-2026-12-20"
     }
   },
   "history": [
@@ -1624,6 +1588,48 @@
       "funding": 1.485364,
       "balance": 5951.169928,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-22 22:00 UTC",
+      "coin": "SOL",
+      "action": "close",
+      "side": "short",
+      "size": 17.339136164236297,
+      "price": 62.286840000000005,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": 1.541699,
+      "balance": 6372.225627,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-22 20:00 UTC",
+      "coin": "ZEC",
+      "action": "close",
+      "side": "short",
+      "size": 1.5286843996025377,
+      "price": 706.4898420372466,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": 0.434728,
+      "balance": 6792.174355,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-22 23:00 UTC",
+      "coin": "STRK",
+      "action": "close",
+      "side": "short",
+      "size": 18788.281304021046,
+      "price": 0.05748263944551755,
+      "leverage": 2,
+      "fee": 0.486,
+      "pnl": -80.0,
+      "funding": -0.706915,
+      "balance": 7210.98144,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1830,6 +1836,10 @@
     {
       "date": "2026-12-21",
       "equity": 10397.64
+    },
+    {
+      "date": "2026-12-22",
+      "equity": 9952.15
     }
   ]
 }

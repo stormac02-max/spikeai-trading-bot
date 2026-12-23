@@ -399,3 +399,12 @@
 2026-12-22 11:47:18,693 INFO INIT: sold 1592.6541 @ 0.288104 (stop-loss), profit $-42.30 after fees
 2026-12-22 11:47:19,290 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,245.69 (-7.5%) | cash 7,702.01 | holding: ENA, LTC, XMR | on Alpaca: 1
 2026-12-22 11:47:19,292 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 9,946 | Momentum 14d, 5 long/5 short 9,246
+2026-12-23 11:05:57,217 INFO ---- Spot run started ----
+2026-12-23 11:05:57,522 INFO Alpaca lists 7 of this week's coins: HYPE, SOL, XRP, DOGE, LTC, PEPE, AAVE
+2026-12-23 11:06:06,498 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,915.41 (-0.8%) | cash 9,915.41 | holding: none | on Alpaca: 0
+2026-12-23 11:06:08,345 WARNING [Breakout 20/10, spot] PEPE: Alpaca's stop filled @ 3.797e-06 but the simulation still holds
+2026-12-23 11:06:08,539 INFO HYPE: bought 7.5465275 @ 66.09 for $500.00 (fee $1.25), stop 60.8028
+2026-12-23 11:06:39,702 WARNING [Breakout 20/10, spot] HYPE: Alpaca copy failed: Alpaca buy 4cbaaf9e-f4d3-4c1f-93e8-d57bcca3b1e0 ended as new
+2026-12-23 11:06:39,902 INFO [Breakout 20/10, spot] 1 signal(s) | equity 9,950.08 (-0.5%) | cash 7,957.70 | holding: ENA, VVV, PEPE, HYPE | on Alpaca: 0
+2026-12-23 11:06:41,662 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,267.51 (-7.3%) | cash 7,702.01 | holding: ENA, LTC, XMR | on Alpaca: 1
+2026-12-23 11:06:41,663 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 9,950 | Momentum 14d, 5 long/5 short 9,268
