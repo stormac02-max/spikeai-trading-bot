@@ -154,3 +154,6 @@
 2026-12-23 10:52:04,837 INFO ---- Crypto run started ----
 2026-12-23 10:52:05,123 INFO Paper account ending YUU8: cash 44261.01, crypto buying power 45028.91
 2026-12-23 10:52:05,123 INFO No coins on the watchlist yet; add them to symbols in crypto_config.toml.
+2026-12-24 10:56:16,391 INFO ---- Crypto run started ----
+2026-12-24 10:56:16,474 INFO Paper account ending YUU8: cash 43749.62, crypto buying power 44514.47
+2026-12-24 10:56:16,474 INFO No coins on the watchlist yet; add them to symbols in crypto_config.toml.
