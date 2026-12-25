@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 7957.702875000001,
-  "last_sync": 1798092000000,
+  "balance": 7457.702875000001,
+  "last_sync": 1798178400000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -57,6 +57,16 @@
         "error": "Alpaca buy 4cbaaf9e-f4d3-4c1f-93e8-d57bcca3b1e0 ended as new"
       },
       "signal_id": "breakout-HYPE-long-2026-12-22"
+    },
+    "PUMP": {
+      "qty": 159548.94433781193,
+      "gross": 159948.8163787588,
+      "entry": 0.003126,
+      "cost": 500,
+      "stop": 0.00287592,
+      "opened": 1798178901295,
+      "alpaca": null,
+      "signal_id": "breakout-PUMP-long-2026-12-24"
     }
   },
   "history": [
@@ -131,6 +141,18 @@
       "pnl": 0.0,
       "balance": 7957.702875,
       "signal_id": "breakout-HYPE-long-2026-12-22"
+    },
+    {
+      "time": "2026-12-25 06:08 UTC",
+      "coin": "PUMP",
+      "action": "buy",
+      "side": "long",
+      "qty": 159548.94433781193,
+      "price": 0.003126,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7457.702875,
+      "signal_id": "breakout-PUMP-long-2026-12-24"
     }
   ],
   "equity_history": [
@@ -345,6 +367,10 @@
     {
       "date": "2026-12-23",
       "equity": 10063.12
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 10113.88
     }
   ],
   "last_rebalance": "2026-12-20"

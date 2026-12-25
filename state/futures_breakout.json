@@ -1,43 +1,31 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 8925.48715019197,
-  "last_sync": 1798092000000,
+  "balance": 9221.513121899809,
+  "last_sync": 1798178400000,
   "positions": {
     "SOL": {
       "side": "short",
       "size": 10.959624742448819,
       "entry": 91.244,
       "leverage": 2,
-      "margin": 503.1588237715265,
+      "margin": 503.26759212689245,
       "mm_rate": 0.025,
       "stop": 98.54352,
       "opened": 1793688734937,
-      "funding": 3.158823771525798,
+      "funding": 3.2675921268916306,
       "signal_id": "breakout-SOL-short-2026-11-02"
-    },
-    "XRP": {
-      "side": "short",
-      "size": 860.6592649969878,
-      "entry": 1.1619,
-      "leverage": 2,
-      "margin": 500.3367730590779,
-      "mm_rate": 0.025,
-      "stop": 1.254852,
-      "opened": 1794031365757,
-      "funding": 0.3367730590773725,
-      "signal_id": "breakout-XRP-short-2026-11-06"
     },
     "NEAR": {
       "side": "short",
       "size": 398.04559748427675,
       "entry": 2.512274991408493,
       "leverage": 2,
-      "margin": 502.5835573964861,
+      "margin": 502.8516336430369,
       "mm_rate": 0.05,
       "stop": 2.713256990721173,
       "opened": 1797168718602,
-      "funding": 2.5835573964859138,
+      "funding": 2.851633643036621,
       "signal_id": "breakout-NEAR-short-2026-12-12"
     },
     "ENA": {
@@ -45,11 +33,11 @@
       "size": 8575.405076316241,
       "entry": 0.11661256711497209,
       "leverage": 2,
-      "margin": 498.11689255781073,
+      "margin": 497.7796658251102,
       "mm_rate": 0.05,
       "stop": 0.10728356174577433,
       "opened": 1797571691975,
-      "funding": -1.8831074421892726,
+      "funding": -2.220334174889774,
       "signal_id": "breakout-ENA-long-2026-12-17"
     },
     "VVV": {
@@ -57,11 +45,11 @@
       "size": 35.16299602686263,
       "entry": 28.43898737286362,
       "leverage": 2,
-      "margin": 498.4681797204225,
+      "margin": 498.21449610910355,
       "mm_rate": 0.16666666666666666,
       "stop": 26.163868383034533,
       "opened": 1797657474835,
-      "funding": -1.5318202795774658,
+      "funding": -1.7855038908963439,
       "signal_id": "breakout-VVV-long-2026-12-18"
     },
     "kPEPE": {
@@ -69,11 +57,11 @@
       "size": 242013.5527589545,
       "entry": 0.004132,
       "leverage": 2,
-      "margin": 501.15820370972915,
+      "margin": 501.36925720551835,
       "mm_rate": 0.05,
       "stop": 0.0038014400000000005,
       "opened": 1797657475100,
-      "funding": 1.158203709728945,
+      "funding": 1.369257205517909,
       "signal_id": "breakout-kPEPE-long-2026-12-18"
     },
     "HYPE": {
@@ -81,12 +69,24 @@
       "size": 15.116472419996068,
       "entry": 66.153,
       "leverage": 2,
-      "margin": 499.8363016969405,
+      "margin": 499.52234459770546,
       "mm_rate": 0.05,
       "stop": 60.860760000000006,
       "opened": 1798005954290,
-      "funding": -0.16369830305957403,
+      "funding": -0.4776554022946806,
       "signal_id": "breakout-HYPE-long-2026-12-22"
+    },
+    "PUMP": {
+      "side": "long",
+      "size": 319693.094629156,
+      "entry": 0.003128,
+      "leverage": 2,
+      "margin": 500,
+      "mm_rate": 0.05,
+      "stop": 0.00287776,
+      "opened": 1798178887397,
+      "funding": 0.0,
+      "signal_id": "breakout-PUMP-long-2026-12-24"
     }
   },
   "history": [
@@ -1093,6 +1093,35 @@
       "balance": 8925.48715,
       "signal_id": "breakout-BNB-short-2026-12-22",
       "reason": "signal"
+    },
+    {
+      "time": "2026-12-25 06:08 UTC",
+      "coin": "XRP",
+      "action": "close",
+      "side": "short",
+      "size": 860.6592649969878,
+      "price": 0.81756,
+      "leverage": 2,
+      "fee": 0.316638,
+      "pnl": 296.359411,
+      "funding": 0.433199,
+      "balance": 9721.963122,
+      "signal_id": "breakout-XRP-short-2026-12-24",
+      "reason": "signal"
+    },
+    {
+      "time": "2026-12-25 06:08 UTC",
+      "coin": "PUMP",
+      "action": "open",
+      "side": "long",
+      "size": 319693.094629156,
+      "price": 0.003128,
+      "leverage": 2,
+      "fee": 0.45,
+      "pnl": 0.0,
+      "funding": 0.0,
+      "balance": 9221.513122,
+      "signal_id": "breakout-PUMP-long-2026-12-24"
     }
   ],
   "equity_history": [
@@ -1307,6 +1336,10 @@
     {
       "date": "2026-12-23",
       "equity": 13435.08
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 13465.94
     }
   ]
 }
