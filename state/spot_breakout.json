@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 7457.702875000001,
-  "last_sync": 1798178400000,
+  "balance": 6957.702875000001,
+  "last_sync": 1798261200000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -67,6 +67,16 @@
       "opened": 1798178901295,
       "alpaca": null,
       "signal_id": "breakout-PUMP-long-2026-12-24"
+    },
+    "XMR": {
+      "qty": 1.2211394853463262,
+      "gross": 1.2241999853096002,
+      "entry": 408.43,
+      "cost": 500,
+      "stop": 375.7556,
+      "opened": 1798264711652,
+      "alpaca": null,
+      "signal_id": "breakout-XMR-long-2026-12-25"
     }
   },
   "history": [
@@ -153,6 +163,18 @@
       "pnl": 0.0,
       "balance": 7457.702875,
       "signal_id": "breakout-PUMP-long-2026-12-24"
+    },
+    {
+      "time": "2026-12-26 05:58 UTC",
+      "coin": "XMR",
+      "action": "buy",
+      "side": "long",
+      "qty": 1.2211394853463262,
+      "price": 408.43,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6957.702875,
+      "signal_id": "breakout-XMR-long-2026-12-25"
     }
   ],
   "equity_history": [
@@ -371,6 +393,10 @@
     {
       "date": "2026-12-24",
       "equity": 10113.88
+    },
+    {
+      "date": "2026-12-25",
+      "equity": 10064.47
     }
   ],
   "last_rebalance": "2026-12-20"
