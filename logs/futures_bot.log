@@ -624,3 +624,12 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-26 10:58:18,155 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,042.29 (+0.4%, 8.7% below peak) | cash 7,210.98 | open: BNB short, ENA long, LTC long, XMR long, NEAR short
 2026-12-26 10:58:18,157 INFO Scoreboard: MA crossover 20/50 11,300 | Breakout 20/10 13,387 | Momentum 14d, 5 long/5 short 10,042
 2026-12-26 10:58:18,158 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-27 10:50:33,525 INFO ---- Futures run started ----
+2026-12-27 10:50:43,024 INFO Signals use the day ending 2026-12-27 00:00 UTC; 20 coins in the universe
+2026-12-27 10:50:43,300 INFO [MA crossover 20/50] 0 signal(s) | equity 11,310.67 (+13.1%, 1.2% below peak) | cash 10,355.93 | open: NEAR short
+2026-12-27 10:50:44,920 INFO kPEPE: closed long @ 0.00380144 (stop-loss), profit -80.41 after 0.41 fee, funding 3.06
+2026-12-27 10:50:45,898 INFO TAO: opened long 5.53097 @ 180.8, 2x, margin 500.00, fee 0.45, stop 166.336, liquidation 100.444
+2026-12-27 10:50:45,898 INFO [Breakout 20/10] 1 signal(s) | equity 13,331.82 (+33.3%, 7.8% below peak) | cash 8,643.26 | open: SOL short, NEAR short, ENA long, VVV long, HYPE long, PUMP long, XMR long, TAO long
+2026-12-27 10:50:47,447 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,004.25 (+0.0%, 9.1% below peak) | cash 7,210.98 | open: BNB short, ENA long, LTC long, XMR long, NEAR short
+2026-12-27 10:50:47,449 INFO Scoreboard: MA crossover 20/50 11,311 | Breakout 20/10 13,332 | Momentum 14d, 5 long/5 short 10,004
+2026-12-27 10:50:47,450 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.

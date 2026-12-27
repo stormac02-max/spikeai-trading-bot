@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 8721.063121899808,
-  "last_sync": 1798261200000,
+  "balance": 8643.257390434657,
+  "last_sync": 1798347600000,
   "positions": {
     "SOL": {
       "side": "short",
       "size": 10.959624742448819,
       "entry": 91.244,
       "leverage": 2,
-      "margin": 503.335642830245,
+      "margin": 503.30200540679255,
       "mm_rate": 0.025,
       "stop": 98.54352,
       "opened": 1793688734937,
-      "funding": 3.3356428302441796,
+      "funding": 3.3020054067916793,
       "signal_id": "breakout-SOL-short-2026-11-02"
     },
     "NEAR": {
@@ -21,11 +21,11 @@
       "size": 398.04559748427675,
       "entry": 2.512274991408493,
       "leverage": 2,
-      "margin": 503.10931343613834,
+      "margin": 503.37626968188914,
       "mm_rate": 0.05,
       "stop": 2.713256990721173,
       "opened": 1797168718602,
-      "funding": 3.1093134361380357,
+      "funding": 3.376269681888823,
       "signal_id": "breakout-NEAR-short-2026-12-12"
     },
     "ENA": {
@@ -33,11 +33,11 @@
       "size": 8575.405076316241,
       "entry": 0.11661256711497209,
       "leverage": 2,
-      "margin": 497.45872700242654,
+      "margin": 497.1281719348753,
       "mm_rate": 0.05,
       "stop": 0.10728356174577433,
       "opened": 1797571691975,
-      "funding": -2.541272997573449,
+      "funding": -2.8718280651245767,
       "signal_id": "breakout-ENA-long-2026-12-17"
     },
     "VVV": {
@@ -45,35 +45,23 @@
       "size": 35.16299602686263,
       "entry": 28.43898737286362,
       "leverage": 2,
-      "margin": 497.88572209625244,
+      "margin": 497.5380787406583,
       "mm_rate": 0.16666666666666666,
       "stop": 26.163868383034533,
       "opened": 1797657474835,
-      "funding": -2.114277903747509,
+      "funding": -2.4619212593415893,
       "signal_id": "breakout-VVV-long-2026-12-18"
-    },
-    "kPEPE": {
-      "side": "long",
-      "size": 242013.5527589545,
-      "entry": 0.004132,
-      "leverage": 2,
-      "margin": 501.9466282614719,
-      "mm_rate": 0.05,
-      "stop": 0.0038014400000000005,
-      "opened": 1797657475100,
-      "funding": 1.946628261471443,
-      "signal_id": "breakout-kPEPE-long-2026-12-18"
     },
     "HYPE": {
       "side": "long",
       "size": 15.116472419996068,
       "entry": 66.153,
       "leverage": 2,
-      "margin": 499.21987305446487,
+      "margin": 498.90486088570464,
       "mm_rate": 0.05,
       "stop": 60.860760000000006,
       "opened": 1798005954290,
-      "funding": -0.78012694553535,
+      "funding": -1.0951391142956484,
       "signal_id": "breakout-HYPE-long-2026-12-22"
     },
     "PUMP": {
@@ -81,11 +69,11 @@
       "size": 319693.094629156,
       "entry": 0.003128,
       "leverage": 2,
-      "margin": 499.72513586956524,
+      "margin": 499.4277453644501,
       "mm_rate": 0.05,
       "stop": 0.00287776,
       "opened": 1798178887397,
-      "funding": -0.2748641304347826,
+      "funding": -0.572254635549872,
       "signal_id": "breakout-PUMP-long-2026-12-24"
     },
     "XMR": {
@@ -93,12 +81,24 @@
       "size": 2.449723031712991,
       "entry": 408.2094126782737,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.40175681465297,
       "mm_rate": 0.1,
       "stop": 375.5526596640118,
       "opened": 1798264696605,
-      "funding": 0.0,
+      "funding": 0.4017568146530118,
       "signal_id": "breakout-XMR-long-2026-12-25"
+    },
+    "TAO": {
+      "side": "long",
+      "size": 5.530973451327434,
+      "entry": 180.8,
+      "leverage": 2,
+      "margin": 500,
+      "mm_rate": 0.1,
+      "stop": 166.336,
+      "opened": 1798350645898,
+      "funding": 0.0,
+      "signal_id": "breakout-TAO-long-2026-12-26"
     }
   },
   "history": [
@@ -1148,6 +1148,34 @@
       "funding": 0.0,
       "balance": 8721.063122,
       "signal_id": "breakout-XMR-long-2026-12-25"
+    },
+    {
+      "time": "2026-12-27 02:00 UTC",
+      "coin": "kPEPE",
+      "action": "close",
+      "side": "long",
+      "size": 242013.5527589545,
+      "price": 0.0038014400000000005,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": 3.058269,
+      "balance": 9143.70739,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-27 05:50 UTC",
+      "coin": "TAO",
+      "action": "open",
+      "side": "long",
+      "size": 5.530973451327434,
+      "price": 180.8,
+      "leverage": 2,
+      "fee": 0.45,
+      "pnl": 0.0,
+      "funding": 0.0,
+      "balance": 8643.25739,
+      "signal_id": "breakout-TAO-long-2026-12-26"
     }
   ],
   "equity_history": [
@@ -1370,6 +1398,10 @@
     {
       "date": "2026-12-25",
       "equity": 13387.23
+    },
+    {
+      "date": "2026-12-26",
+      "equity": 13331.82
     }
   ]
 }

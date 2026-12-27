@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 6957.702875000001,
-  "last_sync": 1798261200000,
+  "balance": 6915.405750000001,
+  "last_sync": 1798347600000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -23,26 +23,6 @@
       "opened": 1797657488766,
       "alpaca": null,
       "signal_id": "breakout-VVV-long-2026-12-18"
-    },
-    "PEPE": {
-      "qty": 120909090.9090909,
-      "gross": 121212121.2121212,
-      "entry": 4.125e-06,
-      "cost": 500,
-      "stop": 3.7950000000000005e-06,
-      "opened": 1797657488950,
-      "alpaca": {
-        "symbol": "PEPE/USD",
-        "qty": 120909090.9090909,
-        "entry": 4.133e-06,
-        "buy_order": "52af7550-02bf-4088-a54a-c47f46889dae",
-        "stop_order": "424b3add-04a1-464e-81f8-65e7c52a2839",
-        "stop": 3.802e-06,
-        "status": "stopped on Alpaca",
-        "exit": 3.797e-06,
-        "diverged": true
-      },
-      "signal_id": "breakout-PEPE-long-2026-12-18"
     },
     "HYPE": {
       "qty": 7.546527462551067,
@@ -77,6 +57,16 @@
       "opened": 1798264711652,
       "alpaca": null,
       "signal_id": "breakout-XMR-long-2026-12-25"
+    },
+    "TAO": {
+      "qty": 2.760299722890813,
+      "gross": 2.767217767309085,
+      "entry": 180.6869,
+      "cost": 500,
+      "stop": 166.23194800000002,
+      "opened": 1798350661185,
+      "alpaca": null,
+      "signal_id": "breakout-TAO-long-2026-12-26"
     }
   },
   "history": [
@@ -175,6 +165,30 @@
       "pnl": 0.0,
       "balance": 6957.702875,
       "signal_id": "breakout-XMR-long-2026-12-25"
+    },
+    {
+      "time": "2026-12-27 02:00 UTC",
+      "coin": "PEPE",
+      "action": "sell",
+      "side": "long",
+      "qty": 120909090.9090909,
+      "price": 3.7950000000000005e-06,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7415.40575,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-27 05:51 UTC",
+      "coin": "TAO",
+      "action": "buy",
+      "side": "long",
+      "qty": 2.760299722890813,
+      "price": 180.6869,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6915.40575,
+      "signal_id": "breakout-TAO-long-2026-12-26"
     }
   ],
   "equity_history": [
@@ -397,6 +411,10 @@
     {
       "date": "2026-12-25",
       "equity": 10064.47
+    },
+    {
+      "date": "2026-12-26",
+      "equity": 10027.58
     }
   ],
   "last_rebalance": "2026-12-20"

@@ -428,3 +428,11 @@
 2026-12-26 10:58:31,875 INFO [Breakout 20/10, spot] 1 signal(s) | equity 10,064.47 (+0.6%) | cash 6,957.70 | holding: ENA, VVV, PEPE, HYPE, PUMP, XMR | on Alpaca: 0
 2026-12-26 10:58:33,764 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,356.76 (-6.4%) | cash 7,702.01 | holding: ENA, LTC, XMR | on Alpaca: 1
 2026-12-26 10:58:33,766 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 10,064 | Momentum 14d, 5 long/5 short 9,357
+2026-12-27 10:50:48,235 INFO ---- Spot run started ----
+2026-12-27 10:50:49,026 INFO Alpaca lists 7 of this week's coins: HYPE, SOL, XRP, DOGE, LTC, PEPE, AAVE
+2026-12-27 10:50:57,965 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,915.41 (-0.8%) | cash 9,915.41 | holding: none | on Alpaca: 0
+2026-12-27 10:50:59,227 INFO PEPE: sold 1.2090909e+08 @ 3.795e-06 (stop-loss), profit $-42.30 after fees
+2026-12-27 10:51:01,185 INFO TAO: bought 2.7602997 @ 180.687 for $500.00 (fee $1.25), stop 166.232
+2026-12-27 10:51:01,392 INFO [Breakout 20/10, spot] 1 signal(s) | equity 10,027.58 (+0.3%) | cash 6,915.41 | holding: ENA, VVV, HYPE, PUMP, XMR, TAO | on Alpaca: 0
+2026-12-27 10:51:03,160 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,334.76 (-6.7%) | cash 7,702.01 | holding: ENA, LTC, XMR | on Alpaca: 1
+2026-12-27 10:51:03,163 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 10,028 | Momentum 14d, 5 long/5 short 9,335
