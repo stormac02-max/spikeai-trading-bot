@@ -436,3 +436,21 @@
 2026-12-27 10:51:01,392 INFO [Breakout 20/10, spot] 1 signal(s) | equity 10,027.58 (+0.3%) | cash 6,915.41 | holding: ENA, VVV, HYPE, PUMP, XMR, TAO | on Alpaca: 0
 2026-12-27 10:51:03,160 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,334.76 (-6.7%) | cash 7,702.01 | holding: ENA, LTC, XMR | on Alpaca: 1
 2026-12-27 10:51:03,163 INFO Spot scoreboard: MA crossover 20/50 9,915 | Breakout 20/10 10,028 | Momentum 14d, 5 long/5 short 9,335
+2026-12-28 11:44:25,212 INFO ---- Spot run started ----
+2026-12-28 11:44:25,541 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, ONDO, PEPE, DOGE, AAVE, UNI, ADA
+2026-12-28 11:44:36,034 INFO ENA: bought 4088.1148 @ 0.122 for $500.00 (fee $1.25), stop 0.11224
+2026-12-28 11:44:36,248 INFO PEPE: bought 1.327681e+08 @ 3.75655e-06 for $500.00 (fee $1.25), stop 3.45603e-06
+2026-12-28 11:44:36,473 INFO Alpaca: bought 1.327681e+08 PEPE/USD @ 3.764e-06 ($500.99), stop 3.462e-06
+2026-12-28 11:44:36,706 INFO [MA crossover 20/50, spot] 2 signal(s) | equity 9,912.29 (-0.9%) | cash 8,915.41 | holding: ENA, PEPE | on Alpaca: 1
+2026-12-28 11:44:39,906 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,987.91 (-0.1%) | cash 6,915.41 | holding: ENA, VVV, HYPE, PUMP, XMR, TAO | on Alpaca: 0
+2026-12-28 11:44:41,455 WARNING [Momentum 14d, 5 long/5 short, spot] LTC: Alpaca's stop filled @ 41.338 but the simulation still holds
+2026-12-28 11:44:41,643 INFO LTC: sold 11.642157 @ 41.24 (left universe), profit $-21.08 after fees
+2026-12-28 11:44:41,848 INFO ENA: sold 4870.6055 @ 0.1217 (signal), profit $91.27 after fees
+2026-12-28 11:44:42,037 INFO XMR: sold 1.3398857 @ 384.69 (signal), profit $14.15 after fees
+2026-12-28 11:44:42,237 INFO LIT: bought 11532.596 @ 0.043247 for $500.00 (fee $1.25), stop 0.0397872
+2026-12-28 11:44:42,439 INFO VVV: bought 15.137489 @ 32.948 for $500.00 (fee $1.25), stop 30.3122
+2026-12-28 11:44:42,640 INFO PUMP: bought 159258.41 @ 0.0031317 for $500.00 (fee $1.25), stop 0.00288117
+2026-12-28 11:44:42,813 INFO INIT: bought 2466.6172 @ 0.2022 for $500.00 (fee $1.25), stop 0.186024
+2026-12-28 11:44:43,008 INFO STRK: bought 8821.1885 @ 0.05654 for $500.00 (fee $1.25), stop 0.0520168
+2026-12-28 11:44:43,210 INFO [Momentum 14d, 5 long/5 short, spot] 7 signal(s) | equity 9,256.96 (-7.4%) | cash 6,786.35 | holding: LIT, VVV, PUMP, INIT, STRK | on Alpaca: 0
+2026-12-28 11:44:43,212 INFO Spot scoreboard: MA crossover 20/50 9,912 | Breakout 20/10 9,988 | Momentum 14d, 5 long/5 short 9,257

@@ -1,46 +1,58 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 7702.005500618285,
-  "last_sync": 1798347600000,
+  "balance": 6786.3505596128325,
+  "last_sync": 1798437600000,
   "positions": {
-    "ENA": {
-      "qty": 4870.60546875,
-      "gross": 4882.8125,
-      "entry": 0.1024,
+    "LIT": {
+      "qty": 11532.595719600657,
+      "gross": 11561.499468271335,
+      "entry": 0.0432469855118853,
       "cost": 500,
-      "stop": 0.09420800000000001,
-      "opened": 1797257688080,
+      "stop": 0.03978722667093448,
+      "opened": 1798440282237,
       "alpaca": null,
-      "signal_id": "momentum-ENA-long-2026-12-13"
+      "signal_id": "momentum-LIT-long-2026-12-27"
     },
-    "LTC": {
-      "qty": 11.642156862745098,
-      "gross": 11.671335200746965,
-      "entry": 42.84,
+    "VVV": {
+      "qty": 15.137489377200437,
+      "gross": 15.175427947068107,
+      "entry": 32.948,
       "cost": 500,
-      "stop": 39.412800000000004,
-      "opened": 1797831982591,
-      "alpaca": {
-        "symbol": "LTC/USD",
-        "qty": 11.642156862,
-        "entry": 42.89,
-        "buy_order": "7ecb8c9e-6226-4f32-b89f-5e197aeecf98",
-        "stop_order": "7c8398da-ee64-4483-b086-dd5de2583960",
-        "stop": 39.4588,
-        "status": "open"
-      },
-      "signal_id": "momentum-LTC-long-2026-12-20"
-    },
-    "XMR": {
-      "qty": 1.3398856587111851,
-      "gross": 1.343243768131514,
-      "entry": 372.23325494784365,
-      "cost": 500,
-      "stop": 342.45459455201615,
-      "opened": 1797831983862,
+      "stop": 30.312160000000002,
+      "opened": 1798440282439,
       "alpaca": null,
-      "signal_id": "momentum-XMR-long-2026-12-20"
+      "signal_id": "momentum-VVV-long-2026-12-27"
+    },
+    "PUMP": {
+      "qty": 159258.4061730915,
+      "gross": 159657.55004821203,
+      "entry": 0.0031317028217520203,
+      "cost": 500,
+      "stop": 0.002881166596011859,
+      "opened": 1798440282640,
+      "alpaca": null,
+      "signal_id": "momentum-PUMP-long-2026-12-27"
+    },
+    "INIT": {
+      "qty": 2466.617210682493,
+      "gross": 2472.7992087042535,
+      "entry": 0.2022,
+      "cost": 500,
+      "stop": 0.186024,
+      "opened": 1798440282813,
+      "alpaca": null,
+      "signal_id": "momentum-INIT-long-2026-12-27"
+    },
+    "STRK": {
+      "qty": 8821.188539087372,
+      "gross": 8843.296781039971,
+      "entry": 0.05654,
+      "cost": 500,
+      "stop": 0.0520168,
+      "opened": 1798440283008,
+      "alpaca": null,
+      "signal_id": "momentum-STRK-long-2026-12-27"
     }
   },
   "history": [
@@ -872,6 +884,104 @@
       "pnl": -42.297125,
       "balance": 7702.005501,
       "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "LTC",
+      "action": "sell",
+      "side": "long",
+      "qty": 11.642156862745098,
+      "price": 41.24,
+      "fee": 1.200306,
+      "pnl": -21.077757,
+      "balance": 8180.927743,
+      "reason": "left universe"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "ENA",
+      "action": "sell",
+      "side": "long",
+      "qty": 4870.60546875,
+      "price": 0.1217,
+      "fee": 1.481882,
+      "pnl": 91.270804,
+      "balance": 8772.198547,
+      "signal_id": "momentum-ENA-long-2026-12-27",
+      "reason": "signal"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "XMR",
+      "action": "sell",
+      "side": "long",
+      "qty": 1.3398856587111851,
+      "price": 384.68999999999994,
+      "fee": 1.288602,
+      "pnl": 14.152013,
+      "balance": 9286.35056,
+      "signal_id": "momentum-XMR-long-2026-12-27",
+      "reason": "signal"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "LIT",
+      "action": "buy",
+      "side": "long",
+      "qty": 11532.595719600657,
+      "price": 0.0432469855118853,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8786.35056,
+      "signal_id": "momentum-LIT-long-2026-12-27"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "VVV",
+      "action": "buy",
+      "side": "long",
+      "qty": 15.137489377200437,
+      "price": 32.948,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8286.35056,
+      "signal_id": "momentum-VVV-long-2026-12-27"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "PUMP",
+      "action": "buy",
+      "side": "long",
+      "qty": 159258.4061730915,
+      "price": 0.0031317028217520203,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7786.35056,
+      "signal_id": "momentum-PUMP-long-2026-12-27"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "INIT",
+      "action": "buy",
+      "side": "long",
+      "qty": 2466.617210682493,
+      "price": 0.2022,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7286.35056,
+      "signal_id": "momentum-INIT-long-2026-12-27"
+    },
+    {
+      "time": "2026-12-28 06:44 UTC",
+      "coin": "STRK",
+      "action": "buy",
+      "side": "long",
+      "qty": 8821.188539087372,
+      "price": 0.05654,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6786.35056,
+      "signal_id": "momentum-STRK-long-2026-12-27"
     }
   ],
   "equity_history": [
@@ -1098,7 +1208,11 @@
     {
       "date": "2026-12-26",
       "equity": 9334.76
+    },
+    {
+      "date": "2026-12-27",
+      "equity": 9256.96
     }
   ],
-  "last_rebalance": "2026-12-20"
+  "last_rebalance": "2026-12-27"
 }
