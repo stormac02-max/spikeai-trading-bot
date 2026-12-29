@@ -454,3 +454,11 @@
 2026-12-28 11:44:43,008 INFO STRK: bought 8821.1885 @ 0.05654 for $500.00 (fee $1.25), stop 0.0520168
 2026-12-28 11:44:43,210 INFO [Momentum 14d, 5 long/5 short, spot] 7 signal(s) | equity 9,256.96 (-7.4%) | cash 6,786.35 | holding: LIT, VVV, PUMP, INIT, STRK | on Alpaca: 0
 2026-12-28 11:44:43,212 INFO Spot scoreboard: MA crossover 20/50 9,912 | Breakout 20/10 9,988 | Momentum 14d, 5 long/5 short 9,257
+2026-12-29 12:14:01,021 INFO ---- Spot run started ----
+2026-12-29 12:14:01,255 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, ONDO, PEPE, DOGE, AAVE, UNI, ADA
+2026-12-29 12:14:12,685 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 9,917.15 (-0.8%) | cash 8,915.41 | holding: ENA, PEPE | on Alpaca: 1
+2026-12-29 12:14:15,681 INFO [Breakout 20/10, spot] 0 signal(s) | equity 10,143.58 (+1.4%) | cash 6,915.41 | holding: ENA, VVV, HYPE, PUMP, XMR, TAO | on Alpaca: 0
+2026-12-29 12:14:15,857 INFO LIT: sold 11532.596 @ 0.0397872 (stop-loss), profit $-42.30 after fees
+2026-12-29 12:14:17,231 INFO INIT: sold 2466.6172 @ 0.186024 (stop-loss), profit $-42.30 after fees
+2026-12-29 12:14:18,145 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,311.52 (-6.9%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
+2026-12-29 12:14:18,146 INFO Spot scoreboard: MA crossover 20/50 9,917 | Breakout 20/10 10,144 | Momentum 14d, 5 long/5 short 9,312

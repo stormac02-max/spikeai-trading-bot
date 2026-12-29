@@ -656,3 +656,11 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2026-12-28 11:44:24,519 INFO [Momentum 14d, 5 long/5 short] 11 signal(s) | equity 9,991.10 (-0.1%, 9.2% below peak) | cash 4,903.76 | open: NEAR short, LIT long, VVV long, PUMP long, INIT long, STRK long, ONDO short, ADA short, DOGE short, XRP short
 2026-12-28 11:44:24,522 INFO Scoreboard: MA crossover 20/50 11,342 | Breakout 20/10 13,328 | Momentum 14d, 5 long/5 short 9,991
 2026-12-28 11:44:24,522 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2026-12-29 12:13:40,937 INFO ---- Futures run started ----
+2026-12-29 12:13:51,608 INFO Signals use the day ending 2026-12-29 00:00 UTC; 20 coins in the universe
+2026-12-29 12:13:52,916 INFO [MA crossover 20/50] 0 signal(s) | equity 11,325.62 (+13.3%, 1.1% below peak) | cash 9,355.03 | open: NEAR short, ENA long, kPEPE long
+2026-12-29 12:13:56,405 INFO [Breakout 20/10] 0 signal(s) | equity 13,569.57 (+35.7%, 6.1% below peak) | cash 8,643.26 | open: SOL short, NEAR short, ENA long, VVV long, HYPE long, PUMP long, XMR long, TAO long
+2026-12-29 12:13:58,437 INFO INIT: closed long @ 0.219488 (stop-loss), profit -80.41 after 0.41 fee, funding 5.72
+2026-12-29 12:14:00,458 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,089.26 (+0.9%, 8.3% below peak) | cash 5,329.07 | open: NEAR short, LIT long, VVV long, PUMP long, STRK long, ONDO short, ADA short, DOGE short, XRP short
+2026-12-29 12:14:00,460 INFO Scoreboard: MA crossover 20/50 11,326 | Breakout 20/10 13,570 | Momentum 14d, 5 long/5 short 10,089
+2026-12-29 12:14:00,460 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.

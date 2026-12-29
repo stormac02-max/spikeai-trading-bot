@@ -2,18 +2,18 @@
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
   "balance": 9355.028179490873,
-  "last_sync": 1798437600000,
+  "last_sync": 1798527600000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 507.2291568376232,
+      "margin": 507.37450950643836,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 7.229156837623269,
+      "funding": 7.3745095064386135,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     },
     "ENA": {
@@ -21,11 +21,11 @@
       "size": 8206.767273920894,
       "entry": 0.12185065892848652,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.698381811611,
       "mm_rate": 0.05,
       "stop": 0.1121026062142076,
       "opened": 1798440256001,
-      "funding": 0.0,
+      "funding": -0.3016181883888684,
       "signal_id": "ma_crossover-ENA-long-2026-12-27"
     },
     "kPEPE": {
@@ -33,11 +33,11 @@
       "size": 266414.4653702717,
       "entry": 0.0037535499381017717,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.9589782157049,
       "mm_rate": 0.05,
       "stop": 0.00345326594305363,
       "opened": 1798440256193,
-      "funding": 0.0,
+      "funding": 0.95897821570488,
       "signal_id": "ma_crossover-kPEPE-long-2026-12-27"
     }
   },
@@ -513,6 +513,10 @@
     {
       "date": "2026-12-27",
       "equity": 11341.58
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 11325.62
     }
   ]
 }

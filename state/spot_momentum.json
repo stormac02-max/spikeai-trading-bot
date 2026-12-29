@@ -1,19 +1,9 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 6786.3505596128325,
-  "last_sync": 1798437600000,
+  "balance": 7701.756309612832,
+  "last_sync": 1798527600000,
   "positions": {
-    "LIT": {
-      "qty": 11532.595719600657,
-      "gross": 11561.499468271335,
-      "entry": 0.0432469855118853,
-      "cost": 500,
-      "stop": 0.03978722667093448,
-      "opened": 1798440282237,
-      "alpaca": null,
-      "signal_id": "momentum-LIT-long-2026-12-27"
-    },
     "VVV": {
       "qty": 15.137489377200437,
       "gross": 15.175427947068107,
@@ -33,16 +23,6 @@
       "opened": 1798440282640,
       "alpaca": null,
       "signal_id": "momentum-PUMP-long-2026-12-27"
-    },
-    "INIT": {
-      "qty": 2466.617210682493,
-      "gross": 2472.7992087042535,
-      "entry": 0.2022,
-      "cost": 500,
-      "stop": 0.186024,
-      "opened": 1798440282813,
-      "alpaca": null,
-      "signal_id": "momentum-INIT-long-2026-12-27"
     },
     "STRK": {
       "qty": 8821.188539087372,
@@ -982,6 +962,30 @@
       "pnl": 0.0,
       "balance": 6786.35056,
       "signal_id": "momentum-STRK-long-2026-12-27"
+    },
+    {
+      "time": "2026-12-28 08:00 UTC",
+      "coin": "LIT",
+      "action": "sell",
+      "side": "long",
+      "qty": 11532.595719600657,
+      "price": 0.03978722667093448,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7244.053435,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-28 22:00 UTC",
+      "coin": "INIT",
+      "action": "sell",
+      "side": "long",
+      "qty": 2466.617210682493,
+      "price": 0.186024,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7701.75631,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1212,6 +1216,10 @@
     {
       "date": "2026-12-27",
       "equity": 9256.96
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 9311.52
     }
   ],
   "last_rebalance": "2026-12-27"
