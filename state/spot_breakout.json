@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 6915.405750000001,
-  "last_sync": 1798527600000,
+  "balance": 6873.108625000001,
+  "last_sync": 1798610400000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -58,15 +58,15 @@
       "alpaca": null,
       "signal_id": "breakout-XMR-long-2026-12-25"
     },
-    "TAO": {
-      "qty": 2.760299722890813,
-      "gross": 2.767217767309085,
-      "entry": 180.6869,
+    "ZEC": {
+      "qty": 0.5337078651685394,
+      "gross": 0.5350454788657036,
+      "entry": 934.5,
       "cost": 500,
-      "stop": 166.23194800000002,
-      "opened": 1798350661185,
+      "stop": 859.74,
+      "opened": 1798612604469,
       "alpaca": null,
-      "signal_id": "breakout-TAO-long-2026-12-26"
+      "signal_id": "breakout-ZEC-long-2026-12-29"
     }
   },
   "history": [
@@ -189,6 +189,30 @@
       "pnl": 0.0,
       "balance": 6915.40575,
       "signal_id": "breakout-TAO-long-2026-12-26"
+    },
+    {
+      "time": "2026-12-30 05:00 UTC",
+      "coin": "TAO",
+      "action": "sell",
+      "side": "long",
+      "qty": 2.760299722890813,
+      "price": 166.23194800000002,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 7373.108625,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2026-12-30 06:36 UTC",
+      "coin": "ZEC",
+      "action": "buy",
+      "side": "long",
+      "qty": 0.5337078651685394,
+      "price": 934.5,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6873.108625,
+      "signal_id": "breakout-ZEC-long-2026-12-29"
     }
   ],
   "equity_history": [
@@ -423,6 +447,10 @@
     {
       "date": "2026-12-28",
       "equity": 10143.58
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 10059.12
     }
   ],
   "last_rebalance": "2026-12-27"

@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 8915.40575,
-  "last_sync": 1798527600000,
+  "balance": 7915.40575,
+  "last_sync": 1798610400000,
   "positions": {
     "ENA": {
       "qty": 4088.114754098361,
@@ -31,6 +31,30 @@
         "status": "open"
       },
       "signal_id": "ma_crossover-PEPE-long-2026-12-27"
+    },
+    "HYPE": {
+      "qty": 7.57863546573469,
+      "gross": 7.597629539583649,
+      "entry": 65.81,
+      "cost": 500,
+      "stop": 60.5452,
+      "opened": 1798612570053,
+      "alpaca": {
+        "symbol": "HYPE/USD",
+        "status": "error",
+        "error": "Alpaca buy 53f6d175-0123-4911-9ab6-4a03459b3273 ended as new"
+      },
+      "signal_id": "ma_crossover-HYPE-long-2026-12-29"
+    },
+    "PUMP": {
+      "qty": 145662.96728971964,
+      "gross": 146028.03738317758,
+      "entry": 0.003424,
+      "cost": 500,
+      "stop": 0.00315008,
+      "opened": 1798612601248,
+      "alpaca": null,
+      "signal_id": "ma_crossover-PUMP-long-2026-12-29"
     }
   },
   "history": [
@@ -105,6 +129,30 @@
       "pnl": 0.0,
       "balance": 8915.40575,
       "signal_id": "ma_crossover-PEPE-long-2026-12-27"
+    },
+    {
+      "time": "2026-12-30 06:36 UTC",
+      "coin": "HYPE",
+      "action": "buy",
+      "side": "long",
+      "qty": 7.57863546573469,
+      "price": 65.81,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 8415.40575,
+      "signal_id": "ma_crossover-HYPE-long-2026-12-29"
+    },
+    {
+      "time": "2026-12-30 06:36 UTC",
+      "coin": "PUMP",
+      "action": "buy",
+      "side": "long",
+      "qty": 145662.96728971964,
+      "price": 0.003424,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 7915.40575,
+      "signal_id": "ma_crossover-PUMP-long-2026-12-29"
     }
   ],
   "equity_history": [
@@ -339,6 +387,10 @@
     {
       "date": "2026-12-28",
       "equity": 9917.15
+    },
+    {
+      "date": "2026-12-29",
+      "equity": 9919.94
     }
   ],
   "last_rebalance": "2026-12-27"

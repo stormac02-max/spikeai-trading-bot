@@ -462,3 +462,14 @@
 2026-12-29 12:14:17,231 INFO INIT: sold 2466.6172 @ 0.186024 (stop-loss), profit $-42.30 after fees
 2026-12-29 12:14:18,145 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,311.52 (-6.9%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
 2026-12-29 12:14:18,146 INFO Spot scoreboard: MA crossover 20/50 9,917 | Breakout 20/10 10,144 | Momentum 14d, 5 long/5 short 9,312
+2026-12-30 11:35:58,219 INFO ---- Spot run started ----
+2026-12-30 11:35:58,416 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, ONDO, PEPE, DOGE, AAVE, UNI, ADA
+2026-12-30 11:36:10,053 INFO HYPE: bought 7.5786355 @ 65.81 for $500.00 (fee $1.25), stop 60.5452
+2026-12-30 11:36:41,062 WARNING [MA crossover 20/50, spot] HYPE: Alpaca copy failed: Alpaca buy 53f6d175-0123-4911-9ab6-4a03459b3273 ended as new
+2026-12-30 11:36:41,248 INFO PUMP: bought 145662.97 @ 0.003424 for $500.00 (fee $1.25), stop 0.00315008
+2026-12-30 11:36:41,475 INFO [MA crossover 20/50, spot] 2 signal(s) | equity 9,919.94 (-0.8%) | cash 7,915.41 | holding: ENA, PEPE, HYPE, PUMP | on Alpaca: 1
+2026-12-30 11:36:43,999 INFO TAO: sold 2.7602997 @ 166.232 (stop-loss), profit $-42.30 after fees
+2026-12-30 11:36:44,469 INFO ZEC: bought 0.53370787 @ 934.5 for $500.00 (fee $1.25), stop 859.74
+2026-12-30 11:36:44,623 INFO [Breakout 20/10, spot] 1 signal(s) | equity 10,059.12 (+0.6%) | cash 6,873.11 | holding: ENA, VVV, HYPE, PUMP, XMR, ZEC | on Alpaca: 0
+2026-12-30 11:36:46,220 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,351.43 (-6.5%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
+2026-12-30 11:36:46,221 INFO Spot scoreboard: MA crossover 20/50 9,920 | Breakout 20/10 10,059 | Momentum 14d, 5 long/5 short 9,351
