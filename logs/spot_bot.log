@@ -473,3 +473,12 @@
 2026-12-30 11:36:44,623 INFO [Breakout 20/10, spot] 1 signal(s) | equity 10,059.12 (+0.6%) | cash 6,873.11 | holding: ENA, VVV, HYPE, PUMP, XMR, ZEC | on Alpaca: 0
 2026-12-30 11:36:46,220 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,351.43 (-6.5%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
 2026-12-30 11:36:46,221 INFO Spot scoreboard: MA crossover 20/50 9,920 | Breakout 20/10 10,059 | Momentum 14d, 5 long/5 short 9,351
+2026-12-31 11:29:37,754 INFO ---- Spot run started ----
+2026-12-31 11:29:37,893 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, ONDO, PEPE, DOGE, AAVE, UNI, ADA
+2026-12-31 11:29:49,757 INFO [MA crossover 20/50, spot] 0 signal(s) | equity 10,013.68 (+0.1%) | cash 7,915.41 | holding: ENA, PEPE, HYPE, PUMP | on Alpaca: 1
+2026-12-31 11:29:52,312 INFO STRK: bought 6117.9144 @ 0.0815229 for $500.00 (fee $1.25), stop 0.075001
+2026-12-31 11:29:52,430 INFO UNI: bought 100.51593 @ 4.9619 for $500.00 (fee $1.25), stop 4.56495
+2026-12-31 11:29:53,491 INFO Alpaca: bought 100.51593 UNI/USD @ 4.9692 ($500.74), stop 4.57166
+2026-12-31 11:29:53,609 INFO [Breakout 20/10, spot] 2 signal(s) | equity 10,196.83 (+2.0%) | cash 5,873.11 | holding: ENA, VVV, HYPE, PUMP, XMR, ZEC, STRK, UNI | on Alpaca: 1
+2026-12-31 11:29:54,991 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,544.29 (-4.6%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
+2026-12-31 11:29:54,993 INFO Spot scoreboard: MA crossover 20/50 10,014 | Breakout 20/10 10,197 | Momentum 14d, 5 long/5 short 9,544

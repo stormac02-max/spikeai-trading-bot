@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 6873.108625000001,
-  "last_sync": 1798610400000,
+  "balance": 5873.108625000001,
+  "last_sync": 1798696800000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -67,6 +67,34 @@
       "opened": 1798612604469,
       "alpaca": null,
       "signal_id": "breakout-ZEC-long-2026-12-29"
+    },
+    "STRK": {
+      "qty": 6117.914415992458,
+      "gross": 6133.247534829532,
+      "entry": 0.08152287954474302,
+      "cost": 500,
+      "stop": 0.07500104918116358,
+      "opened": 1798698592312,
+      "alpaca": null,
+      "signal_id": "breakout-STRK-long-2026-12-30"
+    },
+    "UNI": {
+      "qty": 100.51593139724703,
+      "gross": 100.76785102480905,
+      "entry": 4.9619,
+      "cost": 500,
+      "stop": 4.564948,
+      "opened": 1798698592430,
+      "alpaca": {
+        "symbol": "UNI/USD",
+        "qty": 100.515931396,
+        "entry": 4.9692,
+        "buy_order": "38c63526-9b63-4810-9306-d5b06149a5a0",
+        "stop_order": "82dd27e2-9ac7-48af-9602-420a1178144a",
+        "stop": 4.571664,
+        "status": "open"
+      },
+      "signal_id": "breakout-UNI-long-2026-12-30"
     }
   },
   "history": [
@@ -213,6 +241,30 @@
       "pnl": 0.0,
       "balance": 6873.108625,
       "signal_id": "breakout-ZEC-long-2026-12-29"
+    },
+    {
+      "time": "2026-12-31 06:29 UTC",
+      "coin": "STRK",
+      "action": "buy",
+      "side": "long",
+      "qty": 6117.914415992458,
+      "price": 0.08152287954474302,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 6373.108625,
+      "signal_id": "breakout-STRK-long-2026-12-30"
+    },
+    {
+      "time": "2026-12-31 06:29 UTC",
+      "coin": "UNI",
+      "action": "buy",
+      "side": "long",
+      "qty": 100.51593139724703,
+      "price": 4.9619,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 5873.108625,
+      "signal_id": "breakout-UNI-long-2026-12-30"
     }
   ],
   "equity_history": [
@@ -451,6 +503,10 @@
     {
       "date": "2026-12-29",
       "equity": 10059.12
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 10196.83
     }
   ],
   "last_rebalance": "2026-12-27"

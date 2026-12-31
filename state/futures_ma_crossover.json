@@ -2,18 +2,18 @@
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
   "balance": 8354.128179490872,
-  "last_sync": 1798610400000,
+  "last_sync": 1798696800000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 507.5350640184133,
+      "margin": 507.7666090396769,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 7.5350640184137,
+      "funding": 7.766609039677201,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     },
     "ENA": {
@@ -21,11 +21,11 @@
       "size": 8206.767273920894,
       "entry": 0.12185065892848652,
       "leverage": 2,
-      "margin": 499.4259562460547,
+      "margin": 499.11642570816775,
       "mm_rate": 0.05,
       "stop": 0.1121026062142076,
       "opened": 1798440256001,
-      "funding": -0.5740437539451622,
+      "funding": -0.8835742918319998,
       "signal_id": "ma_crossover-ENA-long-2026-12-27"
     },
     "kPEPE": {
@@ -33,11 +33,11 @@
       "size": 266414.4653702717,
       "entry": 0.0037535499381017717,
       "leverage": 2,
-      "margin": 501.1050461733561,
+      "margin": 500.811947897979,
       "mm_rate": 0.05,
       "stop": 0.00345326594305363,
       "opened": 1798440256193,
-      "funding": 1.1050461733559962,
+      "funding": 0.8119478979787494,
       "signal_id": "ma_crossover-kPEPE-long-2026-12-27"
     },
     "HYPE": {
@@ -45,11 +45,11 @@
       "size": 15.211901791962031,
       "entry": 65.738,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.86557729459514,
       "mm_rate": 0.05,
       "stop": 60.47896,
       "opened": 1798612550159,
-      "funding": 0.0,
+      "funding": -0.13442270540478873,
       "signal_id": "ma_crossover-HYPE-long-2026-12-29"
     },
     "PUMP": {
@@ -57,11 +57,11 @@
       "size": 292312.1894182987,
       "entry": 0.003421,
       "leverage": 2,
-      "margin": 500,
+      "margin": 499.7036575562702,
       "mm_rate": 0.05,
       "stop": 0.0031473200000000003,
       "opened": 1798612550422,
-      "funding": 0.0,
+      "funding": -0.2963424437299035,
       "signal_id": "ma_crossover-PUMP-long-2026-12-29"
     }
   },
@@ -573,6 +573,10 @@
     {
       "date": "2026-12-29",
       "equity": 11302.92
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 11430.86
     }
   ]
 }
