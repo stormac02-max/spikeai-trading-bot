@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 5873.108625000001,
-  "last_sync": 1798696800000,
+  "balance": 5830.811500000001,
+  "last_sync": 1798786800000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -68,16 +68,6 @@
       "alpaca": null,
       "signal_id": "breakout-ZEC-long-2026-12-29"
     },
-    "STRK": {
-      "qty": 6117.914415992458,
-      "gross": 6133.247534829532,
-      "entry": 0.08152287954474302,
-      "cost": 500,
-      "stop": 0.07500104918116358,
-      "opened": 1798698592312,
-      "alpaca": null,
-      "signal_id": "breakout-STRK-long-2026-12-30"
-    },
     "UNI": {
       "qty": 100.51593139724703,
       "gross": 100.76785102480905,
@@ -95,6 +85,16 @@
         "status": "open"
       },
       "signal_id": "breakout-UNI-long-2026-12-30"
+    },
+    "STRK": {
+      "qty": 6269.6417347580145,
+      "gross": 6285.355122564425,
+      "entry": 0.07955,
+      "cost": 500,
+      "stop": 0.073186,
+      "opened": 1798786817457,
+      "alpaca": null,
+      "signal_id": "breakout-STRK-long-2026-12-31"
     }
   },
   "history": [
@@ -265,6 +265,30 @@
       "pnl": 0.0,
       "balance": 5873.108625,
       "signal_id": "breakout-UNI-long-2026-12-30"
+    },
+    {
+      "time": "2026-12-31 16:00 UTC",
+      "coin": "STRK",
+      "action": "sell",
+      "side": "long",
+      "qty": 6117.914415992458,
+      "price": 0.07500104918116358,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 6330.8115,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2027-01-01 07:00 UTC",
+      "coin": "STRK",
+      "action": "buy",
+      "side": "long",
+      "qty": 6269.6417347580145,
+      "price": 0.07955,
+      "fee": 1.25,
+      "pnl": 0.0,
+      "balance": 5830.8115,
+      "signal_id": "breakout-STRK-long-2026-12-31"
     }
   ],
   "equity_history": [
@@ -507,6 +531,10 @@
     {
       "date": "2026-12-30",
       "equity": 10196.83
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 10096.38
     }
   ],
   "last_rebalance": "2026-12-27"

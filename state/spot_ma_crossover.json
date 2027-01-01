@@ -2,7 +2,7 @@
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
   "balance": 7915.40575,
-  "last_sync": 1798696800000,
+  "last_sync": 1798786800000,
   "positions": {
     "ENA": {
       "qty": 4088.114754098361,
@@ -395,6 +395,10 @@
     {
       "date": "2026-12-30",
       "equity": 10013.68
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 9972.66
     }
   ],
   "last_rebalance": "2026-12-27"
