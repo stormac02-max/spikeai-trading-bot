@@ -490,3 +490,15 @@
 2027-01-01 12:00:17,596 INFO [Breakout 20/10, spot] 1 signal(s) | equity 10,096.38 (+1.0%) | cash 5,830.81 | holding: ENA, VVV, HYPE, PUMP, XMR, ZEC, UNI, STRK | on Alpaca: 1
 2027-01-01 12:00:19,087 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,518.49 (-4.8%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
 2027-01-01 12:00:19,089 INFO Spot scoreboard: MA crossover 20/50 9,973 | Breakout 20/10 10,096 | Momentum 14d, 5 long/5 short 9,518
+2027-01-02 11:27:58,723 INFO ---- Spot run started ----
+2027-01-02 11:27:58,922 INFO Alpaca lists 9 of this week's coins: HYPE, SOL, XRP, ONDO, PEPE, DOGE, AAVE, UNI, ADA
+2027-01-02 11:28:09,013 INFO PEPE: sold 1.327681e+08 @ 3.45603e-06 (stop-loss), profit $-42.30 after fees
+2027-01-02 11:28:10,289 INFO Alpaca: PEPE/USD lot was already closed by its stop @ 3.48e-06
+2027-01-02 11:28:10,429 INFO WLD: bought 2324.1146 @ 0.214598 for $500.00 (fee $1.25), stop 0.19743
+2027-01-02 11:28:10,569 INFO [MA crossover 20/50, spot] 1 signal(s) | equity 9,886.88 (-1.1%) | cash 7,873.11 | holding: ENA, HYPE, PUMP, WLD | on Alpaca: 0
+2027-01-02 11:28:13,343 INFO UNI: sold 100.51593 @ 4.56495 (stop-loss), profit $-42.30 after fees
+2027-01-02 11:28:13,792 INFO STRK: sold 6269.6417 @ 0.073186 (stop-loss), profit $-42.30 after fees
+2027-01-02 11:28:14,123 INFO Alpaca: UNI/USD lot was already closed by its stop @ 4.576
+2027-01-02 11:28:14,256 INFO [Breakout 20/10, spot] 0 signal(s) | equity 9,921.07 (-0.8%) | cash 6,746.22 | holding: ENA, VVV, HYPE, PUMP, XMR, ZEC | on Alpaca: 0
+2027-01-02 11:28:15,694 INFO [Momentum 14d, 5 long/5 short, spot] 0 signal(s) | equity 9,494.93 (-5.1%) | cash 7,701.76 | holding: VVV, PUMP, STRK | on Alpaca: 0
+2027-01-02 11:28:15,696 INFO Spot scoreboard: MA crossover 20/50 9,887 | Breakout 20/10 9,921 | Momentum 14d, 5 long/5 short 9,495

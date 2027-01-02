@@ -697,3 +697,14 @@ requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: http
 2027-01-01 12:00:00,115 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,420.76 (+4.2%, 5.3% below peak) | cash 6,170.29 | open: VVV long, PUMP long, STRK long, ONDO short, ADA short, DOGE short, XRP short
 2027-01-01 12:00:00,118 INFO Scoreboard: MA crossover 20/50 11,351 | Breakout 20/10 13,323 | Momentum 14d, 5 long/5 short 10,421
 2027-01-01 12:00:00,118 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.
+2027-01-02 11:27:39,870 INFO ---- Futures run started ----
+2027-01-02 11:27:49,733 INFO Signals use the day ending 2027-01-02 00:00 UTC; 20 coins in the universe
+2027-01-02 11:27:51,046 INFO kPEPE: closed long @ 0.00345327 (stop-loss), profit -80.41 after 0.41 fee, funding 2.51
+2027-01-02 11:27:51,908 INFO WLD: opened long 4667.66 @ 0.21424, 2x, margin 500.00, fee 0.45, stop 0.197101, liquidation 0.112758
+2027-01-02 11:27:51,908 INFO [MA crossover 20/50] 1 signal(s) | equity 11,213.67 (+12.1%, 2.1% below peak) | cash 8,275.78 | open: NEAR short, ENA long, HYPE long, PUMP long, WLD long
+2027-01-02 11:27:54,664 INFO UNI: closed long @ 4.56872 (stop-loss), profit -80.41 after 0.41 fee, funding -0.31
+2027-01-02 11:27:55,126 INFO STRK: closed long @ 0.0733516 (stop-loss), profit -80.41 after 0.41 fee, funding -0.20
+2027-01-02 11:27:55,505 INFO [Breakout 20/10] 0 signal(s) | equity 13,061.26 (+30.6%, 9.6% below peak) | cash 8,277.73 | open: SOL short, ENA long, VVV long, HYPE long, PUMP long, XMR long, ZEC long, ONDO short
+2027-01-02 11:27:57,921 INFO [Momentum 14d, 5 long/5 short] 0 signal(s) | equity 10,569.51 (+5.7%, 3.9% below peak) | cash 6,170.29 | open: VVV long, PUMP long, STRK long, ONDO short, ADA short, DOGE short, XRP short
+2027-01-02 11:27:57,924 INFO Scoreboard: MA crossover 20/50 11,214 | Breakout 20/10 13,061 | Momentum 14d, 5 long/5 short 10,570
+2027-01-02 11:27:57,924 INFO Evaluation runs until 2026-12-27; then the best strategy is kept.

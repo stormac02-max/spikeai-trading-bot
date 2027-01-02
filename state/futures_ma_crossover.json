@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 8354.128179490872,
-  "last_sync": 1798783200000,
+  "balance": 8275.777128826394,
+  "last_sync": 1798869600000,
   "positions": {
     "NEAR": {
       "side": "short",
       "size": 247.1637954472429,
       "entry": 4.0459,
       "leverage": 2,
-      "margin": 507.9567159998093,
+      "margin": 508.149101399792,
       "mm_rate": 0.05,
       "stop": 4.369572,
       "opened": 1793861549134,
-      "funding": 7.9567159998096795,
+      "funding": 8.14910139979238,
       "signal_id": "ma_crossover-NEAR-short-2026-11-04"
     },
     "ENA": {
@@ -21,35 +21,23 @@
       "size": 8206.767273920894,
       "entry": 0.12185065892848652,
       "leverage": 2,
-      "margin": 498.8537605852012,
+      "margin": 498.62691515769137,
       "mm_rate": 0.05,
       "stop": 0.1121026062142076,
       "opened": 1798440256001,
-      "funding": -1.1462394147985,
+      "funding": -1.3730848423084372,
       "signal_id": "ma_crossover-ENA-long-2026-12-27"
-    },
-    "kPEPE": {
-      "side": "long",
-      "size": 266414.4653702717,
-      "entry": 0.0037535499381017717,
-      "leverage": 2,
-      "margin": 501.8421537697186,
-      "mm_rate": 0.05,
-      "stop": 0.00345326594305363,
-      "opened": 1798440256193,
-      "funding": 1.8421537697182815,
-      "signal_id": "ma_crossover-kPEPE-long-2026-12-27"
     },
     "HYPE": {
       "side": "long",
       "size": 15.211901791962031,
       "entry": 65.738,
       "leverage": 2,
-      "margin": 499.8907304366379,
+      "margin": 500.26073530456057,
       "mm_rate": 0.05,
       "stop": 60.47896,
       "opened": 1798612550159,
-      "funding": -0.10926956336213459,
+      "funding": 0.2607353045605281,
       "signal_id": "ma_crossover-HYPE-long-2026-12-29"
     },
     "PUMP": {
@@ -57,12 +45,24 @@
       "size": 292312.1894182987,
       "entry": 0.003421,
       "leverage": 2,
-      "margin": 499.38687947524124,
+      "margin": 499.1358220062848,
       "mm_rate": 0.05,
       "stop": 0.0031473200000000003,
       "opened": 1798612550422,
-      "funding": -0.6131205247588424,
+      "funding": -0.864177993715288,
       "signal_id": "ma_crossover-PUMP-long-2026-12-29"
+    },
+    "WLD": {
+      "side": "long",
+      "size": 4667.662434652726,
+      "entry": 0.21424,
+      "leverage": 2,
+      "margin": 500,
+      "mm_rate": 0.05,
+      "stop": 0.19710080000000002,
+      "opened": 1798871271908,
+      "funding": 0.0,
+      "signal_id": "ma_crossover-WLD-long-2027-01-01"
     }
   },
   "history": [
@@ -331,6 +331,34 @@
       "funding": 0.0,
       "balance": 8354.128179,
       "signal_id": "ma_crossover-PUMP-long-2026-12-29"
+    },
+    {
+      "time": "2027-01-02 00:00 UTC",
+      "coin": "kPEPE",
+      "action": "close",
+      "side": "long",
+      "size": 266414.4653702717,
+      "price": 0.00345326594305363,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": 2.512949,
+      "balance": 8776.227129,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2027-01-02 06:27 UTC",
+      "coin": "WLD",
+      "action": "open",
+      "side": "long",
+      "size": 4667.662434652726,
+      "price": 0.21424,
+      "leverage": 2,
+      "fee": 0.45,
+      "pnl": 0.0,
+      "funding": 0.0,
+      "balance": 8275.777129,
+      "signal_id": "ma_crossover-WLD-long-2027-01-01"
     }
   ],
   "equity_history": [
@@ -581,6 +609,10 @@
     {
       "date": "2026-12-31",
       "equity": 11351.11
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 11213.67
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "created": "2026-11-01 00:43 UTC",
   "starting_balance": 10000,
-  "balance": 5830.811500000001,
-  "last_sync": 1798786800000,
+  "balance": 6746.217250000001,
+  "last_sync": 1798869600000,
   "positions": {
     "ENA": {
       "qty": 4281.115879828326,
@@ -67,34 +67,6 @@
       "opened": 1798612604469,
       "alpaca": null,
       "signal_id": "breakout-ZEC-long-2026-12-29"
-    },
-    "UNI": {
-      "qty": 100.51593139724703,
-      "gross": 100.76785102480905,
-      "entry": 4.9619,
-      "cost": 500,
-      "stop": 4.564948,
-      "opened": 1798698592430,
-      "alpaca": {
-        "symbol": "UNI/USD",
-        "qty": 100.515931396,
-        "entry": 4.9692,
-        "buy_order": "38c63526-9b63-4810-9306-d5b06149a5a0",
-        "stop_order": "82dd27e2-9ac7-48af-9602-420a1178144a",
-        "stop": 4.571664,
-        "status": "open"
-      },
-      "signal_id": "breakout-UNI-long-2026-12-30"
-    },
-    "STRK": {
-      "qty": 6269.6417347580145,
-      "gross": 6285.355122564425,
-      "entry": 0.07955,
-      "cost": 500,
-      "stop": 0.073186,
-      "opened": 1798786817457,
-      "alpaca": null,
-      "signal_id": "breakout-STRK-long-2026-12-31"
     }
   },
   "history": [
@@ -289,6 +261,40 @@
       "pnl": 0.0,
       "balance": 5830.8115,
       "signal_id": "breakout-STRK-long-2026-12-31"
+    },
+    {
+      "time": "2027-01-02 00:00 UTC",
+      "coin": "UNI",
+      "action": "sell",
+      "side": "long",
+      "qty": 100.51593139724703,
+      "price": 4.564948,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 6288.514375,
+      "reason": "stop-loss",
+      "alpaca": {
+        "symbol": "UNI/USD",
+        "qty": 100.515931396,
+        "entry": 4.9692,
+        "buy_order": "38c63526-9b63-4810-9306-d5b06149a5a0",
+        "stop_order": "82dd27e2-9ac7-48af-9602-420a1178144a",
+        "stop": 4.571664,
+        "status": "stopped on Alpaca",
+        "exit": 4.576
+      }
+    },
+    {
+      "time": "2027-01-01 22:00 UTC",
+      "coin": "STRK",
+      "action": "sell",
+      "side": "long",
+      "qty": 6269.6417347580145,
+      "price": 0.073186,
+      "fee": 1.147125,
+      "pnl": -42.297125,
+      "balance": 6746.21725,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -535,6 +541,10 @@
     {
       "date": "2026-12-31",
       "equity": 10096.38
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 9921.07
     }
   ],
   "last_rebalance": "2026-12-27"

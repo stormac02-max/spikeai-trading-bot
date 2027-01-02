@@ -1,19 +1,19 @@
 {
   "created": "2026-10-31 20:46 UTC",
   "starting_balance": 10000,
-  "balance": 7439.077059802801,
-  "last_sync": 1798783200000,
+  "balance": 8277.733372229728,
+  "last_sync": 1798869600000,
   "positions": {
     "SOL": {
       "side": "short",
       "size": 10.959624742448819,
       "entry": 91.244,
       "leverage": 2,
-      "margin": 503.93635896849725,
+      "margin": 503.97291892276365,
       "mm_rate": 0.025,
       "stop": 98.54352,
       "opened": 1793688734937,
-      "funding": 3.936358968496561,
+      "funding": 3.972918922763143,
       "signal_id": "breakout-SOL-short-2026-11-02"
     },
     "ENA": {
@@ -21,11 +21,11 @@
       "size": 8575.405076316241,
       "entry": 0.11661256711497209,
       "leverage": 2,
-      "margin": 495.5737991304049,
+      "margin": 495.3367640877774,
       "mm_rate": 0.05,
       "stop": 0.10728356174577433,
       "opened": 1797571691975,
-      "funding": -4.426200869595045,
+      "funding": -4.6632359122225475,
       "signal_id": "breakout-ENA-long-2026-12-17"
     },
     "VVV": {
@@ -33,11 +33,11 @@
       "size": 35.16299602686263,
       "entry": 28.43898737286362,
       "leverage": 2,
-      "margin": 495.39110582882506,
+      "margin": 494.03928725885777,
       "mm_rate": 0.16666666666666666,
       "stop": 26.163868383034533,
       "opened": 1797657474835,
-      "funding": -4.608894171174625,
+      "funding": -5.960712741141834,
       "signal_id": "breakout-VVV-long-2026-12-18"
     },
     "HYPE": {
@@ -45,11 +45,11 @@
       "size": 15.116472419996068,
       "entry": 66.153,
       "leverage": 2,
-      "margin": 498.05851844452417,
+      "margin": 498.42620214756874,
       "mm_rate": 0.05,
       "stop": 60.860760000000006,
       "opened": 1798005954290,
-      "funding": -1.9414815554759435,
+      "funding": -1.573797852431486,
       "signal_id": "breakout-HYPE-long-2026-12-22"
     },
     "PUMP": {
@@ -57,11 +57,11 @@
       "size": 319693.094629156,
       "entry": 0.003128,
       "leverage": 2,
-      "margin": 497.70248931457775,
+      "margin": 497.42791527324135,
       "mm_rate": 0.05,
       "stop": 0.00287776,
       "opened": 1798178887397,
-      "funding": -2.2975106854219947,
+      "funding": -2.572084726758313,
       "signal_id": "breakout-PUMP-long-2026-12-24"
     },
     "XMR": {
@@ -69,11 +69,11 @@
       "size": 2.449723031712991,
       "entry": 408.2094126782737,
       "leverage": 2,
-      "margin": 499.98661450188973,
+      "margin": 499.69577572818025,
       "mm_rate": 0.1,
       "stop": 375.5526596640118,
       "opened": 1798264696605,
-      "funding": -0.013385498110271466,
+      "funding": -0.30422427181971184,
       "signal_id": "breakout-XMR-long-2026-12-25"
     },
     "ZEC": {
@@ -81,47 +81,23 @@
       "size": 1.0688214106304976,
       "entry": 935.61,
       "leverage": 2,
-      "margin": 499.36905577999084,
+      "margin": 499.08446791696673,
       "mm_rate": 0.05,
       "stop": 860.7612,
       "opened": 1798612553752,
-      "funding": -0.6309442200094056,
+      "funding": -0.9155320830335292,
       "signal_id": "breakout-ZEC-long-2026-12-29"
-    },
-    "UNI": {
-      "side": "long",
-      "size": 201.36914542305988,
-      "entry": 4.966004091138605,
-      "leverage": 2,
-      "margin": 499.830327128801,
-      "mm_rate": 0.05,
-      "stop": 4.568723763847517,
-      "opened": 1798698573958,
-      "funding": -0.16967287119910718,
-      "signal_id": "breakout-UNI-long-2026-12-30"
-    },
-    "STRK": {
-      "side": "long",
-      "size": 12542.330364981814,
-      "entry": 0.07973,
-      "leverage": 2,
-      "margin": 500,
-      "mm_rate": 0.1,
-      "stop": 0.0733516,
-      "opened": 1798786797143,
-      "funding": 0.0,
-      "signal_id": "breakout-STRK-long-2026-12-31"
     },
     "ONDO": {
       "side": "short",
       "size": 7210.845111047015,
       "entry": 0.13868,
       "leverage": 2,
-      "margin": 500,
+      "margin": 500.0791503257427,
       "mm_rate": 0.05,
       "stop": 0.1497744,
       "opened": 1798786797322,
-      "funding": 0.0,
+      "funding": 0.07915032574271706,
       "signal_id": "breakout-ONDO-short-2026-12-31"
     }
   },
@@ -1313,6 +1289,34 @@
       "funding": 0.0,
       "balance": 7439.07706,
       "signal_id": "breakout-ONDO-short-2026-12-31"
+    },
+    {
+      "time": "2027-01-02 00:00 UTC",
+      "coin": "UNI",
+      "action": "close",
+      "side": "long",
+      "size": 201.36914542305988,
+      "price": 4.568723763847517,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.312126,
+      "balance": 7858.350934,
+      "reason": "stop-loss"
+    },
+    {
+      "time": "2027-01-01 22:00 UTC",
+      "coin": "STRK",
+      "action": "close",
+      "side": "long",
+      "size": 12542.330364981814,
+      "price": 0.0733516,
+      "leverage": 2,
+      "fee": 0.414,
+      "pnl": -80.0,
+      "funding": -0.203561,
+      "balance": 8277.733372,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1559,6 +1563,10 @@
     {
       "date": "2026-12-31",
       "equity": 13323.41
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 13061.26
     }
   ]
 }
